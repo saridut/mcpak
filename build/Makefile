@@ -4,7 +4,7 @@ SHELL = /bin/bash
 
 DEBUG = false#{true, false}  (NOTE: no whitespace at end)
 
-FC = $(gfortran9)
+FC = gfortran
 
 #*************************************************
 
