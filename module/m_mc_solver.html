@@ -1,0 +1,1229 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>m_mc_solver &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>m_mc_solver
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 1.8% of total for modules and submodules.">145 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_mc_solver.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_mc_solver.f90.html'>m_mc_solver.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">m_mc_solver</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_mc_solver.html#proc-mcs_init">mcs_init</a>
+            <a class="list-group-item" href="../module/m_mc_solver.html#proc-mcs_finish">mcs_finish</a>
+            <a class="list-group-item" href="../module/m_mc_solver.html#proc-mcs_run">mcs_run</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='m_stats_io.html'>m_stats_io</a></li>
+                  <li class="list-inline-item"><a href='m_nbr_lists.html'>m_nbr_lists</a></li>
+                  <li class="list-inline-item"><a href='m_globals.html'>m_globals</a></li>
+                  <li class="list-inline-item"><a href='m_strings.html'>m_strings</a></li>
+                  <li class="list-inline-item"><a href='m_logger.html'>m_logger</a></li>
+                  <li class="list-inline-item"><a href='m_constants_math.html'>m_constants_math</a></li>
+                  <li class="list-inline-item"><a href='m_mc_moves.html'>m_mc_moves</a></li>
+                  <li class="list-inline-item"><a href='m_interaction.html'>m_interaction</a></li>
+                  <li class="list-inline-item"><a href='m_precision.html'>m_precision</a></li>
+                  <li class="list-inline-item"><a href='m_config_io.html'>m_config_io</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_mc_solver~~UsesGraph Pages: 1 -->
+<svg id="modulem_mc_solverUsesGraph" width="641pt" height="563pt"
+ viewBox="0.00 0.00 641.00 563.05" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_mc_solver~~UsesGraph" class="graph" transform="scale(0.63738 0.63738) rotate(0) translate(4 879.38)">
+<title>module~~m_mc_solver~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-879.38 1001.68,-879.38 1001.68,4 -4,4"/>
+<!-- module~m_mc_solver -->
+<g id="module~~m_mc_solver~~UsesGraph_node1" class="node">
+<title>module~m_mc_solver</title>
+<polygon fill="none" stroke="black" points="997.68,-284.38 922.41,-284.38 922.41,-261.62 997.68,-261.62 997.68,-284.38"/>
+<text text-anchor="middle" x="960.04" y="-268.65" font-family="Helvetica,sans-Serif" font-size="10.50">m_mc_solver</text>
+</g>
+<!-- module~m_config_io -->
+<g id="module~~m_mc_solver~~UsesGraph_node2" class="node">
+<title>module~m_config_io</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node2"><a xlink:href="../module/m_config_io.html" xlink:title="m_config_io">
+<polygon fill="#337ab7" stroke="#337ab7" points="658.25,-836.38 588.98,-836.38 588.98,-813.62 658.25,-813.62 658.25,-836.38"/>
+<text text-anchor="middle" x="623.61" y="-820.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_config_io</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_config_io -->
+<g id="module~~m_mc_solver~~UsesGraph_edge1" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_config_io</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M733.13,-784C711.92,-792.73 688.1,-801.81 668.19,-809.2"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="667.16,-805.85 658.99,-812.59 669.59,-812.41 667.16,-805.85"/>
+</g>
+<!-- module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_node3" class="node">
+<title>module~m_constants_math</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node3"><a xlink:href="../module/m_constants_math.html" xlink:title="m_constants_math">
+<polygon fill="#337ab7" stroke="#337ab7" points="436.08,-603.38 333.81,-603.38 333.81,-580.62 436.08,-580.62 436.08,-603.38"/>
+<text text-anchor="middle" x="384.94" y="-587.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_constants_math</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge2" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M846.27,-707C804.08,-732.68 776.11,-679.42 735.13,-707"/>
+</g>
+<!-- module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_node4" class="node">
+<title>module~m_globals</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node4"><a xlink:href="../module/m_globals.html" xlink:title="m_globals">
+<polygon fill="#337ab7" stroke="#337ab7" points="541.73,-759.38 481.45,-759.38 481.45,-736.62 541.73,-736.62 541.73,-759.38"/>
+<text text-anchor="middle" x="511.59" y="-743.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_globals</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge3" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M733.13,-784C685.74,-803.51 674.34,-732.61 624.61,-745"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M846.27,-707C794.94,-738.24 790.7,-761.13 735.13,-784"/>
+</g>
+<!-- module~m_interaction -->
+<g id="module~~m_mc_solver~~UsesGraph_node5" class="node">
+<title>module~m_interaction</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node5"><a xlink:href="../module/m_interaction.html" xlink:title="m_interaction">
+<polygon fill="#337ab7" stroke="#337ab7" points="772.14,-564.38 696.12,-564.38 696.12,-541.62 772.14,-541.62 772.14,-564.38"/>
+<text text-anchor="middle" x="734.13" y="-548.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_interaction</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_interaction -->
+<g id="module~~m_mc_solver~~UsesGraph_edge4" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M846.27,-707C789.55,-741.52 753.29,-626.42 740.4,-575.74"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="743.82,-575 738.05,-566.11 737.02,-576.66 743.82,-575"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M958.18,-284.5C953.08,-348.6 924.5,-660.61 848.27,-707"/>
+</g>
+<!-- module~m_logger -->
+<g id="module~~m_mc_solver~~UsesGraph_node6" class="node">
+<title>module~m_logger</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node6"><a xlink:href="../module/m_logger.html" xlink:title="m_logger">
+<polygon fill="#337ab7" stroke="#337ab7" points="875.53,-50.39 819.01,-50.39 819.01,-27.61 875.53,-27.61 875.53,-50.39"/>
+<text text-anchor="middle" x="847.27" y="-34.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_logger</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_logger -->
+<g id="module~~m_mc_solver~~UsesGraph_edge5" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_logger</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M953.55,-261.4C936.09,-224.51 881.67,-109.55 858.69,-61"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="861.89,-59.58 854.45,-52.04 855.56,-62.58 861.89,-59.58"/>
+</g>
+<!-- module~m_mc_moves -->
+<g id="module~~m_mc_solver~~UsesGraph_node7" class="node">
+<title>module~m_mc_moves</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node7"><a xlink:href="../module/m_mc_moves.html" xlink:title="m_mc_moves">
+<polygon fill="#337ab7" stroke="#337ab7" points="886.41,-304.38 808.14,-304.38 808.14,-281.62 886.41,-281.62 886.41,-304.38"/>
+<text text-anchor="middle" x="847.27" y="-288.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_moves</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_mc_moves -->
+<g id="module~~m_mc_solver~~UsesGraph_edge6" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_mc_moves</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M922.16,-279.66C914.46,-281.05 906.22,-282.54 898.14,-284"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="897.6,-280.54 888.38,-285.76 898.85,-287.43 897.6,-280.54"/>
+</g>
+<!-- module~m_nbr_lists -->
+<g id="module~~m_mc_solver~~UsesGraph_node8" class="node">
+<title>module~m_nbr_lists</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node8"><a xlink:href="../module/m_nbr_lists.html" xlink:title="m_nbr_lists">
+<polygon fill="#337ab7" stroke="#337ab7" points="656.75,-286.38 590.48,-286.38 590.48,-263.62 656.75,-263.62 656.75,-286.38"/>
+<text text-anchor="middle" x="623.61" y="-270.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_nbr_lists</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_nbr_lists -->
+<g id="module~~m_mc_solver~~UsesGraph_edge7" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_nbr_lists</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M733.13,-274C711.81,-274.14 688.14,-274.36 668.35,-274.55"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="668.38,-271.05 658.41,-274.65 668.45,-278.05 668.38,-271.05"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M846.27,-254C799.76,-235.14 785.32,-273.66 735.13,-274"/>
+</g>
+<!-- module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_node9" class="node">
+<title>module~m_precision</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node9"><a xlink:href="../module/m_precision.html" xlink:title="m_precision">
+<polygon fill="#337ab7" stroke="#337ab7" points="191.04,-463.38 121.77,-463.38 121.77,-440.62 191.04,-440.62 191.04,-463.38"/>
+<text text-anchor="middle" x="156.41" y="-447.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_precision</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge8" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M922.04,-270.65C899.98,-268.28 871.78,-263.53 848.27,-254"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M510.59,-236C454.89,-251.85 443.71,-269.8 385.94,-274"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M261.43,-274C199.31,-303.08 171.9,-388.37 162.05,-429.41"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="158.69,-428.4 159.91,-438.93 165.52,-429.94 158.69,-428.4"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M846.27,-254C774.76,-225 837.32,-138.3 772.14,-97 716.25,-61.58 682.83,-85.56 624.61,-117"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M622.61,-117C606.67,-125.15 600.66,-124.32 587.1,-136 545.1,-172.16 565.9,-220.83 512.59,-236"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M383.94,-274C330.52,-277.88 311.94,-251.29 263.43,-274"/>
+</g>
+<!-- module~m_stats_io -->
+<g id="module~~m_mc_solver~~UsesGraph_node10" class="node">
+<title>module~m_stats_io</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node10"><a xlink:href="../module/m_stats_io.html" xlink:title="m_stats_io">
+<polygon fill="#337ab7" stroke="#337ab7" points="655.25,-795.38 591.98,-795.38 591.98,-772.62 655.25,-772.62 655.25,-795.38"/>
+<text text-anchor="middle" x="623.61" y="-779.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_stats_io</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_stats_io -->
+<g id="module~~m_mc_solver~~UsesGraph_edge9" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_stats_io</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M733.13,-784C712.35,-792.55 687.38,-793.14 666.64,-791.32"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="667.12,-787.85 656.79,-790.23 666.34,-794.81 667.12,-787.85"/>
+</g>
+<!-- module~m_strings -->
+<g id="module~~m_mc_solver~~UsesGraph_node11" class="node">
+<title>module~m_strings</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node11"><a xlink:href="../module/m_strings.html" xlink:title="m_strings">
+<polygon fill="#337ab7" stroke="#337ab7" points="540.6,-875.38 482.58,-875.38 482.58,-852.62 540.6,-852.62 540.6,-875.38"/>
+<text text-anchor="middle" x="511.59" y="-859.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_strings</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_strings -->
+<g id="module~~m_mc_solver~~UsesGraph_edge10" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M733.13,-784C694.03,-800.09 698.86,-828.07 660.12,-845 625.71,-860.04 582.79,-864.12 552.13,-864.85"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="552.49,-861.34 542.53,-864.96 552.57,-868.34 552.49,-861.34"/>
+</g>
+<!-- module~m_config_io&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge11" class="edge">
+<title>module~m_config_io&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M601.19,-813.16C596.45,-810.31 591.52,-807.17 587.1,-804 569.95,-791.69 567.99,-785.67 551.1,-773 547.94,-770.63 544.57,-768.25 541.18,-765.94"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="543.28,-763.13 533,-760.54 539.42,-768.97 543.28,-763.13"/>
+</g>
+<!-- module~m_config_io&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge12" class="edge">
+<title>module~m_config_io&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M588.57,-830.48C541.92,-836.77 455.94,-843.95 385.94,-825"/>
+</g>
+<!-- module~m_config_io&#45;&gt;module~m_strings -->
+<g id="module~~m_mc_solver~~UsesGraph_edge13" class="edge">
+<title>module~m_config_io&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M589.3,-836.81C577.37,-841.04 563.81,-845.84 551.44,-850.23"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="550.64,-846.8 542.38,-853.44 552.98,-853.4 550.64,-846.8"/>
+</g>
+<!-- module~m_constants_math&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge14" class="edge">
+<title>module~m_constants_math&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff9900" stroke-dasharray="5,2" d="M344.29,-580.14C320.63,-572.82 290.11,-562.96 263.43,-553"/>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge16" class="edge">
+<title>module~m_globals&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M492.14,-736.12C460.11,-715.52 396.63,-674.83 385.94,-669"/>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M383.94,-669C362.43,-657.25 352.93,-661.35 333.81,-646 293.39,-613.55 311.89,-571.38 263.43,-553"/>
+</g>
+<!-- module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_node18" class="node">
+<title>module~m_ia_types</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node18"><a xlink:href="../module/m_ia_types.html" xlink:title="m_ia_types">
+<polygon fill="#337ab7" stroke="#337ab7" points="418.08,-525.38 351.81,-525.38 351.81,-502.62 418.08,-502.62 418.08,-525.38"/>
+<text text-anchor="middle" x="384.94" y="-509.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_types</text>
+</a>
+</g>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge15" class="edge">
+<title>module~m_globals&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M500.99,-736.28C492.25,-725.05 479.6,-707.29 472.08,-690 444.57,-626.73 478.98,-593.03 436.08,-539 433.75,-536.07 430.99,-533.45 427.98,-531.12"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="429.95,-528.23 419.65,-525.79 426.18,-534.13 429.95,-528.23"/>
+</g>
+<!-- module~m_trajectory -->
+<g id="module~~m_mc_solver~~UsesGraph_node24" class="node">
+<title>module~m_trajectory</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node24"><a xlink:href="../module/m_trajectory.html" xlink:title="m_trajectory">
+<polygon fill="#337ab7" stroke="#337ab7" points="297.81,-680.38 227.04,-680.38 227.04,-657.62 297.81,-657.62 297.81,-680.38"/>
+<text text-anchor="middle" x="262.43" y="-664.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_trajectory</text>
+</a>
+</g>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_trajectory -->
+<g id="module~~m_mc_solver~~UsesGraph_edge17" class="edge">
+<title>module~m_globals&#45;&gt;module~m_trajectory</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M383.94,-669C361.46,-656.72 332.91,-656.19 309.24,-658.97"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="308.96,-655.48 299.56,-660.36 309.95,-662.41 308.96,-655.48"/>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge18" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C582.04,-545.81 589.88,-598.07 551.1,-612 510.68,-626.52 461.5,-617.43 427.37,-607.25"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="428.44,-603.92 417.85,-604.25 426.33,-610.59 428.44,-603.92"/>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge19" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M731.84,-564.76C726.83,-603.58 704.77,-726.27 624.61,-745"/>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-745C600.11,-750.26 574.31,-751.22 553.36,-750.77"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="553.58,-747.27 543.47,-750.43 553.34,-754.27 553.58,-747.27"/>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_nbr_lists -->
+<g id="module~~m_mc_solver~~UsesGraph_edge26" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_nbr_lists</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M728.61,-541.41C712.13,-499.2 655.15,-353.23 633.26,-297.17"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="636.6,-296.09 629.7,-288.05 630.08,-298.64 636.6,-296.09"/>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge27" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C519.09,-534.37 491.13,-553 385.94,-553"/>
+</g>
+<!-- module~m_ia_angle -->
+<g id="module~~m_mc_solver~~UsesGraph_node13" class="node">
+<title>module~m_ia_angle</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node13"><a xlink:href="../module/m_ia_angle.html" xlink:title="m_ia_angle">
+<polygon fill="#337ab7" stroke="#337ab7" points="545.1,-443.38 478.08,-443.38 478.08,-420.62 545.1,-420.62 545.1,-443.38"/>
+<text text-anchor="middle" x="511.59" y="-427.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_angle</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_angle -->
+<g id="module~~m_mc_solver~~UsesGraph_edge20" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_angle</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C568.81,-543.46 592.01,-489.22 551.1,-453 550.01,-452.03 548.87,-451.1 547.69,-450.19"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="549.64,-447.28 539.38,-444.63 545.74,-453.1 549.64,-447.28"/>
+</g>
+<!-- module~m_ia_bond -->
+<g id="module~~m_mc_solver~~UsesGraph_node14" class="node">
+<title>module~m_ia_bond</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node14"><a xlink:href="../module/m_ia_bond.html" xlink:title="m_ia_bond">
+<polygon fill="#337ab7" stroke="#337ab7" points="543.98,-402.38 479.2,-402.38 479.2,-379.62 543.98,-379.62 543.98,-402.38"/>
+<text text-anchor="middle" x="511.59" y="-386.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_bond</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_bond -->
+<g id="module~~m_mc_solver~~UsesGraph_edge21" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_bond</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C553.42,-540.74 600.04,-462.42 551.1,-412 550.25,-411.13 549.36,-410.28 548.43,-409.46"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="550.71,-406.79 540.58,-403.71 546.58,-412.44 550.71,-406.79"/>
+</g>
+<!-- module~m_ia_dihedral -->
+<g id="module~~m_mc_solver~~UsesGraph_node15" class="node">
+<title>module~m_ia_dihedral</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node15"><a xlink:href="../module/m_ia_dihedral.html" xlink:title="m_ia_dihedral">
+<polygon fill="#337ab7" stroke="#337ab7" points="551.1,-484.38 472.08,-484.38 472.08,-461.62 551.1,-461.62 551.1,-484.38"/>
+<text text-anchor="middle" x="511.59" y="-468.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_dihedral</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_dihedral -->
+<g id="module~~m_mc_solver~~UsesGraph_edge22" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_dihedral</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C582.04,-545.81 585.23,-517.08 551.1,-494 549.3,-492.78 547.43,-491.58 545.51,-490.4"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="547.53,-487.52 537.13,-485.5 544,-493.57 547.53,-487.52"/>
+</g>
+<!-- module~m_ia_external -->
+<g id="module~~m_mc_solver~~UsesGraph_node16" class="node">
+<title>module~m_ia_external</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node16"><a xlink:href="../module/m_ia_external.html" xlink:title="m_ia_external">
+<polygon fill="#337ab7" stroke="#337ab7" points="551.1,-603.38 472.08,-603.38 472.08,-580.62 551.1,-580.62 551.1,-603.38"/>
+<text text-anchor="middle" x="511.59" y="-587.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_external</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_external -->
+<g id="module~~m_mc_solver~~UsesGraph_edge23" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_external</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C592.98,-547.75 560.71,-561.71 538.83,-574.36"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="537.27,-571.21 530.56,-579.41 540.92,-577.19 537.27,-571.21"/>
+</g>
+<!-- module~m_ia_tether -->
+<g id="module~~m_mc_solver~~UsesGraph_node17" class="node">
+<title>module~m_ia_tether</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node17"><a xlink:href="../module/m_ia_tether.html" xlink:title="m_ia_tether">
+<polygon fill="#337ab7" stroke="#337ab7" points="545.85,-681.38 477.33,-681.38 477.33,-658.62 545.85,-658.62 545.85,-681.38"/>
+<text text-anchor="middle" x="511.59" y="-665.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_tether</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_tether -->
+<g id="module~~m_mc_solver~~UsesGraph_edge24" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_tether</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C571.62,-543.96 589.24,-609.97 551.1,-645 548.54,-647.35 545.74,-649.63 542.84,-651.78"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="541,-648.8 534.75,-657.36 544.97,-654.57 541,-648.8"/>
+</g>
+<!-- module~m_ia_vdw -->
+<g id="module~~m_mc_solver~~UsesGraph_node19" class="node">
+<title>module~m_ia_vdw</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node19"><a xlink:href="../module/m_ia_vdw.html" xlink:title="m_ia_vdw">
+<polygon fill="#337ab7" stroke="#337ab7" points="541.35,-525.38 481.83,-525.38 481.83,-502.62 541.35,-502.62 541.35,-525.38"/>
+<text text-anchor="middle" x="511.59" y="-509.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_vdw</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_vdw -->
+<g id="module~~m_mc_solver~~UsesGraph_edge25" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_vdw</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C597.12,-548.48 569.68,-538.76 548.58,-530.16"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="550.13,-527.02 539.56,-526.38 547.43,-533.47 550.13,-527.02"/>
+</g>
+<!-- module~m_qsort -->
+<g id="module~~m_mc_solver~~UsesGraph_node20" class="node">
+<title>module~m_qsort</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node20"><a xlink:href="../module/m_qsort.html" xlink:title="m_qsort">
+<polygon fill="#337ab7" stroke="#337ab7" points="289.43,-363.38 235.43,-363.38 235.43,-340.62 289.43,-340.62 289.43,-363.38"/>
+<text text-anchor="middle" x="262.43" y="-347.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_qsort</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_qsort -->
+<g id="module~~m_mc_solver~~UsesGraph_edge28" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_qsort</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M695.66,-556.32C674.61,-557.37 647.96,-557.3 624.61,-553"/>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M622.61,-553C537.14,-537.27 621.26,-422.28 551.1,-371 512.23,-342.59 369.34,-346.15 300.7,-349.67"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="300.88,-346.16 291.08,-350.2 301.26,-353.15 300.88,-346.16"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~m_mc_solver~~UsesGraph_node12" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node12"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-187.38 0,-187.38 0,-164.62 85.77,-164.62 85.77,-187.38"/>
+<text text-anchor="middle" x="42.88" y="-171.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~m_logger&#45;&gt;iso_fortran_env -->
+<g id="module~~m_mc_solver~~UsesGraph_edge29" class="edge">
+<title>module~m_logger&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M818.67,-30.6C804.81,-26.62 787.7,-22.09 772.14,-19 707.29,-6.14 690.72,0 624.61,0 624.61,0 624.61,0 261.43,0 164.3,0 86.2,-107.34 56.64,-154.37"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="53.66,-152.53 51.43,-162.89 59.63,-156.19 53.66,-152.53"/>
+</g>
+<!-- module~m_timestamp -->
+<g id="module~~m_mc_solver~~UsesGraph_node23" class="node">
+<title>module~m_timestamp</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node23"><a xlink:href="../module/m_timestamp.html" xlink:title="m_timestamp">
+<polygon fill="#337ab7" stroke="#337ab7" points="772.14,-50.39 696.12,-50.39 696.12,-27.61 772.14,-27.61 772.14,-50.39"/>
+<text text-anchor="middle" x="734.13" y="-34.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_timestamp</text>
+</a>
+</g>
+</g>
+<!-- module~m_logger&#45;&gt;module~m_timestamp -->
+<g id="module~~m_mc_solver~~UsesGraph_edge30" class="edge">
+<title>module~m_logger&#45;&gt;module~m_timestamp</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M818.52,-39C807.99,-39 795.67,-39 783.78,-39"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="784.1,-35.5 774.1,-39 784.1,-42.5 784.1,-35.5"/>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge31" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M733.13,-707C683.13,-736.65 524.24,-715.67 472.08,-690 463.04,-685.55 424.92,-639.9 402.54,-612.5"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="405.33,-610.39 396.31,-604.85 399.9,-614.81 405.33,-610.39"/>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M845.14,-304.66C838.83,-366.97 805.67,-659.52 735.13,-707"/>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge32" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M846.01,-304.66C844.36,-366.99 833.37,-660.39 772.14,-721 724.93,-767.73 689.3,-729.88 624.61,-745"/>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_interaction -->
+<g id="module~~m_mc_solver~~UsesGraph_edge33" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M841.21,-304.85C823.92,-345.29 767.05,-478.32 744.48,-531.12"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="741.4,-529.42 740.69,-539.99 747.84,-532.17 741.4,-529.42"/>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_nbr_lists -->
+<g id="module~~m_mc_solver~~UsesGraph_edge34" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_nbr_lists</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M807.72,-282.98C786.46,-278.33 759.5,-273.84 735.13,-274"/>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge35" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M824.9,-281.24C810.44,-273.85 790.68,-264.84 772.14,-260 660.05,-230.72 624.47,-205.93 512.59,-236"/>
+</g>
+<!-- module~m_ran_num -->
+<g id="module~~m_mc_solver~~UsesGraph_node21" class="node">
+<title>module~m_ran_num</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node21"><a xlink:href="../module/m_ran_num.html" xlink:title="m_ran_num">
+<polygon fill="#337ab7" stroke="#337ab7" points="768.76,-128.38 699.5,-128.38 699.5,-105.61 768.76,-105.61 768.76,-128.38"/>
+<text text-anchor="middle" x="734.13" y="-112.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ran_num</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_ran_num -->
+<g id="module~~m_mc_solver~~UsesGraph_edge36" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_ran_num</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M824.1,-281.34C818.41,-277.62 812.63,-273.12 808.14,-268 773.9,-229 751.95,-171.11 741.77,-139.54"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="745.2,-138.78 738.89,-130.27 738.51,-140.86 745.2,-138.78"/>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge37" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M621.25,-286.8C614.27,-346.23 581.75,-612.89 551.1,-690 545.77,-703.42 537.03,-716.94 529.22,-727.55"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="526.67,-725.12 523.36,-735.18 532.23,-729.38 526.67,-725.12"/>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge38" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M607.18,-263.24C586.12,-248.65 547.03,-226.74 512.59,-236"/>
+</g>
+<!-- module~m_table -->
+<g id="module~~m_mc_solver~~UsesGraph_node22" class="node">
+<title>module~m_table</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node22"><a xlink:href="../module/m_table.html" xlink:title="m_table">
+<polygon fill="#337ab7" stroke="#337ab7" points="538.59,-286.38 484.59,-286.38 484.59,-263.62 538.59,-263.62 538.59,-286.38"/>
+<text text-anchor="middle" x="511.59" y="-270.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_table</text>
+</a>
+</g>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_table -->
+<g id="module~~m_mc_solver~~UsesGraph_edge39" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_table</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M590.2,-275C577.67,-275 563.26,-275 550.29,-275"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="550.38,-271.5 540.38,-275 550.38,-278.5 550.38,-271.5"/>
+</g>
+<!-- module~m_vector -->
+<g id="module~~m_mc_solver~~UsesGraph_node25" class="node">
+<title>module~m_vector</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node25"><a xlink:href="../module/m_vector.html" xlink:title="m_vector">
+<polygon fill="#337ab7" stroke="#337ab7" points="412.83,-324.38 357.06,-324.38 357.06,-301.62 412.83,-301.62 412.83,-324.38"/>
+<text text-anchor="middle" x="384.94" y="-308.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_vector</text>
+</a>
+</g>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_vector -->
+<g id="module~~m_mc_solver~~UsesGraph_edge40" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_vector</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M590.13,-285.3C577.99,-288.83 564.01,-292.51 551.1,-295 508.16,-303.29 458.15,-308.07 424.51,-310.6"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="424.56,-307.08 414.84,-311.29 425.06,-314.06 424.56,-307.08"/>
+</g>
+<!-- module~m_precision&#45;&gt;iso_fortran_env -->
+<g id="module~~m_mc_solver~~UsesGraph_edge41" class="edge">
+<title>module~m_precision&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#3200ff" stroke-dasharray="5,2" d="M150.61,-440.14C133.53,-397.85 75.41,-254.01 52.89,-198.3"/>
+<polygon fill="#3200ff" stroke="#3200ff" points="56.22,-197.18 49.23,-189.22 49.73,-199.8 56.22,-197.18"/>
+</g>
+<!-- module~m_stats_io&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge42" class="edge">
+<title>module~m_stats_io&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M591.7,-789.53C569.33,-792.41 538.6,-794.03 512.59,-787"/>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M510.59,-787C492.17,-782.02 485.55,-781.52 472.08,-768 427.63,-723.41 402.43,-651.3 391.88,-614.77"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="395.3,-614 389.26,-605.3 388.55,-615.87 395.3,-614"/>
+</g>
+<!-- module~m_stats_io&#45;&gt;module~m_globals -->
+<g id="module~~m_mc_solver~~UsesGraph_edge43" class="edge">
+<title>module~m_stats_io&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M591.67,-773.88C579.68,-769.95 565.78,-765.4 553.01,-761.23"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="554.19,-757.93 543.6,-758.15 552.02,-764.58 554.19,-757.93"/>
+</g>
+<!-- module~m_stats_io&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge44" class="edge">
+<title>module~m_stats_io&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M383.94,-825C219.25,-824.78 170.91,-556.01 160.07,-474.9"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="163.56,-474.55 158.83,-465.07 156.61,-475.43 163.56,-474.55"/>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M510.59,-787C454.68,-771.88 441.85,-840.14 385.94,-825"/>
+</g>
+<!-- module~m_stats_io&#45;&gt;module~m_strings -->
+<g id="module~~m_mc_solver~~UsesGraph_edge45" class="edge">
+<title>module~m_stats_io&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M601.66,-795.75C596.8,-798.65 591.7,-801.84 587.1,-805 568.91,-817.49 549.4,-833.03 534.9,-845.02"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="532.76,-842.26 527.33,-851.36 537.25,-847.63 532.76,-842.26"/>
+</g>
+<!-- module~m_strings&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge46" class="edge">
+<title>module~m_strings&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0098" stroke-dasharray="5,2" d="M487.83,-852.32C463.33,-840.85 422.9,-825.05 385.94,-825"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge47" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#ff6d00" stroke-dasharray="5,2" d="M482.54,-443.88C478.64,-446.44 474.98,-449.47 472.08,-453 438.31,-494.02 470.59,-526.6 436.08,-567 433.85,-569.61 431.27,-571.98 428.5,-574.13"/>
+<polygon fill="#ff6d00" stroke="#ff6d00" points="426.86,-571.01 420.37,-579.39 430.67,-576.89 426.86,-571.01"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge49" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff6d00" stroke-dasharray="5,2" d="M483.54,-420.2C452.47,-407.38 403.52,-389.66 385.94,-397"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge48" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#ff6d00" stroke-dasharray="5,2" d="M487.94,-443.78C482.66,-446.68 477.12,-449.86 472.08,-453 450.77,-466.3 427.58,-482.84 410.64,-495.35"/>
+<polygon fill="#ff6d00" stroke="#ff6d00" points="408.59,-492.51 402.66,-501.29 412.77,-498.12 408.59,-492.51"/>
+</g>
+<!-- module~m_spline -->
+<g id="module~~m_mc_solver~~UsesGraph_node28" class="node">
+<title>module~m_spline</title>
+<g id="a_module~~m_mc_solver~~UsesGraph_node28"><a xlink:href="../module/m_spline.html" xlink:title="m_spline">
+<polygon fill="#337ab7" stroke="#337ab7" points="412.08,-447.38 357.81,-447.38 357.81,-424.62 412.08,-424.62 412.08,-447.38"/>
+<text text-anchor="middle" x="384.94" y="-431.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_spline</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_spline -->
+<g id="module~~m_mc_solver~~UsesGraph_edge50" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#ff6d00" stroke-dasharray="5,2" d="M477.84,-433.05C461.2,-433.59 440.89,-434.24 423.6,-434.79"/>
+<polygon fill="#ff6d00" stroke="#ff6d00" points="423.59,-431.29 413.71,-435.11 423.82,-438.29 423.59,-431.29"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge51" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M482.3,-402.68C478.43,-405.28 474.84,-408.36 472.08,-412 429.29,-468.31 479.9,-511.49 436.08,-567 434.14,-569.46 431.9,-571.69 429.46,-573.72"/>
+<polygon fill="#ffda00" stroke="#ffda00" points="427.49,-570.82 421.2,-579.34 431.43,-576.61 427.49,-570.82"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge53" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M478.82,-386.73C452.82,-384.57 415.63,-384.6 385.94,-397"/>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M261.43,-553C221.29,-537.8 188.47,-498.04 171.03,-473.18"/>
+<polygon fill="#ffda00" stroke="#ffda00" points="174.07,-471.43 165.57,-465.11 168.28,-475.35 174.07,-471.43"/>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M383.94,-397C361.96,-406.18 351.58,-400.12 333.81,-416 282.76,-461.61 327.44,-577.25 263.43,-553"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge52" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M485.64,-402.76C480.92,-405.49 476.18,-408.6 472.08,-412 452.63,-428.13 452.34,-436.66 436.08,-456 425.37,-468.73 413.17,-482.86 403.48,-493.98"/>
+<polygon fill="#ffda00" stroke="#ffda00" points="400.96,-491.55 397.02,-501.38 406.23,-496.15 400.96,-491.55"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_spline -->
+<g id="module~~m_mc_solver~~UsesGraph_edge54" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#ffda00" stroke-dasharray="5,2" d="M478.81,-402.47C461.73,-408.64 440.58,-416.28 422.78,-422.7"/>
+<polygon fill="#ffda00" stroke="#ffda00" points="421.84,-419.32 413.62,-426.01 424.21,-425.9 421.84,-419.32"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge55" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#b6ff00" stroke-dasharray="5,2" d="M483.79,-484.78C479.55,-487.41 475.45,-490.48 472.08,-494 447.03,-520.1 461.6,-541.36 436.08,-567 433.44,-569.65 430.46,-572.07 427.3,-574.27"/>
+<polygon fill="#b6ff00" stroke="#b6ff00" points="425.5,-571.27 418.75,-579.43 429.12,-577.26 425.5,-571.27"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge57" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#b6ff00" stroke-dasharray="5,2" d="M471.71,-471.36C434.75,-471.21 378.35,-474.75 333.81,-494 296.34,-510.19 301.67,-567.28 263.43,-553"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge56" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#b6ff00" stroke-dasharray="5,2" d="M474.54,-484.86C460.44,-489.5 444.15,-494.85 429.42,-499.7"/>
+<polygon fill="#b6ff00" stroke="#b6ff00" points="428.36,-496.36 419.95,-502.81 430.54,-503.01 428.36,-496.36"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge58" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#48ff00" stroke-dasharray="5,2" d="M471.83,-592C464.07,-592 455.74,-592 447.42,-592"/>
+<polygon fill="#48ff00" stroke="#48ff00" points="447.67,-588.5 437.67,-592 447.67,-595.5 447.67,-588.5"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge60" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#48ff00" stroke-dasharray="5,2" d="M487.83,-580.3C463.33,-568.81 422.9,-553 385.94,-553"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge59" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#48ff00" stroke-dasharray="5,2" d="M495.65,-580.32C480.93,-569.07 457.59,-551.9 436.08,-539 431.47,-536.24 426.52,-533.5 421.59,-530.91"/>
+<polygon fill="#48ff00" stroke="#48ff00" points="423.45,-527.93 412.95,-526.52 420.28,-534.18 423.45,-527.93"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge61" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00ff24" stroke-dasharray="5,2" d="M491.96,-658.36C485.58,-654.25 478.44,-649.53 472.08,-645 455.56,-633.25 453.23,-627.8 436.08,-617 431.58,-614.17 426.72,-611.41 421.86,-608.82"/>
+<polygon fill="#00ff24" stroke="#00ff24" points="423.83,-605.89 413.33,-604.45 420.64,-612.13 423.83,-605.89"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge63" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ff24" stroke-dasharray="5,2" d="M477.12,-663.04C440.37,-654.5 380.39,-637.89 333.81,-612 298.13,-592.17 301.6,-567.46 263.43,-553"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge62" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#00ff24" stroke-dasharray="5,2" d="M502.17,-658.29C494.04,-646.77 481.6,-628.55 472.08,-612 454.04,-580.65 461.6,-564.64 436.08,-539 433.44,-536.35 430.46,-533.93 427.3,-531.73"/>
+<polygon fill="#00ff24" stroke="#00ff24" points="429.12,-528.74 418.75,-526.57 425.5,-534.73 429.12,-528.74"/>
+</g>
+<!-- module~m_ia_types&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge64" class="edge">
+<title>module~m_ia_types&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ff91" stroke-dasharray="5,2" d="M359.52,-525.86C329.74,-539.62 281.2,-559.63 263.43,-553"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_constants_math -->
+<g id="module~~m_mc_solver~~UsesGraph_edge65" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M495.65,-525.68C480.93,-536.93 457.59,-554.1 436.08,-567 431.47,-569.76 426.52,-572.5 421.59,-575.09"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="420.28,-571.82 412.95,-579.48 423.45,-578.07 420.28,-571.82"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge67" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M487.83,-525.7C463.33,-537.19 422.9,-553 385.94,-553"/>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M383.94,-553C330.38,-553 313.52,-571.98 263.43,-553"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_ia_types -->
+<g id="module~~m_mc_solver~~UsesGraph_edge66" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M481.37,-514C466.05,-514 446.97,-514 429.91,-514"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="430.01,-510.5 420.01,-514 430.01,-517.5 430.01,-510.5"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_spline -->
+<g id="module~~m_mc_solver~~UsesGraph_edge68" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M488.41,-502.33C483.02,-499.37 477.3,-496.14 472.08,-493 451.53,-480.63 428.94,-465.63 412.06,-454.12"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="414.3,-451.42 404.08,-448.65 410.35,-457.19 414.3,-451.42"/>
+</g>
+<!-- module~m_qsort&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge69" class="edge">
+<title>module~m_qsort&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#0091ff" stroke-dasharray="5,2" d="M249.08,-363.86C231.49,-380.78 198.98,-412.03 177.78,-432.41"/>
+<polygon fill="#0091ff" stroke="#0091ff" points="175.6,-429.65 170.82,-439.1 180.46,-434.7 175.6,-429.65"/>
+</g>
+<!-- module~m_ran_num&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge72" class="edge">
+<title>module~m_ran_num&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#0024ff" stroke-dasharray="5,2" d="M699.31,-109.05C676.8,-105.6 647.32,-104.74 624.61,-117"/>
+</g>
+<!-- mkl_vsl -->
+<g id="module~~m_mc_solver~~UsesGraph_node26" class="node">
+<title>mkl_vsl</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="650.61,-208.38 596.61,-208.38 596.61,-185.62 650.61,-185.62 650.61,-208.38"/>
+<text text-anchor="middle" x="623.61" y="-192.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_vsl</text>
+</g>
+<!-- module~m_ran_num&#45;&gt;mkl_vsl -->
+<g id="module~~m_mc_solver~~UsesGraph_edge70" class="edge">
+<title>module~m_ran_num&#45;&gt;mkl_vsl</title>
+<path fill="none" stroke="#0024ff" stroke-dasharray="5,2" d="M719.86,-128.7C705.57,-141.07 681.94,-160.85 660.12,-176 658.54,-177.1 656.91,-178.19 655.24,-179.28"/>
+<polygon fill="#0024ff" stroke="#0024ff" points="653.51,-176.23 646.87,-184.48 657.21,-182.17 653.51,-176.23"/>
+</g>
+<!-- mkl_vsl_type -->
+<g id="module~~m_mc_solver~~UsesGraph_node27" class="node">
+<title>mkl_vsl_type</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="660.12,-167.38 587.1,-167.38 587.1,-144.62 660.12,-144.62 660.12,-167.38"/>
+<text text-anchor="middle" x="623.61" y="-151.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_vsl_type</text>
+</g>
+<!-- module~m_ran_num&#45;&gt;mkl_vsl_type -->
+<g id="module~~m_mc_solver~~UsesGraph_edge71" class="edge">
+<title>module~m_ran_num&#45;&gt;mkl_vsl_type</title>
+<path fill="none" stroke="#0024ff" stroke-dasharray="5,2" d="M700.28,-128.81C690.08,-132.47 678.67,-136.57 667.88,-140.45"/>
+<polygon fill="#0024ff" stroke="#0024ff" points="667,-137.05 658.78,-143.72 669.37,-143.63 667,-137.05"/>
+</g>
+<!-- module~m_table&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge73" class="edge">
+<title>module~m_table&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#4800ff" stroke-dasharray="5,2" d="M484.29,-273.56C459.03,-272.47 419.83,-271.54 385.94,-274"/>
+</g>
+<!-- module~m_table&#45;&gt;module~m_vector -->
+<g id="module~~m_mc_solver~~UsesGraph_edge74" class="edge">
+<title>module~m_table&#45;&gt;module~m_vector</title>
+<path fill="none" stroke="#4800ff" stroke-dasharray="5,2" d="M484.16,-283.06C466.71,-288.38 443.58,-295.43 424.15,-301.35"/>
+<polygon fill="#4800ff" stroke="#4800ff" points="423.2,-297.98 414.65,-304.25 425.24,-304.68 423.2,-297.98"/>
+</g>
+<!-- module~m_trajectory&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge75" class="edge">
+<title>module~m_trajectory&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff00da" stroke-dasharray="5,2" d="M255.83,-657.33C239.18,-622.6 189.74,-519.46 167.94,-473.97"/>
+<polygon fill="#ff00da" stroke="#ff00da" points="171.16,-472.59 163.68,-465.09 164.85,-475.62 171.16,-472.59"/>
+</g>
+<!-- module~m_vector&#45;&gt;module~m_precision -->
+<g id="module~~m_mc_solver~~UsesGraph_edge76" class="edge">
+<title>module~m_vector&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff006d" stroke-dasharray="5,2" d="M360.36,-301.18C330.49,-286.94 280.8,-265.86 263.43,-274"/>
+</g>
+<!-- module~m_vector&#45;&gt;module~m_qsort -->
+<g id="module~~m_mc_solver~~UsesGraph_edge77" class="edge">
+<title>module~m_vector&#45;&gt;module~m_qsort</title>
+<path fill="none" stroke="#ff006d" stroke-dasharray="5,2" d="M356.6,-321.85C340.03,-327.21 318.68,-334.12 300.6,-339.97"/>
+<polygon fill="#ff006d" stroke="#ff006d" points="299.71,-336.58 291.28,-342.99 301.87,-343.24 299.71,-336.58"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panmodulem_mc_solverUsesGraph = svgPanZoom('#modulem_mc_solverUsesGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_mc_solver~~UsedByGraph Pages: 1 -->
+<svg id="modulem_mc_solverUsedByGraph" width="263pt" height="50pt"
+ viewBox="0.00 0.00 263.27 49.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_mc_solver~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 45.77)">
+<title>module~~m_mc_solver~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-45.77 259.27,-45.77 259.27,4 -4,4"/>
+<!-- module~m_mc_solver -->
+<g id="module~~m_mc_solver~~UsedByGraph_node1" class="node">
+<title>module~m_mc_solver</title>
+<polygon fill="none" stroke="black" points="75.27,-41.77 0,-41.77 0,-19 75.27,-19 75.27,-41.77"/>
+<text text-anchor="middle" x="37.63" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_mc_solver</text>
+</g>
+<!-- module~m_setup -->
+<g id="module~~m_mc_solver~~UsedByGraph_node2" class="node">
+<title>module~m_setup</title>
+<g id="a_module~~m_mc_solver~~UsedByGraph_node2"><a xlink:href="../module/m_setup.html" xlink:title="m_setup">
+<polygon fill="#337ab7" stroke="#337ab7" points="165.27,-22.77 111.27,-22.77 111.27,0 165.27,0 165.27,-22.77"/>
+<text text-anchor="middle" x="138.27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_setup</text>
+</a>
+</g>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_mc_solver~~UsedByGraph_edge1" class="edge">
+<title>module~m_setup&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M110.84,-16.48C103.38,-17.91 95.03,-19.52 86.73,-21.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="86.17,-17.66 77.01,-22.99 87.49,-24.54 86.17,-17.66"/>
+</g>
+<!-- program~main -->
+<g id="module~~m_mc_solver~~UsedByGraph_node3" class="node">
+<title>program~main</title>
+<g id="a_module~~m_mc_solver~~UsedByGraph_node3"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="255.27,-41.77 201.27,-41.77 201.27,-19 255.27,-19 255.27,-41.77"/>
+<text text-anchor="middle" x="228.27" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_mc_solver~~UsedByGraph_edge2" class="edge">
+<title>program~main&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M201.03,-30.9C189.99,-31.1 177,-31.29 165.27,-31.39 141.27,-31.58 135.27,-31.55 111.27,-31.39 103.38,-31.33 95.02,-31.24 86.87,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="87.14,-27.65 77.1,-31.01 87.05,-34.64 87.14,-27.65"/>
+</g>
+<!-- program~main&#45;&gt;module~m_setup -->
+<g id="module~~m_mc_solver~~UsedByGraph_edge3" class="edge">
+<title>program~main&#45;&gt;module~m_setup</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M200.87,-24.68C193.3,-23.05 184.89,-21.24 176.79,-19.49"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="177.65,-16.09 167.13,-17.4 176.17,-22.93 177.65,-16.09"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+
+
+
+
+
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-mcs_init"></span> <h3>public  subroutine <a href='../proc/mcs_init.html'>mcs_init</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-mcs_finish"></span> <h3>public  subroutine <a href='../proc/mcs_finish.html'>mcs_finish</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-mcs_run"></span> <h3>public  subroutine <a href='../proc/mcs_run.html'>mcs_run</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~33"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

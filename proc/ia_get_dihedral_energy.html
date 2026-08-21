@@ -1,0 +1,634 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>ia_get_dihedral_energy &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>ia_get_dihedral_energy
+      <small>Subroutine</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.2% of total for procedures.">13 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_ia_dihedral.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_ia_dihedral.f90.html'>m_ia_dihedral.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/m_ia_dihedral.html'>m_ia_dihedral</a></li>
+            <li class="breadcrumb-item active" aria-current="page">ia_get_dihedral_energy</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>public  subroutine ia_get_dihedral_energy(ri, rj, rk, rl, specs, enrg)  
+</h2>
+    
+
+    <p>Calculates the energy due to a dihedral.</p>
+
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ri~16"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ri</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-rj~13"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>rj</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-rk~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>rk</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-rl~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>rl</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~26"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~30"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~ia_get_dihedral_energy~~CalledByGraph Pages: 1 -->
+<svg id="procia_get_dihedral_energyCalledByGraph" width="620pt" height="318pt"
+ viewBox="0.00 0.00 620.06 317.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 313.77)">
+<title>proc~~ia_get_dihedral_energy~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-313.77 616.06,-313.77 616.06,4 -4,4"/>
+<!-- proc~ia_get_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node1" class="node">
+<title>proc~ia_get_dihedral_energy</title>
+<polygon fill="none" stroke="black" points="612.06,-185.77 488.04,-185.77 488.04,-163 612.06,-163 612.06,-185.77"/>
+<text text-anchor="middle" x="550.05" y="-170.03" font-family="Helvetica,sans-Serif" font-size="10.50">ia_get_dihedral_energy</text>
+</g>
+<!-- proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node2" class="node">
+<title>proc~ia_calc_atm_dihedral_energy</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node2"><a xlink:href="../proc/ia_calc_atm_dihedral_energy.html" xlink:title="ia_calc_atm_dihedral_energy">
+<polygon fill="#d9534f" stroke="#d9534f" points="452.04,-165.77 300.27,-165.77 300.27,-143 452.04,-143 452.04,-165.77"/>
+<text text-anchor="middle" x="376.16" y="-150.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_calc_atm_dihedral_energy</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_atm_dihedral_energy&#45;&gt;proc~ia_get_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge1" class="edge">
+<title>proc~ia_calc_atm_dihedral_energy&#45;&gt;proc~ia_get_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M452.3,-163.13C460.34,-164.06 468.52,-165.01 476.53,-165.95"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="475.88,-169.4 486.22,-167.07 476.69,-162.44 475.88,-169.4"/>
+</g>
+<!-- proc~ia_calc_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node3" class="node">
+<title>proc~ia_calc_dihedral_energy</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node3"><a xlink:href="../proc/ia_calc_dihedral_energy.html" xlink:title="ia_calc_dihedral_energy">
+<polygon fill="#d9534f" stroke="#d9534f" points="440.04,-257.77 312.27,-257.77 312.27,-235 440.04,-235 440.04,-257.77"/>
+<text text-anchor="middle" x="376.16" y="-242.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_calc_dihedral_energy</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_dihedral_energy&#45;&gt;proc~ia_get_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge2" class="edge">
+<title>proc~ia_calc_dihedral_energy&#45;&gt;proc~ia_get_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M405.16,-234.66C433.79,-222.66 478.48,-203.94 510.46,-190.55"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="511.51,-193.9 519.38,-186.81 508.8,-187.45 511.51,-193.9"/>
+</g>
+<!-- proc~ia_calc_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node4" class="node">
+<title>proc~ia_calc_energy</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node4"><a xlink:href="../proc/ia_calc_energy.html" xlink:title="ia_calc_energy">
+<polygon fill="#d9534f" stroke="#d9534f" points="263.89,-309.77 180.38,-309.77 180.38,-287 263.89,-287 263.89,-309.77"/>
+<text text-anchor="middle" x="222.13" y="-294.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_calc_energy</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_energy&#45;&gt;proc~ia_calc_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge10" class="edge">
+<title>proc~ia_calc_energy&#45;&gt;proc~ia_calc_dihedral_energy</title>
+<path fill="none" stroke="#00ffff" d="M257.63,-286.59C279.03,-279.26 306.77,-269.78 329.92,-261.86"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="330.77,-265.27 339.1,-258.72 328.51,-258.64 330.77,-265.27"/>
+</g>
+<!-- proc~mcm_crnk -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node5" class="node">
+<title>proc~mcm_crnk</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node5"><a xlink:href="../proc/mcm_crnk.html" xlink:title="mcm_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="252.64,-268.77 191.62,-268.77 191.62,-246 252.64,-246 252.64,-268.77"/>
+<text text-anchor="middle" x="222.13" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_crnk&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge3" class="edge">
+<title>proc~mcm_crnk&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M247.86,-245.6C253.36,-242.75 259.09,-239.59 264.27,-236.38 296.01,-216.73 330.22,-190.6 352.12,-173.17"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="354.2,-175.99 359.8,-167 349.81,-170.53 354.2,-175.99"/>
+</g>
+<!-- proc~mcm_dbl_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node6" class="node">
+<title>proc~mcm_dbl_pivot</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node6"><a xlink:href="../proc/mcm_dbl_pivot.html" xlink:title="mcm_dbl_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="263.89,-227.77 180.38,-227.77 180.38,-205 263.89,-205 263.89,-227.77"/>
+<text text-anchor="middle" x="222.13" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_dbl_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_dbl_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge4" class="edge">
+<title>proc~mcm_dbl_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M252.09,-204.58C275.79,-194.91 309.55,-181.14 335.71,-170.47"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="336.71,-173.84 344.65,-166.83 334.07,-167.36 336.71,-173.84"/>
+</g>
+<!-- proc~mcm_dspl -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node7" class="node">
+<title>proc~mcm_dspl</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node7"><a xlink:href="../proc/mcm_dspl.html" xlink:title="mcm_dspl">
+<polygon fill="#d9534f" stroke="#d9534f" points="252.27,-186.77 192,-186.77 192,-164 252.27,-164 252.27,-186.77"/>
+<text text-anchor="middle" x="222.13" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_dspl</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_dspl&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge5" class="edge">
+<title>proc~mcm_dspl&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M252.45,-171.34C263.1,-169.86 275.74,-168.12 288.81,-166.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="288.91,-169.83 298.34,-165 287.96,-162.9 288.91,-169.83"/>
+</g>
+<!-- proc~mcm_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node8" class="node">
+<title>proc~mcm_pivot</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node8"><a xlink:href="../proc/mcm_pivot.html" xlink:title="mcm_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="253.77,-145.77 190.5,-145.77 190.5,-123 253.77,-123 253.77,-145.77"/>
+<text text-anchor="middle" x="222.13" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge6" class="edge">
+<title>proc~mcm_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M254.27,-138.48C264.44,-139.82 276.29,-141.38 288.51,-142.99"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="287.93,-146.44 298.3,-144.27 288.84,-139.5 287.93,-146.44"/>
+</g>
+<!-- proc~mcm_res_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node9" class="node">
+<title>proc~mcm_res_pivot</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node9"><a xlink:href="../proc/mcm_res_pivot.html" xlink:title="mcm_res_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="264.27,-104.77 180,-104.77 180,-82 264.27,-82 264.27,-104.77"/>
+<text text-anchor="middle" x="222.13" y="-89.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_res_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_res_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge7" class="edge">
+<title>proc~mcm_res_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M252.45,-105.15C275.92,-114.57 309.11,-127.88 335.05,-138.29"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="333.69,-141.52 344.27,-141.99 336.29,-135.02 333.69,-141.52"/>
+</g>
+<!-- proc~mcm_sc_crnk -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node10" class="node">
+<title>proc~mcm_sc_crnk</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node10"><a xlink:href="../proc/mcm_sc_crnk.html" xlink:title="mcm_sc_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="260.89,-63.77 183.38,-63.77 183.38,-41 260.89,-41 260.89,-63.77"/>
+<text text-anchor="middle" x="222.13" y="-48.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_sc_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_sc_crnk&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge8" class="edge">
+<title>proc~mcm_sc_crnk&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M247.85,-64.2C253.35,-67.04 259.08,-70.19 264.27,-73.38 295.76,-92.75 329.78,-118.37 351.72,-135.57"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="349.41,-138.21 359.43,-141.66 353.75,-132.72 349.41,-138.21"/>
+</g>
+<!-- proc~mcm_sc_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node11" class="node">
+<title>proc~mcm_sc_pivot</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node11"><a xlink:href="../proc/mcm_sc_pivot.html" xlink:title="mcm_sc_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="262.02,-22.77 182.25,-22.77 182.25,0 262.02,0 262.02,-22.77"/>
+<text text-anchor="middle" x="222.13" y="-7.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_sc_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_sc_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge9" class="edge">
+<title>proc~mcm_sc_pivot&#45;&gt;proc~ia_calc_atm_dihedral_energy</title>
+<path fill="none" stroke="#ff0000" d="M249.66,-23.14C254.71,-25.86 259.81,-28.98 264.27,-32.38 303.59,-62.44 340.38,-107.55 360.12,-133.67"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="357.14,-135.53 365.92,-141.46 362.76,-131.35 357.14,-135.53"/>
+</g>
+<!-- proc~mcs_run -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node12" class="node">
+<title>proc~mcs_run</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node12"><a xlink:href="../proc/mcs_run.html" xlink:title="mcs_run">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-165.77 90,-165.77 90,-143 144,-143 144,-165.77"/>
+<text text-anchor="middle" x="117" y="-150.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcs_run</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~ia_calc_energy -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge11" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~ia_calc_energy</title>
+<path fill="none" stroke="#ff0000" d="M121.17,-166.01C128.16,-189.71 146.94,-244.16 180,-277.38 180.88,-278.27 181.8,-279.12 182.76,-279.94"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="180.69,-282.77 190.87,-285.68 184.73,-277.05 180.69,-282.77"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_crnk -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge12" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_crnk</title>
+<path fill="none" stroke="#ffbf00" d="M124.47,-166.03C134.5,-183.23 155.25,-215.63 180,-236.38 181.44,-237.59 182.95,-238.75 184.52,-239.86"/>
+<polygon fill="#ffbf00" stroke="#ffbf00" points="182.3,-242.6 192.64,-244.91 186,-236.66 182.3,-242.6"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_dbl_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge13" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_dbl_pivot</title>
+<path fill="none" stroke="#7fff00" d="M134.78,-166.22C147.07,-174.71 164.28,-186.22 180,-195.38 182.28,-196.71 184.65,-198.05 187.06,-199.37"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="185.15,-202.32 195.63,-203.91 188.43,-196.13 185.15,-202.32"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_dspl -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge14" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_dspl</title>
+<path fill="none" stroke="#00ff3f" d="M144.29,-159.74C155.35,-161.99 168.47,-164.66 180.71,-167.15"/>
+<polygon fill="#00ff3f" stroke="#00ff3f" points="179.63,-170.51 190.13,-169.07 181.03,-163.65 179.63,-170.51"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge15" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_pivot</title>
+<path fill="none" stroke="#00ffff" d="M144.29,-149.29C154.88,-147.23 167.35,-144.82 179.13,-142.53"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="179.49,-146.03 188.64,-140.69 178.16,-139.15 179.49,-146.03"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_res_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge16" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_res_pivot</title>
+<path fill="none" stroke="#003fff" d="M135.34,-142.52C147.62,-134.3 164.57,-123.27 180,-114.38 182.29,-113.07 184.66,-111.74 187.07,-110.43"/>
+<polygon fill="#003fff" stroke="#003fff" points="188.44,-113.67 195.65,-105.9 185.17,-107.48 188.44,-113.67"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_sc_crnk -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge17" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_sc_crnk</title>
+<path fill="none" stroke="#7f00ff" d="M124.67,-142.6C134.81,-125.55 155.51,-93.79 180,-73.38 181.44,-72.19 182.96,-71.03 184.53,-69.92"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="186.01,-73.12 192.66,-64.88 182.31,-67.18 186.01,-73.12"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_sc_pivot -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge18" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_sc_pivot</title>
+<path fill="none" stroke="#ff00bf" d="M121.2,-142.85C128.24,-119.35 147.1,-65.34 180,-32.38 180.88,-31.51 181.8,-30.66 182.76,-29.83"/>
+<polygon fill="#ff00bf" stroke="#ff00bf" points="184.73,-32.72 190.88,-24.1 180.7,-27.01 184.73,-32.72"/>
+</g>
+<!-- program~main -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_node13" class="node">
+<title>program~main</title>
+<g id="a_proc~~ia_get_dihedral_energy~~CalledByGraph_node13"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-165.77 0,-165.77 0,-143 54,-143 54,-165.77"/>
+<text text-anchor="middle" x="27" y="-150.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~mcs_run -->
+<g id="proc~~ia_get_dihedral_energy~~CalledByGraph_edge19" class="edge">
+<title>program~main&#45;&gt;proc~mcs_run</title>
+<path fill="none" stroke="#ff0000" d="M54.4,-154.38C61.89,-154.38 70.18,-154.38 78.2,-154.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.1,-157.89 88.1,-154.39 78.1,-150.89 78.1,-157.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

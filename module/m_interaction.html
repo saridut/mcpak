@@ -1,0 +1,1703 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>m_interaction &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>m_interaction
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 4.7% of total for modules and submodules.">367 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_interaction.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_interaction.f90.html'>m_interaction.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">m_interaction</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#vars-0"
+         aria-expanded="false" aria-controls="vars-0">
+         <h4 class="card-header bg-primary text-white">Variables</h4>
+      </a>
+      <div id="vars-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_interaction.html#variable-xbuf">xbuf</a>
+            <a class="list-group-item" href="../module/m_interaction.html#variable-indx_xsorted">indx_xsorted</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_setup">ia_setup</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_energy">ia_calc_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_vdw_energy">ia_calc_vdw_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_vdw_energy_vl">ia_calc_vdw_energy_vl</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_vdw_energy">ia_calc_atm_vdw_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_vdw_energy_vl">ia_calc_atm_vdw_energy_vl</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_bond_energy">ia_calc_bond_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_bond_energy">ia_calc_atm_bond_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_angle_energy">ia_calc_angle_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_angle_energy">ia_calc_atm_angle_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_dihedral_energy">ia_calc_dihedral_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_dihedral_energy">ia_calc_atm_dihedral_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_tether_energy">ia_calc_tether_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_atm_tether_energy">ia_calc_atm_tether_energy</a>
+            <a class="list-group-item" href="../module/m_interaction.html#proc-ia_calc_external_energy">ia_calc_external_energy</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>This module provides the potentials listed below. Parameters for each
+potential is given by the vector <code>params</code> of maximum length <code>mxparam</code>.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='m_nbr_lists.html'>m_nbr_lists</a></li>
+                  <li class="list-inline-item"><a href='m_ia_dihedral.html'>m_ia_dihedral</a></li>
+                  <li class="list-inline-item"><a href='m_ia_tether.html'>m_ia_tether</a></li>
+                  <li class="list-inline-item"><a href='m_ia_vdw.html'>m_ia_vdw</a></li>
+                  <li class="list-inline-item"><a href='m_globals.html'>m_globals</a></li>
+                  <li class="list-inline-item"><a href='m_constants_math.html'>m_constants_math</a></li>
+                  <li class="list-inline-item"><a href='m_ia_angle.html'>m_ia_angle</a></li>
+                  <li class="list-inline-item"><a href='m_qsort.html'>m_qsort</a></li>
+                  <li class="list-inline-item"><a href='m_ia_bond.html'>m_ia_bond</a></li>
+                  <li class="list-inline-item"><a href='m_ia_external.html'>m_ia_external</a></li>
+                  <li class="list-inline-item"><a href='m_precision.html'>m_precision</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_interaction~~UsesGraph Pages: 1 -->
+<svg id="modulem_interactionUsesGraph" width="641pt" height="394pt"
+ viewBox="0.00 0.00 641.00 393.54" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_interaction~~UsesGraph" class="graph" transform="scale(0.847189 0.847189) rotate(0) translate(4 460.52)">
+<title>module~~m_interaction~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-460.52 752.62,-460.52 752.62,4 -4,4"/>
+<!-- module~m_interaction -->
+<g id="module~~m_interaction~~UsesGraph_node1" class="node">
+<title>module~m_interaction</title>
+<polygon fill="none" stroke="black" points="748.62,-68.39 672.6,-68.39 672.6,-45.62 748.62,-45.62 748.62,-68.39"/>
+<text text-anchor="middle" x="710.61" y="-52.65" font-family="Helvetica,sans-Serif" font-size="10.50">m_interaction</text>
+</g>
+<!-- module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_node2" class="node">
+<title>module~m_constants_math</title>
+<g id="a_module~~m_interaction~~UsesGraph_node2"><a xlink:href="../module/m_constants_math.html" xlink:title="m_constants_math">
+<polygon fill="#337ab7" stroke="#337ab7" points="329.31,-289.39 227.04,-289.39 227.04,-266.62 329.31,-266.62 329.31,-289.39"/>
+<text text-anchor="middle" x="278.18" y="-273.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_constants_math</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge1" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C451.48,-290.94 387.09,-289.43 340.9,-285.58"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="341.35,-282.1 331.07,-284.69 340.72,-289.08 341.35,-282.1"/>
+</g>
+<!-- module~m_globals -->
+<g id="module~~m_interaction~~UsesGraph_node3" class="node">
+<title>module~m_globals</title>
+<g id="a_module~~m_interaction~~UsesGraph_node3"><a xlink:href="../module/m_globals.html" xlink:title="m_globals">
+<polygon fill="#337ab7" stroke="#337ab7" points="434.95,-127.39 374.69,-127.39 374.69,-104.62 434.95,-104.62 434.95,-127.39"/>
+<text text-anchor="middle" x="404.82" y="-111.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_globals</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_globals -->
+<g id="module~~m_interaction~~UsesGraph_edge2" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C437.87,-277.93 490.64,-187.42 444.33,-137 443.51,-136.1 442.63,-135.24 441.72,-134.4"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="444.06,-131.77 433.96,-128.57 439.86,-137.37 444.06,-131.77"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M705.67,-68.58C689.39,-114.08 622.76,-278.12 508.33,-278"/>
+</g>
+<!-- module~m_ia_angle -->
+<g id="module~~m_interaction~~UsesGraph_node4" class="node">
+<title>module~m_ia_angle</title>
+<g id="a_module~~m_interaction~~UsesGraph_node4"><a xlink:href="../module/m_ia_angle.html" xlink:title="m_ia_angle">
+<polygon fill="#337ab7" stroke="#337ab7" points="438.33,-410.39 371.31,-410.39 371.31,-387.62 438.33,-387.62 438.33,-410.39"/>
+<text text-anchor="middle" x="404.82" y="-394.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_angle</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_angle -->
+<g id="module~~m_interaction~~UsesGraph_edge3" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_angle</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C455.43,-290.01 482.32,-342.07 444.33,-378 443.3,-378.97 442.22,-379.91 441.1,-380.82"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="439.41,-377.74 433.18,-386.31 443.39,-383.49 439.41,-377.74"/>
+</g>
+<!-- module~m_ia_bond -->
+<g id="module~~m_interaction~~UsesGraph_node5" class="node">
+<title>module~m_ia_bond</title>
+<g id="a_module~~m_interaction~~UsesGraph_node5"><a xlink:href="../module/m_ia_bond.html" xlink:title="m_ia_bond">
+<polygon fill="#337ab7" stroke="#337ab7" points="437.2,-369.39 372.44,-369.39 372.44,-346.62 437.2,-346.62 437.2,-369.39"/>
+<text text-anchor="middle" x="404.82" y="-353.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_bond</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_bond -->
+<g id="module~~m_interaction~~UsesGraph_edge4" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_bond</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C469.31,-286.73 475.07,-314.59 444.33,-337 442.76,-338.14 441.13,-339.26 439.46,-340.36"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="437.68,-337.34 430.93,-345.5 441.3,-343.33 437.68,-337.34"/>
+</g>
+<!-- module~m_ia_dihedral -->
+<g id="module~~m_interaction~~UsesGraph_node6" class="node">
+<title>module~m_ia_dihedral</title>
+<g id="a_module~~m_interaction~~UsesGraph_node6"><a xlink:href="../module/m_ia_dihedral.html" xlink:title="m_ia_dihedral">
+<polygon fill="#337ab7" stroke="#337ab7" points="444.33,-250.39 365.31,-250.39 365.31,-227.62 444.33,-227.62 444.33,-250.39"/>
+<text text-anchor="middle" x="404.82" y="-234.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_dihedral</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_dihedral -->
+<g id="module~~m_interaction~~UsesGraph_edge5" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_dihedral</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C492.92,-281.16 461.7,-267.79 437.58,-255.86"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="439.27,-252.79 428.77,-251.39 436.11,-259.04 439.27,-252.79"/>
+</g>
+<!-- module~m_ia_external -->
+<g id="module~~m_interaction~~UsesGraph_node7" class="node">
+<title>module~m_ia_external</title>
+<g id="a_module~~m_interaction~~UsesGraph_node7"><a xlink:href="../module/m_ia_external.html" xlink:title="m_ia_external">
+<polygon fill="#337ab7" stroke="#337ab7" points="444.33,-209.39 365.31,-209.39 365.31,-186.62 444.33,-186.62 444.33,-209.39"/>
+<text text-anchor="middle" x="404.82" y="-193.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_external</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_external -->
+<g id="module~~m_interaction~~UsesGraph_edge6" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_external</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C469.31,-286.73 475.07,-241.41 444.33,-219 442.76,-217.86 441.13,-216.74 439.46,-215.64"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="441.3,-212.67 430.93,-210.5 437.68,-218.66 441.3,-212.67"/>
+</g>
+<!-- module~m_ia_tether -->
+<g id="module~~m_interaction~~UsesGraph_node8" class="node">
+<title>module~m_ia_tether</title>
+<g id="a_module~~m_interaction~~UsesGraph_node8"><a xlink:href="../module/m_ia_tether.html" xlink:title="m_ia_tether">
+<polygon fill="#337ab7" stroke="#337ab7" points="439.08,-168.39 370.56,-168.39 370.56,-145.62 439.08,-145.62 439.08,-168.39"/>
+<text text-anchor="middle" x="404.82" y="-152.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_tether</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_tether -->
+<g id="module~~m_interaction~~UsesGraph_edge7" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_tether</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C455.43,-290.01 482.32,-213.93 444.33,-178 443.3,-177.03 442.22,-176.09 441.1,-175.18"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="443.39,-172.51 433.18,-169.69 439.41,-178.26 443.39,-172.51"/>
+</g>
+<!-- module~m_ia_vdw -->
+<g id="module~~m_interaction~~UsesGraph_node9" class="node">
+<title>module~m_ia_vdw</title>
+<g id="a_module~~m_interaction~~UsesGraph_node9"><a xlink:href="../module/m_ia_vdw.html" xlink:title="m_ia_vdw">
+<polygon fill="#337ab7" stroke="#337ab7" points="434.58,-328.39 375.06,-328.39 375.06,-305.62 434.58,-305.62 434.58,-328.39"/>
+<text text-anchor="middle" x="404.82" y="-312.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_vdw</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_vdw -->
+<g id="module~~m_interaction~~UsesGraph_edge8" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_vdw</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C483.94,-283.28 459.89,-292.48 440.93,-300.62"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="439.53,-297.41 431.79,-304.64 442.35,-303.81 439.53,-297.41"/>
+</g>
+<!-- module~m_nbr_lists -->
+<g id="module~~m_interaction~~UsesGraph_node10" class="node">
+<title>module~m_nbr_lists</title>
+<g id="a_module~~m_interaction~~UsesGraph_node10"><a xlink:href="../module/m_nbr_lists.html" xlink:title="m_nbr_lists">
+<polygon fill="#337ab7" stroke="#337ab7" points="636.6,-68.39 570.33,-68.39 570.33,-45.62 636.6,-45.62 636.6,-68.39"/>
+<text text-anchor="middle" x="603.46" y="-52.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_nbr_lists</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_nbr_lists -->
+<g id="module~~m_interaction~~UsesGraph_edge9" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_nbr_lists</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M672.24,-57C664.47,-57 656.21,-57 648.23,-57"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="648.34,-53.5 638.34,-57 648.34,-60.5 648.34,-53.5"/>
+</g>
+<!-- module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_node11" class="node">
+<title>module~m_precision</title>
+<g id="a_module~~m_interaction~~UsesGraph_node11"><a xlink:href="../module/m_precision.html" xlink:title="m_precision">
+<polygon fill="#337ab7" stroke="#337ab7" points="191.04,-211.39 121.77,-211.39 121.77,-188.62 191.04,-188.62 191.04,-211.39"/>
+<text text-anchor="middle" x="156.41" y="-195.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_precision</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge10" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M506.33,-278C439.79,-294.07 499.42,-378.36 444.33,-419 384.87,-462.86 347.31,-466.58 279.18,-438"/>
+</g>
+<!-- module~m_qsort -->
+<g id="module~~m_interaction~~UsesGraph_node12" class="node">
+<title>module~m_qsort</title>
+<g id="a_module~~m_interaction~~UsesGraph_node12"><a xlink:href="../module/m_qsort.html" xlink:title="m_qsort">
+<polygon fill="#337ab7" stroke="#337ab7" points="305.18,-49.39 251.18,-49.39 251.18,-26.62 305.18,-26.62 305.18,-49.39"/>
+<text text-anchor="middle" x="278.18" y="-33.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_qsort</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_qsort -->
+<g id="module~~m_interaction~~UsesGraph_edge11" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_qsort</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M677.22,-45.18C616.07,-24.43 479.5,14.52 365.31,-6 348,-9.11 329.63,-15.48 314.31,-21.72"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="313,-18.47 305.16,-25.6 315.73,-24.92 313,-18.47"/>
+</g>
+<!-- module~m_constants_math&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge12" class="edge">
+<title>module~m_constants_math&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M251.17,-266.19C243.25,-262.29 234.64,-257.73 227.04,-253 210.64,-242.8 193.35,-229.66 180.11,-219.01"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="182.38,-216.35 172.42,-212.74 177.95,-221.77 182.38,-216.35"/>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge14" class="edge">
+<title>module~m_globals&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff8b00" stroke-dasharray="5,2" d="M379.85,-104.18C348.9,-89.65 296.9,-67.96 279.18,-77"/>
+</g>
+<!-- module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_node14" class="node">
+<title>module~m_ia_types</title>
+<g id="a_module~~m_interaction~~UsesGraph_node14"><a xlink:href="../module/m_ia_types.html" xlink:title="m_ia_types">
+<polygon fill="#337ab7" stroke="#337ab7" points="311.31,-211.39 245.04,-211.39 245.04,-188.62 311.31,-188.62 311.31,-211.39"/>
+<text text-anchor="middle" x="278.18" y="-195.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_types</text>
+</a>
+</g>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge13" class="edge">
+<title>module~m_globals&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#ff8b00" stroke-dasharray="5,2" d="M379.47,-127.77C374.6,-130.53 369.66,-133.66 365.31,-137 346.87,-151.19 348.01,-161.15 329.31,-175 325.53,-177.8 321.39,-180.44 317.15,-182.87"/>
+<polygon fill="#ff8b00" stroke="#ff8b00" points="315.76,-179.65 308.58,-187.44 319.05,-185.82 315.76,-179.65"/>
+</g>
+<!-- module~m_trajectory -->
+<g id="module~~m_interaction~~UsesGraph_node17" class="node">
+<title>module~m_trajectory</title>
+<g id="a_module~~m_interaction~~UsesGraph_node17"><a xlink:href="../module/m_trajectory.html" xlink:title="m_trajectory">
+<polygon fill="#337ab7" stroke="#337ab7" points="313.56,-130.39 242.79,-130.39 242.79,-107.62 313.56,-107.62 313.56,-130.39"/>
+<text text-anchor="middle" x="278.18" y="-114.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_trajectory</text>
+</a>
+</g>
+</g>
+<!-- module~m_globals&#45;&gt;module~m_trajectory -->
+<g id="module~~m_interaction~~UsesGraph_edge15" class="edge">
+<title>module~m_globals&#45;&gt;module~m_trajectory</title>
+<path fill="none" stroke="#ff8b00" stroke-dasharray="5,2" d="M374.28,-116.71C359.54,-117.07 341.38,-117.5 324.89,-117.9"/>
+<polygon fill="#ff8b00" stroke="#ff8b00" points="325.23,-114.39 315.32,-118.13 325.4,-121.39 325.23,-114.39"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge16" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#e7ff00" stroke-dasharray="5,2" d="M378.94,-387.16C374.21,-384.44 369.46,-381.35 365.31,-378 357.38,-371.59 318.83,-325.74 296.08,-298.4"/>
+<polygon fill="#e7ff00" stroke="#e7ff00" points="298.81,-296.22 289.73,-290.76 293.43,-300.69 298.81,-296.22"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge18" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#e7ff00" stroke-dasharray="5,2" d="M379.25,-410.79C348.41,-424.87 297.37,-445.63 279.18,-438"/>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge17" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#e7ff00" stroke-dasharray="5,2" d="M375.73,-387.16C371.83,-384.59 368.19,-381.55 365.31,-378 330.23,-334.76 356.11,-306.81 329.31,-258 321.6,-243.96 310.07,-230.31 300,-219.78"/>
+<polygon fill="#e7ff00" stroke="#e7ff00" points="302.61,-217.44 293.08,-212.8 297.64,-222.37 302.61,-217.44"/>
+</g>
+<!-- module~m_spline -->
+<g id="module~~m_interaction~~UsesGraph_node15" class="node">
+<title>module~m_spline</title>
+<g id="a_module~~m_interaction~~UsesGraph_node15"><a xlink:href="../module/m_spline.html" xlink:title="m_spline">
+<polygon fill="#337ab7" stroke="#337ab7" points="305.31,-369.39 251.04,-369.39 251.04,-346.62 305.31,-346.62 305.31,-369.39"/>
+<text text-anchor="middle" x="278.18" y="-353.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_spline</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_angle&#45;&gt;module~m_spline -->
+<g id="module~~m_interaction~~UsesGraph_edge19" class="edge">
+<title>module~m_ia_angle&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#e7ff00" stroke-dasharray="5,2" d="M371.07,-388.23C354.27,-382.7 333.73,-375.95 316.33,-370.22"/>
+<polygon fill="#e7ff00" stroke="#e7ff00" points="317.46,-366.91 306.87,-367.11 315.27,-373.56 317.46,-366.91"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge20" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#5cff00" stroke-dasharray="5,2" d="M381.2,-346.16C375.93,-343.27 370.37,-340.11 365.31,-337 344.38,-324.17 321.49,-308.41 304.57,-296.4"/>
+<polygon fill="#5cff00" stroke="#5cff00" points="306.76,-293.66 296.59,-290.7 302.69,-299.36 306.76,-293.66"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge22" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#5cff00" stroke-dasharray="5,2" d="M381.2,-369.84C375.93,-372.73 370.37,-375.9 365.31,-379 325.75,-403.25 321.96,-455.95 279.18,-438"/>
+<path fill="none" stroke="#5cff00" stroke-dasharray="5,2" d="M277.18,-438C191.27,-401.97 166.4,-275.33 159.7,-222.95"/>
+<polygon fill="#5cff00" stroke="#5cff00" points="163.19,-222.63 158.57,-213.1 156.24,-223.44 163.19,-222.63"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge21" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#5cff00" stroke-dasharray="5,2" d="M376.93,-346.3C372.7,-343.66 368.63,-340.57 365.31,-337 339.02,-308.76 350.14,-290.48 329.31,-258 320.55,-244.35 308.77,-230.55 298.83,-219.84"/>
+<polygon fill="#5cff00" stroke="#5cff00" points="301.49,-217.56 292.06,-212.73 296.43,-222.39 301.49,-217.56"/>
+</g>
+<!-- module~m_ia_bond&#45;&gt;module~m_spline -->
+<g id="module~~m_interaction~~UsesGraph_edge23" class="edge">
+<title>module~m_ia_bond&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#5cff00" stroke-dasharray="5,2" d="M372.04,-358C355.2,-358 334.41,-358 316.77,-358"/>
+<polygon fill="#5cff00" stroke="#5cff00" points="316.94,-354.5 306.94,-358 316.94,-361.5 316.94,-354.5"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge24" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00ff2e" stroke-dasharray="5,2" d="M366.08,-250.81C354,-254.59 340.45,-258.83 327.71,-262.81"/>
+<polygon fill="#00ff2e" stroke="#00ff2e" points="326.73,-259.46 318.23,-265.78 328.82,-266.14 326.73,-259.46"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge26" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ff2e" stroke-dasharray="5,2" d="M364.91,-236.76C328.9,-234.22 273.99,-229.2 227.04,-220 218.98,-218.42 210.5,-216.35 202.34,-214.13"/>
+<polygon fill="#00ff2e" stroke="#00ff2e" points="203.51,-210.83 192.93,-211.47 201.6,-217.56 203.51,-210.83"/>
+</g>
+<!-- module~m_ia_dihedral&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge25" class="edge">
+<title>module~m_ia_dihedral&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#00ff2e" stroke-dasharray="5,2" d="M366.08,-227.19C352.4,-222.91 336.84,-218.04 322.7,-213.62"/>
+<polygon fill="#00ff2e" stroke="#00ff2e" points="323.76,-210.28 313.17,-210.64 321.67,-216.96 323.76,-210.28"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge27" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00ffb9" stroke-dasharray="5,2" d="M381.2,-209.84C375.93,-212.73 370.37,-215.9 365.31,-219 344.38,-231.83 321.49,-247.6 304.57,-259.6"/>
+<polygon fill="#00ffb9" stroke="#00ffb9" points="302.69,-256.64 296.59,-265.31 306.76,-262.34 302.69,-256.64"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge29" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ffb9" stroke-dasharray="5,2" d="M382.27,-186.25C357.82,-174.19 316.49,-157.63 279.18,-161"/>
+</g>
+<!-- module~m_ia_external&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge28" class="edge">
+<title>module~m_ia_external&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#00ffb9" stroke-dasharray="5,2" d="M365.06,-198.62C351.67,-198.84 336.56,-199.08 322.8,-199.3"/>
+<polygon fill="#00ffb9" stroke="#00ffb9" points="323.07,-195.8 313.13,-199.46 323.19,-202.8 323.07,-195.8"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge30" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#00b9ff" stroke-dasharray="5,2" d="M378.93,-168.84C374.21,-171.56 369.45,-174.65 365.31,-178 346.2,-193.47 345.35,-201.37 329.31,-220 318.46,-232.61 306.25,-246.73 296.6,-257.89"/>
+<polygon fill="#00b9ff" stroke="#00b9ff" points="294.07,-255.46 290.17,-265.31 299.36,-260.04 294.07,-255.46"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge32" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00b9ff" stroke-dasharray="5,2" d="M277.18,-161C247.84,-163.65 216.23,-174.31 192.85,-183.81"/>
+<polygon fill="#00b9ff" stroke="#00b9ff" points="191.66,-180.52 183.8,-187.62 194.37,-186.97 191.66,-180.52"/>
+<path fill="none" stroke="#00b9ff" stroke-dasharray="5,2" d="M370.16,-157.02C345.04,-157.3 309.9,-158.22 279.18,-161"/>
+</g>
+<!-- module~m_ia_tether&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge31" class="edge">
+<title>module~m_ia_tether&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#00b9ff" stroke-dasharray="5,2" d="M370.09,-168.64C355.33,-173.73 337.83,-179.77 322.15,-185.17"/>
+<polygon fill="#00b9ff" stroke="#00b9ff" points="321.38,-181.74 313.07,-188.31 323.67,-188.35 321.38,-181.74"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_constants_math -->
+<g id="module~~m_interaction~~UsesGraph_edge33" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#002eff" stroke-dasharray="5,2" d="M374.6,-307.86C360.56,-303.47 343.38,-298.09 327.48,-293.11"/>
+<polygon fill="#002eff" stroke="#002eff" points="328.76,-289.85 318.18,-290.2 326.67,-296.53 328.76,-289.85"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge35" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#002eff" stroke-dasharray="5,2" d="M374.65,-320.82C337.65,-324.18 273.11,-325 227.04,-298 197.48,-280.68 177.2,-245.28 166.45,-222.11"/>
+<polygon fill="#002eff" stroke="#002eff" points="169.78,-220.98 162.55,-213.23 163.37,-223.8 169.78,-220.98"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_ia_types -->
+<g id="module~~m_interaction~~UsesGraph_edge34" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#002eff" stroke-dasharray="5,2" d="M391.41,-305.35C369.95,-285.21 325.68,-243.66 299.62,-219.19"/>
+<polygon fill="#002eff" stroke="#002eff" points="302.32,-216.93 292.64,-212.64 297.53,-222.03 302.32,-216.93"/>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_spline -->
+<g id="module~~m_interaction~~UsesGraph_edge36" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#002eff" stroke-dasharray="5,2" d="M374.6,-326.61C357.23,-332.32 335.04,-339.62 316.43,-345.75"/>
+<polygon fill="#002eff" stroke="#002eff" points="315.51,-342.36 307.11,-348.81 317.7,-349.01 315.51,-342.36"/>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_globals -->
+<g id="module~~m_interaction~~UsesGraph_edge37" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_globals</title>
+<path fill="none" stroke="#5c00ff" stroke-dasharray="5,2" d="M506.33,-77C481.82,-79.52 455.95,-89.76 436.59,-99.12"/>
+<polygon fill="#5c00ff" stroke="#5c00ff" points="435.26,-95.86 427.9,-103.49 438.41,-102.12 435.26,-95.86"/>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge38" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#5c00ff" stroke-dasharray="5,2" d="M506.33,-77C405.9,-87.34 369.77,-32.45 279.18,-77"/>
+</g>
+<!-- module~m_table -->
+<g id="module~~m_interaction~~UsesGraph_node16" class="node">
+<title>module~m_table</title>
+<g id="a_module~~m_interaction~~UsesGraph_node16"><a xlink:href="../module/m_table.html" xlink:title="m_table">
+<polygon fill="#337ab7" stroke="#337ab7" points="534.33,-49.39 480.33,-49.39 480.33,-26.62 534.33,-26.62 534.33,-49.39"/>
+<text text-anchor="middle" x="507.33" y="-33.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_table</text>
+</a>
+</g>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_table -->
+<g id="module~~m_interaction~~UsesGraph_edge39" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_table</title>
+<path fill="none" stroke="#5c00ff" stroke-dasharray="5,2" d="M570.07,-50.46C562.19,-48.87 553.7,-47.16 545.61,-45.53"/>
+<polygon fill="#5c00ff" stroke="#5c00ff" points="546.53,-42.14 536.04,-43.59 545.15,-49 546.53,-42.14"/>
+</g>
+<!-- module~m_vector -->
+<g id="module~~m_interaction~~UsesGraph_node18" class="node">
+<title>module~m_vector</title>
+<g id="a_module~~m_interaction~~UsesGraph_node18"><a xlink:href="../module/m_vector.html" xlink:title="m_vector">
+<polygon fill="#337ab7" stroke="#337ab7" points="432.7,-49.39 376.94,-49.39 376.94,-26.62 432.7,-26.62 432.7,-49.39"/>
+<text text-anchor="middle" x="404.82" y="-33.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_vector</text>
+</a>
+</g>
+</g>
+<!-- module~m_nbr_lists&#45;&gt;module~m_vector -->
+<g id="module~~m_interaction~~UsesGraph_edge40" class="edge">
+<title>module~m_nbr_lists&#45;&gt;module~m_vector</title>
+<path fill="none" stroke="#5c00ff" stroke-dasharray="5,2" d="M570.06,-65.67C552.04,-70.04 529.1,-74.86 508.33,-77"/>
+<path fill="none" stroke="#5c00ff" stroke-dasharray="5,2" d="M506.33,-77C479.82,-79.73 451.7,-67.35 431.97,-55.83"/>
+<polygon fill="#5c00ff" stroke="#5c00ff" points="433.83,-52.87 423.48,-50.59 430.15,-58.83 433.83,-52.87"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~m_interaction~~UsesGraph_node13" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~m_interaction~~UsesGraph_node13"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-211.39 0,-211.39 0,-188.62 85.77,-188.62 85.77,-211.39"/>
+<text text-anchor="middle" x="42.88" y="-195.65" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~m_precision&#45;&gt;iso_fortran_env -->
+<g id="module~~m_interaction~~UsesGraph_edge41" class="edge">
+<title>module~m_precision&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#e700ff" stroke-dasharray="5,2" d="M121.34,-200C113.76,-200 105.56,-200 97.41,-200"/>
+<polygon fill="#e700ff" stroke="#e700ff" points="97.52,-196.5 87.52,-200 97.52,-203.5 97.52,-196.5"/>
+</g>
+<!-- module~m_qsort&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge42" class="edge">
+<title>module~m_qsort&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff008b" stroke-dasharray="5,2" d="M250.93,-47.26C242.56,-51.16 233.74,-56.36 227.04,-63 193.92,-95.87 173.55,-147.78 163.97,-177.36"/>
+<polygon fill="#ff008b" stroke="#ff008b" points="160.67,-176.18 161.07,-186.77 167.36,-178.24 160.67,-176.18"/>
+</g>
+<!-- module~m_ia_types&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge43" class="edge">
+<title>module~m_ia_types&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ffff00" stroke-dasharray="5,2" d="M244.76,-200C231.88,-200 216.84,-200 202.9,-200"/>
+<polygon fill="#ffff00" stroke="#ffff00" points="203.03,-196.5 193.03,-200 203.03,-203.5 203.03,-196.5"/>
+</g>
+<!-- module~m_table&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge44" class="edge">
+<title>module~m_table&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M277.18,-77C255.5,-88.06 245.8,-83.51 227.04,-99 200.49,-120.93 179.7,-155.45 167.98,-177.9"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="164.89,-176.28 163.52,-186.78 171.14,-179.42 164.89,-176.28"/>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M480.2,-26.13C450.97,-14.67 402.81,-1.3 365.31,-18 343.46,-27.73 349.05,-44.49 329.31,-58 309.64,-71.46 300.4,-66.18 279.18,-77"/>
+</g>
+<!-- module~m_table&#45;&gt;module~m_vector -->
+<g id="module~~m_interaction~~UsesGraph_edge45" class="edge">
+<title>module~m_table&#45;&gt;module~m_vector</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M479.92,-38C469.1,-38 456.37,-38 444.53,-38"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="444.62,-34.5 434.62,-38 444.62,-41.5 444.62,-34.5"/>
+</g>
+<!-- module~m_trajectory&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge46" class="edge">
+<title>module~m_trajectory&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#0000ff" stroke-dasharray="5,2" d="M254.31,-130.88C245.61,-135.63 235.71,-141.32 227.04,-147 210.98,-157.52 193.82,-170.56 180.54,-181.08"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="178.43,-178.28 172.82,-187.27 182.81,-183.75 178.43,-178.28"/>
+</g>
+<!-- module~m_vector&#45;&gt;module~m_precision -->
+<g id="module~~m_interaction~~UsesGraph_edge47" class="edge">
+<title>module~m_vector&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff00ff" stroke-dasharray="5,2" d="M376.61,-45.36C345.39,-54 296.29,-68.27 279.18,-77"/>
+</g>
+<!-- module~m_vector&#45;&gt;module~m_qsort -->
+<g id="module~~m_interaction~~UsesGraph_edge48" class="edge">
+<title>module~m_vector&#45;&gt;module~m_qsort</title>
+<path fill="none" stroke="#ff00ff" stroke-dasharray="5,2" d="M376.47,-38C359.02,-38 336.16,-38 316.99,-38"/>
+<polygon fill="#ff00ff" stroke="#ff00ff" points="317.12,-34.5 307.12,-38 317.12,-41.5 317.12,-34.5"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panmodulem_interactionUsesGraph = svgPanZoom('#modulem_interactionUsesGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_interaction~~UsedByGraph Pages: 1 -->
+<svg id="modulem_interactionUsedByGraph" width="490pt" height="82pt"
+ viewBox="0.00 0.00 489.56 81.87" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_interaction~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 77.87)">
+<title>module~~m_interaction~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-77.87 485.56,-77.87 485.56,4 -4,4"/>
+<!-- module~m_interaction -->
+<g id="module~~m_interaction~~UsedByGraph_node1" class="node">
+<title>module~m_interaction</title>
+<polygon fill="none" stroke="black" points="76.02,-61.77 0,-61.77 0,-39 76.02,-39 76.02,-61.77"/>
+<text text-anchor="middle" x="38.01" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_interaction</text>
+</g>
+<!-- module~m_mc_moves -->
+<g id="module~~m_interaction~~UsedByGraph_node2" class="node">
+<title>module~m_mc_moves</title>
+<g id="a_module~~m_interaction~~UsedByGraph_node2"><a xlink:href="../module/m_mc_moves.html" xlink:title="m_mc_moves">
+<polygon fill="#337ab7" stroke="#337ab7" points="190.29,-61.77 112.02,-61.77 112.02,-39 190.29,-39 190.29,-61.77"/>
+<text text-anchor="middle" x="151.15" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_moves</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_interaction -->
+<g id="module~~m_interaction~~UsedByGraph_edge1" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M111.59,-50.39C103.93,-50.39 95.78,-50.39 87.82,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="87.89,-46.89 77.89,-50.39 87.89,-53.89 87.89,-46.89"/>
+</g>
+<!-- module~m_mc_solver -->
+<g id="module~~m_interaction~~UsedByGraph_node3" class="node">
+<title>module~m_mc_solver</title>
+<g id="a_module~~m_interaction~~UsedByGraph_node3"><a xlink:href="../module/m_mc_solver.html" xlink:title="m_mc_solver">
+<polygon fill="#337ab7" stroke="#337ab7" points="301.56,-61.77 226.29,-61.77 226.29,-39 301.56,-39 301.56,-61.77"/>
+<text text-anchor="middle" x="263.92" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_solver</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_interaction -->
+<g id="module~~m_interaction~~UsedByGraph_edge2" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M227.48,-62.19C215.78,-65.54 202.6,-68.72 190.29,-70.39 155.82,-75.04 146.5,-75.02 112.02,-70.39 103.42,-69.23 94.39,-67.34 85.74,-65.17"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="86.66,-61.79 76.1,-62.58 84.85,-68.55 86.66,-61.79"/>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_mc_moves -->
+<g id="module~~m_interaction~~UsedByGraph_edge4" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_mc_moves</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M226.04,-50.39C218.34,-50.39 210.1,-50.39 202.02,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="202.29,-46.89 192.29,-50.39 202.29,-53.89 202.29,-46.89"/>
+</g>
+<!-- module~m_setup -->
+<g id="module~~m_interaction~~UsedByGraph_node4" class="node">
+<title>module~m_setup</title>
+<g id="a_module~~m_interaction~~UsedByGraph_node4"><a xlink:href="../module/m_setup.html" xlink:title="m_setup">
+<polygon fill="#337ab7" stroke="#337ab7" points="391.56,-22.77 337.56,-22.77 337.56,0 391.56,0 391.56,-22.77"/>
+<text text-anchor="middle" x="364.56" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_setup</text>
+</a>
+</g>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_interaction -->
+<g id="module~~m_interaction~~UsedByGraph_edge3" class="edge">
+<title>module~m_setup&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M337.28,-11.71C291.3,-12.66 193.36,-16.31 112.02,-30.39 103.92,-31.79 95.42,-33.7 87.19,-35.79"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="86.44,-32.36 77.68,-38.32 88.24,-39.13 86.44,-32.36"/>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_interaction~~UsedByGraph_edge5" class="edge">
+<title>module~m_setup&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff00" stroke-dasharray="5,2" d="M337.13,-21.84C327.37,-25.69 316.08,-30.16 305.36,-34.4"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="304.34,-31.04 296.32,-37.97 306.91,-37.55 304.34,-31.04"/>
+</g>
+<!-- program~main -->
+<g id="module~~m_interaction~~UsedByGraph_node5" class="node">
+<title>program~main</title>
+<g id="a_module~~m_interaction~~UsedByGraph_node5"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="481.56,-41.77 427.56,-41.77 427.56,-19 481.56,-19 481.56,-41.77"/>
+<text text-anchor="middle" x="454.56" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_interaction~~UsedByGraph_edge6" class="edge">
+<title>program~main&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff00" stroke-dasharray="5,2" d="M427.33,-33.17C397.92,-36.28 349.59,-41.41 313.28,-45.26"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="313.03,-41.76 303.46,-46.3 313.77,-48.73 313.03,-41.76"/>
+</g>
+<!-- program~main&#45;&gt;module~m_setup -->
+<g id="module~~m_interaction~~UsedByGraph_edge7" class="edge">
+<title>program~main&#45;&gt;module~m_setup</title>
+<path fill="none" stroke="#0000ff" stroke-dasharray="5,2" d="M427.16,-24.68C419.59,-23.05 411.18,-21.24 403.08,-19.49"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="403.94,-16.09 393.42,-17.4 402.46,-22.93 403.94,-16.09"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+        <section>
+          <h2>Variables</h2>
+            <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-xbuf"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>xbuf</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-indx_xsorted"></span>
+              integer,
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>indx_xsorted</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+        </section>
+        <br>
+
+
+
+
+
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_setup"></span> <h3>public  subroutine <a href='../proc/ia_setup.html'>ia_setup</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sets up parameters for potentials </p>
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_energy.html'>ia_calc_energy</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total energy</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~11"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_vdw_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_vdw_energy.html'>ia_calc_vdw_energy</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total energy due to short-ranged non-bonded pairwise interactions.
+Uses direct N^2 calculation. Will overwrite <code>energy_vdw</code> in module <code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~12"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_vdw_energy_vl"></span> <h3>public  subroutine <a href='../proc/ia_calc_vdw_energy_vl.html'>ia_calc_vdw_energy_vl</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total energy due to short-ranged pairwise interactions.
+Uses Verlet list. The Verlet list takes care of excluded atoms.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~13"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_vdw_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_vdw_energy.html'>ia_calc_atm_vdw_energy</a>(iatm, enrg_atm, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the pair energy of a single atom. No Verlet list is used.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~8"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~14"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_vdw_energy_vl"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_vdw_energy_vl.html'>ia_calc_atm_vdw_energy_vl</a>(iatm, enrg_atm, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the pair energy of a single atom using Verlet list. The Verlet
+list takes care of excluded atoms.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~9"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~2"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~15"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_bond_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_bond_energy.html'>ia_calc_bond_energy</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total bond energy. Will overwrite <code>energy_bond</code> in module
+<code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~16"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_bond_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_bond_energy.html'>ia_calc_atm_bond_energy</a>(iatm, enrg_atm, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the bond energy of a single atom.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~10"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~17"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_angle_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_angle_energy.html'>ia_calc_angle_energy</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total angular energy. Will overwrite <code>energy_angle</code> in module
+<code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_angle_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_angle_energy.html'>ia_calc_atm_angle_energy</a>(iatm, enrg_atm)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the angle energy due to a single atom.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~11"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_dihedral_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_dihedral_energy.html'>ia_calc_dihedral_energy</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total dihedral energy. Will overwrite <code>energy_dihedral</code> in module
+<code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_dihedral_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_dihedral_energy.html'>ia_calc_atm_dihedral_energy</a>(iatm, enrg_atm)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the dihedral energy due to a single atom.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~12"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~5"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_tether_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_tether_energy.html'>ia_calc_tether_energy</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total tether energy. Will overwrite <code>energy_tether</code> in module
+<code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~18"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_atm_tether_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_atm_tether_energy.html'>ia_calc_atm_tether_energy</a>(iatm, enrg_atm, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the tether energy due to a single atom.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~13"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~6"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~19"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_calc_external_energy"></span> <h3>public  subroutine <a href='../proc/ia_calc_external_energy.html'>ia_calc_external_energy</a>(ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates total energy due to external fields. Will overwrite 
+<code>energy_external</code> in module <code>m_globals</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~20"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

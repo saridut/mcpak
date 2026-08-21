@@ -1,0 +1,870 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>ia_calc_atm_vdw_energy_vl &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>ia_calc_atm_vdw_energy_vl
+      <small>Subroutine</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.4% of total for procedures.">28 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_interaction.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_interaction.f90.html'>m_interaction.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/m_interaction.html'>m_interaction</a></li>
+            <li class="breadcrumb-item active" aria-current="page">ia_calc_atm_vdw_energy_vl</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>public  subroutine ia_calc_atm_vdw_energy_vl(iatm, enrg_atm, ierr)  
+</h2>
+    
+
+    <p>Calculates the pair energy of a single atom using Verlet list. The Verlet
+list takes care of excluded atoms.</p>
+
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iatm~9"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iatm</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg_atm~2"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg_atm</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~15"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph Pages: 1 -->
+<svg id="procia_calc_atm_vdw_energy_vlCallsGraph" width="641pt" height="329pt"
+ viewBox="0.00 0.00 641.00 329.33" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph" class="graph" transform="scale(0.823802 0.823802) rotate(0) translate(4 395.77)">
+<title>proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-395.77 774.1,-395.77 774.1,4 -4,4"/>
+<!-- proc~ia_calc_atm_vdw_energy_vl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node1" class="node">
+<title>proc~ia_calc_atm_vdw_energy_vl</title>
+<polygon fill="none" stroke="black" points="145.77,-268.77 0,-268.77 0,-246 145.77,-246 145.77,-268.77"/>
+<text text-anchor="middle" x="72.88" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50">ia_calc_atm_vdw_energy_vl</text>
+</g>
+<!-- none~get_row -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node2" class="node">
+<title>none~get_row</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node2"><a xlink:href="../type/itable_t.html#boundprocedure-get_row" xlink:title="itable_t%get_row">
+<polygon fill="#a7506f" stroke="#a7506f" points="280.66,-350.77 187.39,-350.77 187.39,-328 280.66,-328 280.66,-350.77"/>
+<text text-anchor="middle" x="234.03" y="-335.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%get_row</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_atm_vdw_energy_vl&#45;&gt;none~get_row -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge1" class="edge">
+<title>proc~ia_calc_atm_vdw_energy_vl&#45;&gt;none~get_row</title>
+<path fill="none" stroke="#ff0000" d="M96.69,-269.13C123.79,-283.1 169.23,-306.51 200.14,-322.44"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="198.17,-325.36 208.67,-326.83 201.38,-319.14 198.17,-325.36"/>
+</g>
+<!-- proc~ia_get_vdw_energy -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node3" class="node">
+<title>proc~ia_get_vdw_energy</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node3"><a xlink:href="../proc/ia_get_vdw_energy.html" xlink:title="ia_get_vdw_energy">
+<polygon fill="#d9534f" stroke="#d9534f" points="286.29,-268.77 181.77,-268.77 181.77,-246 286.29,-246 286.29,-268.77"/>
+<text text-anchor="middle" x="234.03" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_get_vdw_energy</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_atm_vdw_energy_vl&#45;&gt;proc~ia_get_vdw_energy -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge2" class="edge">
+<title>proc~ia_calc_atm_vdw_energy_vl&#45;&gt;proc~ia_get_vdw_energy</title>
+<path fill="none" stroke="#ff0000" d="M146.01,-257.38C154.07,-257.38 162.25,-257.38 170.18,-257.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="170.09,-260.89 180.09,-257.39 170.09,-253.89 170.09,-260.89"/>
+</g>
+<!-- proc~verlet_build -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node4" class="node">
+<title>proc~verlet_build</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node4"><a xlink:href="../proc/verlet_build.html" xlink:title="verlet_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="267.16,-104.77 200.89,-104.77 200.89,-82 267.16,-82 267.16,-104.77"/>
+<text text-anchor="middle" x="234.03" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">verlet_build</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_atm_vdw_energy_vl&#45;&gt;proc~verlet_build -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge3" class="edge">
+<title>proc~ia_calc_atm_vdw_energy_vl&#45;&gt;proc~verlet_build</title>
+<path fill="none" stroke="#ff0000" d="M85.33,-245.59C112.4,-217.7 180.59,-147.43 213.99,-113"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="216.18,-115.77 220.63,-106.16 211.16,-110.9 216.18,-115.77"/>
+</g>
+<!-- proc~ivector_get_data -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node9" class="node">
+<title>proc~ivector_get_data</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node9"><a xlink:href="../proc/ivector_get_data.html" xlink:title="ivector_t%ivector_get_data">
+<polygon fill="#d9534f" stroke="#d9534f" points="462.81,-391.77 322.29,-391.77 322.29,-369 462.81,-369 462.81,-391.77"/>
+<text text-anchor="middle" x="392.55" y="-376.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_get_data</text>
+</a>
+</g>
+</g>
+<!-- none~get_row&#45;&gt;proc~ivector_get_data -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge4" class="edge">
+<title>none~get_row&#45;&gt;proc~ivector_get_data</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M280.3,-351.24C297.5,-355.75 317.3,-360.93 335.38,-365.67"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="334.35,-369.02 344.92,-368.17 336.13,-362.25 334.35,-369.02"/>
+</g>
+<!-- proc~vdw_gaussian -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node10" class="node">
+<title>proc~vdw_gaussian</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node10"><a xlink:href="../proc/vdw_gaussian.html" xlink:title="vdw_gaussian">
+<polygon fill="#d9534f" stroke="#d9534f" points="432.06,-350.77 353.04,-350.77 353.04,-328 432.06,-328 432.06,-350.77"/>
+<text text-anchor="middle" x="392.55" y="-335.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdw_gaussian</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_get_vdw_energy&#45;&gt;proc~vdw_gaussian -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge5" class="edge">
+<title>proc~ia_get_vdw_energy&#45;&gt;proc~vdw_gaussian</title>
+<path fill="none" stroke="#00ff00" d="M248.97,-269.24C265.51,-282.79 294.36,-304.82 322.29,-318.38 328.52,-321.41 335.28,-324.11 342.05,-326.48"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="340.59,-329.68 351.18,-329.46 342.77,-323.03 340.59,-329.68"/>
+</g>
+<!-- proc~vdw_hs -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node11" class="node">
+<title>proc~vdw_hs</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node11"><a xlink:href="../proc/vdw_hs.html" xlink:title="vdw_hs">
+<polygon fill="#d9534f" stroke="#d9534f" points="419.55,-309.77 365.55,-309.77 365.55,-287 419.55,-287 419.55,-309.77"/>
+<text text-anchor="middle" x="392.55" y="-294.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdw_hs</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_get_vdw_energy&#45;&gt;proc~vdw_hs -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge6" class="edge">
+<title>proc~ia_get_vdw_energy&#45;&gt;proc~vdw_hs</title>
+<path fill="none" stroke="#00ff00" d="M280.3,-269.24C303.83,-275.41 332.22,-282.84 354.44,-288.66"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="353.41,-292.01 363.97,-291.16 355.18,-285.24 353.41,-292.01"/>
+</g>
+<!-- proc~vdw_lj -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node12" class="node">
+<title>proc~vdw_lj</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node12"><a xlink:href="../proc/vdw_lj.html" xlink:title="vdw_lj">
+<polygon fill="#d9534f" stroke="#d9534f" points="419.55,-268.77 365.55,-268.77 365.55,-246 419.55,-246 419.55,-268.77"/>
+<text text-anchor="middle" x="392.55" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdw_lj</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_get_vdw_energy&#45;&gt;proc~vdw_lj -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge7" class="edge">
+<title>proc~ia_get_vdw_energy&#45;&gt;proc~vdw_lj</title>
+<path fill="none" stroke="#00ff00" d="M286.71,-257.38C308.75,-257.38 333.97,-257.38 354.15,-257.38"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="353.88,-260.89 363.88,-257.39 353.88,-253.89 353.88,-260.89"/>
+</g>
+<!-- proc~vdw_sqwell -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node13" class="node">
+<title>proc~vdw_sqwell</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node13"><a xlink:href="../proc/vdw_sqwell.html" xlink:title="vdw_sqwell">
+<polygon fill="#d9534f" stroke="#d9534f" points="425.31,-227.77 359.79,-227.77 359.79,-205 425.31,-205 425.31,-227.77"/>
+<text text-anchor="middle" x="392.55" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdw_sqwell</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_get_vdw_energy&#45;&gt;proc~vdw_sqwell -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge8" class="edge">
+<title>proc~ia_get_vdw_energy&#45;&gt;proc~vdw_sqwell</title>
+<path fill="none" stroke="#00ff00" d="M280.3,-245.53C301.73,-239.91 327.2,-233.24 348.36,-227.7"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="349.05,-231.14 357.83,-225.22 347.27,-224.37 349.05,-231.14"/>
+</g>
+<!-- proc~vdw_tab -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node14" class="node">
+<title>proc~vdw_tab</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node14"><a xlink:href="../proc/vdw_tab.html" xlink:title="vdw_tab">
+<polygon fill="#d9534f" stroke="#d9534f" points="419.55,-186.77 365.55,-186.77 365.55,-164 419.55,-164 419.55,-186.77"/>
+<text text-anchor="middle" x="392.55" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdw_tab</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_get_vdw_energy&#45;&gt;proc~vdw_tab -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge9" class="edge">
+<title>proc~ia_get_vdw_energy&#45;&gt;proc~vdw_tab</title>
+<path fill="none" stroke="#00ff00" d="M248.97,-245.53C265.51,-231.98 294.36,-209.95 322.29,-196.38 332.25,-191.55 343.56,-187.55 354.11,-184.39"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="355.02,-187.77 363.7,-181.7 353.13,-181.03 355.02,-187.77"/>
+</g>
+<!-- none~append -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node5" class="node">
+<title>none~append</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node5"><a xlink:href="../type/itable_t.html#boundprocedure-append" xlink:title="itable_t%append">
+<polygon fill="#a7506f" stroke="#a7506f" points="438.06,-145.77 347.04,-145.77 347.04,-123 438.06,-123 438.06,-145.77"/>
+<text text-anchor="middle" x="392.55" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%append</text>
+</a>
+</g>
+</g>
+<!-- proc~verlet_build&#45;&gt;none~append -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge10" class="edge">
+<title>proc~verlet_build&#45;&gt;none~append</title>
+<path fill="none" stroke="#0000ff" d="M267.46,-101.88C287.16,-107.04 312.84,-113.77 335.73,-119.76"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="334.67,-123.1 345.23,-122.25 336.45,-116.33 334.67,-123.1"/>
+</g>
+<!-- none~clear~2 -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node6" class="node">
+<title>none~clear~2</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node6"><a xlink:href="../type/itable_t.html#boundprocedure-clear~2" xlink:title="itable_t%clear">
+<polygon fill="#a7506f" stroke="#a7506f" points="431.69,-104.77 353.42,-104.77 353.42,-82 431.69,-82 431.69,-104.77"/>
+<text text-anchor="middle" x="392.55" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%clear</text>
+</a>
+</g>
+</g>
+<!-- proc~verlet_build&#45;&gt;none~clear~2 -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge11" class="edge">
+<title>proc~verlet_build&#45;&gt;none~clear~2</title>
+<path fill="none" stroke="#0000ff" d="M267.46,-93.39C288.95,-93.39 317.56,-93.39 341.89,-93.39"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="341.57,-96.89 351.57,-93.39 341.57,-89.89 341.57,-96.89"/>
+</g>
+<!-- none~is_in -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node7" class="node">
+<title>none~is_in</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node7"><a xlink:href="../type/itable_t.html#boundprocedure-is_in" xlink:title="itable_t%is_in">
+<polygon fill="#a7506f" stroke="#a7506f" points="430.94,-63.77 354.17,-63.77 354.17,-41 430.94,-41 430.94,-63.77"/>
+<text text-anchor="middle" x="392.55" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%is_in</text>
+</a>
+</g>
+</g>
+<!-- proc~verlet_build&#45;&gt;none~is_in -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge12" class="edge">
+<title>proc~verlet_build&#45;&gt;none~is_in</title>
+<path fill="none" stroke="#0000ff" d="M267.46,-84.89C289.28,-79.17 318.44,-71.54 343.01,-65.1"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="343.68,-68.54 352.47,-62.62 341.91,-61.77 343.68,-68.54"/>
+</g>
+<!-- none~shrink_to_fit -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node8" class="node">
+<title>none~shrink_to_fit</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node8"><a xlink:href="../type/itable_t.html#boundprocedure-shrink_to_fit" xlink:title="itable_t%shrink_to_fit">
+<polygon fill="#a7506f" stroke="#a7506f" points="448.94,-22.77 336.17,-22.77 336.17,0 448.94,0 448.94,-22.77"/>
+<text text-anchor="middle" x="392.55" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%shrink_to_fit</text>
+</a>
+</g>
+</g>
+<!-- proc~verlet_build&#45;&gt;none~shrink_to_fit -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge13" class="edge">
+<title>proc~verlet_build&#45;&gt;none~shrink_to_fit</title>
+<path fill="none" stroke="#0000ff" d="M248.97,-81.53C265.51,-67.98 294.36,-45.95 322.29,-32.39 326.25,-30.46 330.41,-28.67 334.66,-27.02"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="335.68,-30.37 343.89,-23.69 333.3,-23.79 335.68,-30.37"/>
+</g>
+<!-- proc~ivector_append -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node15" class="node">
+<title>proc~ivector_append</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node15"><a xlink:href="../proc/ivector_append.html" xlink:title="ivector_t%ivector_append">
+<polygon fill="#d9534f" stroke="#d9534f" points="644.21,-145.77 509.69,-145.77 509.69,-123 644.21,-123 644.21,-145.77"/>
+<text text-anchor="middle" x="576.95" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_append</text>
+</a>
+</g>
+</g>
+<!-- none~append&#45;&gt;proc~ivector_append -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge14" class="edge">
+<title>none~append&#45;&gt;proc~ivector_append</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M438.17,-134.38C456.23,-134.38 477.63,-134.38 498.11,-134.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="497.85,-137.89 507.85,-134.39 497.85,-130.89 497.85,-137.89"/>
+</g>
+<!-- proc~ivector_clear -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node16" class="node">
+<title>proc~ivector_clear</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node16"><a xlink:href="../proc/ivector_clear.html" xlink:title="ivector_t%ivector_clear">
+<polygon fill="#d9534f" stroke="#d9534f" points="637.83,-104.77 516.06,-104.77 516.06,-82 637.83,-82 637.83,-104.77"/>
+<text text-anchor="middle" x="576.95" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_clear</text>
+</a>
+</g>
+</g>
+<!-- none~clear~2&#45;&gt;proc~ivector_clear -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge15" class="edge">
+<title>none~clear~2&#45;&gt;proc~ivector_clear</title>
+<path fill="none" stroke="#ff9900" stroke-dasharray="5,2" d="M431.79,-93.39C452.89,-93.39 479.79,-93.39 504.62,-93.39"/>
+<polygon fill="#ff9900" stroke="#ff9900" points="504.35,-96.89 514.35,-93.39 504.35,-89.89 504.35,-96.89"/>
+</g>
+<!-- proc~ivector_get_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node17" class="node">
+<title>proc~ivector_get_val</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node17"><a xlink:href="../proc/ivector_get_val.html" xlink:title="ivector_t%ivector_get_val">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="643.46,-63.77 510.44,-63.77 510.44,-41 643.46,-41 643.46,-63.77"/>
+<text text-anchor="middle" x="576.95" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_get_val</text>
+</a>
+</g>
+</g>
+<!-- none~is_in&#45;&gt;proc~ivector_get_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge16" class="edge">
+<title>none~is_in&#45;&gt;proc~ivector_get_val</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M431.34,-52.39C450.89,-52.39 475.49,-52.39 498.84,-52.39"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="498.65,-55.89 508.65,-52.39 498.65,-48.89 498.65,-55.89"/>
+</g>
+<!-- proc~ivector_shrink_to_fit -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node18" class="node">
+<title>proc~ivector_shrink_to_fit</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node18"><a xlink:href="../proc/ivector_shrink_to_fit.html" xlink:title="ivector_t%ivector_shrink_to_fit">
+<polygon fill="#d9534f" stroke="#d9534f" points="655.08,-22.77 498.81,-22.77 498.81,0 655.08,0 655.08,-22.77"/>
+<text text-anchor="middle" x="576.95" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_shrink_to_fit</text>
+</a>
+</g>
+</g>
+<!-- none~shrink_to_fit&#45;&gt;proc~ivector_shrink_to_fit -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge17" class="edge">
+<title>none~shrink_to_fit&#45;&gt;proc~ivector_shrink_to_fit</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M449.27,-11.39C461.26,-11.39 474.22,-11.39 487.12,-11.39"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="486.9,-14.89 496.9,-11.39 486.9,-7.89 486.9,-14.89"/>
+</g>
+<!-- proc~spline_cubic_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node19" class="node">
+<title>proc~spline_cubic_val</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node19"><a xlink:href="../proc/spline_cubic_val.html" xlink:title="spline_cubic_val">
+<polygon fill="#d9534f" stroke="#d9534f" points="621.71,-227.77 532.19,-227.77 532.19,-205 621.71,-205 621.71,-227.77"/>
+<text text-anchor="middle" x="576.95" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">spline_cubic_val</text>
+</a>
+</g>
+</g>
+<!-- proc~vdw_tab&#45;&gt;proc~spline_cubic_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge18" class="edge">
+<title>proc~vdw_tab&#45;&gt;proc~spline_cubic_val</title>
+<path fill="none" stroke="#ff0098" d="M419.68,-181.26C445.97,-187.17 487.3,-196.46 520.85,-204"/>
+<polygon fill="#ff0098" stroke="#ff0098" points="519.9,-207.37 530.42,-206.15 521.43,-200.54 519.9,-207.37"/>
+</g>
+<!-- proc~spline_linear_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node20" class="node">
+<title>proc~spline_linear_val</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node20"><a xlink:href="../proc/spline_linear_val.html" xlink:title="spline_linear_val">
+<polygon fill="#d9534f" stroke="#d9534f" points="622.46,-186.77 531.44,-186.77 531.44,-164 622.46,-164 622.46,-186.77"/>
+<text text-anchor="middle" x="576.95" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">spline_linear_val</text>
+</a>
+</g>
+</g>
+<!-- proc~vdw_tab&#45;&gt;proc~spline_linear_val -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge19" class="edge">
+<title>proc~vdw_tab&#45;&gt;proc~spline_linear_val</title>
+<path fill="none" stroke="#ff0098" d="M419.68,-175.38C445.68,-175.38 486.39,-175.38 519.74,-175.38"/>
+<polygon fill="#ff0098" stroke="#ff0098" points="519.68,-178.89 529.68,-175.39 519.68,-171.89 519.68,-178.89"/>
+</g>
+<!-- proc~r8vec_bracket -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node21" class="node">
+<title>proc~r8vec_bracket</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_node21"><a xlink:href="../proc/r8vec_bracket.html" xlink:title="r8vec_bracket">
+<polygon fill="#d9534f" stroke="#d9534f" points="770.1,-206.77 691.08,-206.77 691.08,-184 770.1,-184 770.1,-206.77"/>
+<text text-anchor="middle" x="730.59" y="-191.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">r8vec_bracket</text>
+</a>
+</g>
+</g>
+<!-- proc~spline_cubic_val&#45;&gt;proc~r8vec_bracket -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge20" class="edge">
+<title>proc~spline_cubic_val&#45;&gt;proc~r8vec_bracket</title>
+<path fill="none" stroke="#0000ff" d="M621.81,-210.31C639.84,-207.81 660.84,-204.91 679.48,-202.32"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="679.81,-205.81 689.23,-200.97 678.85,-198.88 679.81,-205.81"/>
+</g>
+<!-- proc~spline_linear_val&#45;&gt;proc~r8vec_bracket -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CallsGraph_edge21" class="edge">
+<title>proc~spline_linear_val&#45;&gt;proc~r8vec_bracket</title>
+<path fill="none" stroke="#ff00ff" d="M622.62,-181.28C640.41,-183.62 660.96,-186.33 679.27,-188.75"/>
+<polygon fill="#ff00ff" stroke="#ff00ff" points="678.76,-192.21 689.13,-190.05 679.67,-185.27 678.76,-192.21"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panprocia_calc_atm_vdw_energy_vlCallsGraph = svgPanZoom('#procia_calc_atm_vdw_energy_vlCallsGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph Pages: 1 -->
+<svg id="procia_calc_atm_vdw_energy_vlCalledByGraph" width="447pt" height="113pt"
+ viewBox="0.00 0.00 447.29 112.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 108.77)">
+<title>proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-108.77 443.29,-108.77 443.29,4 -4,4"/>
+<!-- proc~ia_calc_atm_vdw_energy_vl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node1" class="node">
+<title>proc~ia_calc_atm_vdw_energy_vl</title>
+<polygon fill="none" stroke="black" points="439.29,-63.77 293.52,-63.77 293.52,-41 439.29,-41 439.29,-63.77"/>
+<text text-anchor="middle" x="366.41" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50">ia_calc_atm_vdw_energy_vl</text>
+</g>
+<!-- proc~mcm_crnk -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node2" class="node">
+<title>proc~mcm_crnk</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node2"><a xlink:href="../proc/mcm_crnk.html" xlink:title="mcm_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="249.27,-104.77 188.25,-104.77 188.25,-82 249.27,-82 249.27,-104.77"/>
+<text text-anchor="middle" x="218.76" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_crnk&#45;&gt;proc~ia_calc_atm_vdw_energy_vl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge1" class="edge">
+<title>proc~mcm_crnk&#45;&gt;proc~ia_calc_atm_vdw_energy_vl</title>
+<path fill="none" stroke="#ff0000" d="M249.58,-84.99C267.66,-79.9 291.23,-73.26 312.39,-67.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="313.06,-70.76 321.74,-64.68 311.17,-64.02 313.06,-70.76"/>
+</g>
+<!-- proc~mcm_dspl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node3" class="node">
+<title>proc~mcm_dspl</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node3"><a xlink:href="../proc/mcm_dspl.html" xlink:title="mcm_dspl">
+<polygon fill="#d9534f" stroke="#d9534f" points="248.89,-63.77 188.62,-63.77 188.62,-41 248.89,-41 248.89,-63.77"/>
+<text text-anchor="middle" x="218.76" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_dspl</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_dspl&#45;&gt;proc~ia_calc_atm_vdw_energy_vl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge2" class="edge">
+<title>proc~mcm_dspl&#45;&gt;proc~ia_calc_atm_vdw_energy_vl</title>
+<path fill="none" stroke="#ff0000" d="M249.23,-52.39C258.93,-52.39 270.25,-52.39 281.94,-52.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="281.7,-55.89 291.7,-52.39 281.7,-48.89 281.7,-55.89"/>
+</g>
+<!-- proc~mcm_sc_crnk -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node4" class="node">
+<title>proc~mcm_sc_crnk</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node4"><a xlink:href="../proc/mcm_sc_crnk.html" xlink:title="mcm_sc_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="257.52,-22.77 180,-22.77 180,0 257.52,0 257.52,-22.77"/>
+<text text-anchor="middle" x="218.76" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_sc_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_sc_crnk&#45;&gt;proc~ia_calc_atm_vdw_energy_vl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge3" class="edge">
+<title>proc~mcm_sc_crnk&#45;&gt;proc~ia_calc_atm_vdw_energy_vl</title>
+<path fill="none" stroke="#ff0000" d="M257.65,-22.05C274.33,-26.75 294.22,-32.34 312.34,-37.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="311.32,-40.79 321.89,-40.14 313.21,-34.06 311.32,-40.79"/>
+</g>
+<!-- proc~mcs_run -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node5" class="node">
+<title>proc~mcs_run</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node5"><a xlink:href="../proc/mcs_run.html" xlink:title="mcs_run">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-63.77 90,-63.77 90,-41 144,-41 144,-63.77"/>
+<text text-anchor="middle" x="117" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcs_run</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_crnk -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge4" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_crnk</title>
+<path fill="none" stroke="#ff0000" d="M144.47,-63.26C154.88,-67.54 167.05,-72.55 178.45,-77.23"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="177.08,-80.45 187.66,-81.01 179.74,-73.98 177.08,-80.45"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_dspl -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge5" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_dspl</title>
+<path fill="none" stroke="#00ff00" d="M144.47,-52.39C154.5,-52.39 166.15,-52.39 177.18,-52.39"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="176.84,-55.89 186.84,-52.39 176.84,-48.89 176.84,-55.89"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_sc_crnk -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge6" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_sc_crnk</title>
+<path fill="none" stroke="#0000ff" d="M144.47,-41.51C154.88,-37.23 167.05,-32.22 178.45,-27.54"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="179.74,-30.79 187.66,-23.76 177.08,-24.32 179.74,-30.79"/>
+</g>
+<!-- program~main -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node6" class="node">
+<title>program~main</title>
+<g id="a_proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_node6"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-63.77 0,-63.77 0,-41 54,-41 54,-63.77"/>
+<text text-anchor="middle" x="27" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~mcs_run -->
+<g id="proc~~ia_calc_atm_vdw_energy_vl~~CalledByGraph_edge7" class="edge">
+<title>program~main&#45;&gt;proc~mcs_run</title>
+<path fill="none" stroke="#ff0000" d="M54.4,-52.39C61.89,-52.39 70.18,-52.39 78.2,-52.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.1,-55.89 88.1,-52.39 78.1,-48.89 78.1,-55.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,1316 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>m_ia_vdw &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>m_ia_vdw
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 2.6% of total for modules and submodules.">204 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_ia_vdw.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_ia_vdw.f90.html'>m_ia_vdw.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">m_ia_vdw</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-ia_vdw_setup">ia_vdw_setup</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-ia_get_vdw_energy">ia_get_vdw_energy</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_lj_set">vdw_lj_set</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_lj">vdw_lj</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_hs">vdw_hs</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_sqwell">vdw_sqwell</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_gaussian_set">vdw_gaussian_set</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_gaussian">vdw_gaussian</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_tab_set">vdw_tab_set</a>
+            <a class="list-group-item" href="../module/m_ia_vdw.html#proc-vdw_tab">vdw_tab</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p><strong>Vdw potentials</strong></p>
+<ul>
+<li>Style <em>none</em>: None</li>
+<li>Style <em>lj</em>: Lennard-Jones (with cut-off)</li>
+<li>Style <em>hs</em>: Hard sphere</li>
+<li>Style <em>sqw</em>: Square-well potential</li>
+<li>Style <em>gauss</em>: Gaussian potential</li>
+<li>Style <em>tab</em>: Tabulated potential</li>
+</ul>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='m_ia_types.html'>m_ia_types</a></li>
+                  <li class="list-inline-item"><a href='m_constants_math.html'>m_constants_math</a></li>
+                  <li class="list-inline-item"><a href='m_precision.html'>m_precision</a></li>
+                  <li class="list-inline-item"><a href='m_spline.html'>m_spline</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_ia_vdw~~UsesGraph Pages: 1 -->
+<svg id="modulem_ia_vdwUsesGraph" width="433pt" height="150pt"
+ viewBox="0.00 0.00 432.83 149.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_ia_vdw~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 145.77)">
+<title>module~~m_ia_vdw~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-145.77 428.83,-145.77 428.83,4 -4,4"/>
+<!-- module~m_ia_vdw -->
+<g id="module~~m_ia_vdw~~UsesGraph_node1" class="node">
+<title>module~m_ia_vdw</title>
+<polygon fill="none" stroke="black" points="424.83,-80.77 365.31,-80.77 365.31,-58 424.83,-58 424.83,-80.77"/>
+<text text-anchor="middle" x="395.07" y="-65.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_ia_vdw</text>
+</g>
+<!-- module~m_constants_math -->
+<g id="module~~m_ia_vdw~~UsesGraph_node2" class="node">
+<title>module~m_constants_math</title>
+<g id="a_module~~m_ia_vdw~~UsesGraph_node2"><a xlink:href="../module/m_constants_math.html" xlink:title="m_constants_math">
+<polygon fill="#337ab7" stroke="#337ab7" points="329.31,-141.77 227.04,-141.77 227.04,-119 329.31,-119 329.31,-141.77"/>
+<text text-anchor="middle" x="278.18" y="-126.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_constants_math</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_constants_math -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge1" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_constants_math</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M376.64,-81.19C363.84,-89.59 345.88,-100.86 329.31,-109.39 326.26,-110.95 323.07,-112.5 319.83,-114"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="318.59,-110.72 310.87,-117.98 321.43,-117.12 318.59,-110.72"/>
+</g>
+<!-- module~m_ia_types -->
+<g id="module~~m_ia_vdw~~UsesGraph_node3" class="node">
+<title>module~m_ia_types</title>
+<g id="a_module~~m_ia_vdw~~UsesGraph_node3"><a xlink:href="../module/m_ia_types.html" xlink:title="m_ia_types">
+<polygon fill="#337ab7" stroke="#337ab7" points="311.31,-100.77 245.04,-100.77 245.04,-78 311.31,-78 311.31,-100.77"/>
+<text text-anchor="middle" x="278.18" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_types</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_ia_types -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge2" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_ia_types</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M365.08,-74.43C352.17,-76.68 336.71,-79.37 322.48,-81.85"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="322.14,-78.35 312.89,-83.52 323.34,-85.25 322.14,-78.35"/>
+</g>
+<!-- module~m_precision -->
+<g id="module~~m_ia_vdw~~UsesGraph_node4" class="node">
+<title>module~m_precision</title>
+<g id="a_module~~m_ia_vdw~~UsesGraph_node4"><a xlink:href="../module/m_precision.html" xlink:title="m_precision">
+<polygon fill="#337ab7" stroke="#337ab7" points="191.04,-100.77 121.77,-100.77 121.77,-78 191.04,-78 191.04,-100.77"/>
+<text text-anchor="middle" x="156.41" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_precision</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_precision -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge3" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M364.93,-66.94C331.46,-64.69 274.99,-62.63 227.04,-69.39 218.91,-70.53 210.39,-72.39 202.21,-74.53"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="201.49,-71.1 192.81,-77.17 203.38,-77.84 201.49,-71.1"/>
+</g>
+<!-- module~m_spline -->
+<g id="module~~m_ia_vdw~~UsesGraph_node5" class="node">
+<title>module~m_spline</title>
+<g id="a_module~~m_ia_vdw~~UsesGraph_node5"><a xlink:href="../module/m_spline.html" xlink:title="m_spline">
+<polygon fill="#337ab7" stroke="#337ab7" points="305.31,-22.77 251.04,-22.77 251.04,0 305.31,0 305.31,-22.77"/>
+<text text-anchor="middle" x="278.18" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_spline</text>
+</a>
+</g>
+</g>
+<!-- module~m_ia_vdw&#45;&gt;module~m_spline -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge4" class="edge">
+<title>module~m_ia_vdw&#45;&gt;module~m_spline</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M371.02,-57.58C358.66,-51.26 343.17,-43.37 329.31,-36.39 324.07,-33.74 318.52,-30.96 313.09,-28.25"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="314.78,-25.18 304.27,-23.85 311.65,-31.44 314.78,-25.18"/>
+</g>
+<!-- module~m_constants_math&#45;&gt;module~m_precision -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge5" class="edge">
+<title>module~m_constants_math&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M242.53,-118.53C229.78,-114.16 215.15,-109.15 201.66,-104.53"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="203.17,-101.35 192.58,-101.42 200.9,-107.97 203.17,-101.35"/>
+</g>
+<!-- module~m_ia_types&#45;&gt;module~m_precision -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge6" class="edge">
+<title>module~m_ia_types&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#7fff00" stroke-dasharray="5,2" d="M244.76,-89.39C231.88,-89.39 216.84,-89.39 202.9,-89.39"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="203.03,-85.89 193.03,-89.39 203.03,-92.89 203.03,-85.89"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~m_ia_vdw~~UsesGraph_node6" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~m_ia_vdw~~UsesGraph_node6"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-100.77 0,-100.77 0,-78 85.77,-78 85.77,-100.77"/>
+<text text-anchor="middle" x="42.88" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~m_precision&#45;&gt;iso_fortran_env -->
+<g id="module~~m_ia_vdw~~UsesGraph_edge7" class="edge">
+<title>module~m_precision&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M121.34,-89.39C113.76,-89.39 105.56,-89.39 97.41,-89.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="97.52,-85.89 87.52,-89.39 97.52,-92.89 97.52,-85.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_ia_vdw~~UsedByGraph Pages: 1 -->
+<svg id="modulem_ia_vdwUsedByGraph" width="585pt" height="82pt"
+ viewBox="0.00 0.00 585.08 81.87" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_ia_vdw~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 77.87)">
+<title>module~~m_ia_vdw~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-77.87 581.08,-77.87 581.08,4 -4,4"/>
+<!-- module~m_ia_vdw -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node1" class="node">
+<title>module~m_ia_vdw</title>
+<polygon fill="none" stroke="black" points="59.52,-61.77 0,-61.77 0,-39 59.52,-39 59.52,-61.77"/>
+<text text-anchor="middle" x="29.76" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_ia_vdw</text>
+</g>
+<!-- module~m_interaction -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node2" class="node">
+<title>module~m_interaction</title>
+<g id="a_module~~m_ia_vdw~~UsedByGraph_node2"><a xlink:href="../module/m_interaction.html" xlink:title="m_interaction">
+<polygon fill="#337ab7" stroke="#337ab7" points="171.54,-61.77 95.52,-61.77 95.52,-39 171.54,-39 171.54,-61.77"/>
+<text text-anchor="middle" x="133.53" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_interaction</text>
+</a>
+</g>
+</g>
+<!-- module~m_interaction&#45;&gt;module~m_ia_vdw -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge1" class="edge">
+<title>module~m_interaction&#45;&gt;module~m_ia_vdw</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M95.21,-50.39C87.36,-50.39 79.04,-50.39 71.09,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="71.3,-46.89 61.3,-50.39 71.3,-53.89 71.3,-46.89"/>
+</g>
+<!-- module~m_mc_moves -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node3" class="node">
+<title>module~m_mc_moves</title>
+<g id="a_module~~m_ia_vdw~~UsedByGraph_node3"><a xlink:href="../module/m_mc_moves.html" xlink:title="m_mc_moves">
+<polygon fill="#337ab7" stroke="#337ab7" points="285.81,-61.77 207.54,-61.77 207.54,-39 285.81,-39 285.81,-61.77"/>
+<text text-anchor="middle" x="246.67" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_moves</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_moves&#45;&gt;module~m_interaction -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge2" class="edge">
+<title>module~m_mc_moves&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M207.11,-50.39C199.45,-50.39 191.3,-50.39 183.34,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="183.41,-46.89 173.41,-50.39 183.41,-53.89 183.41,-46.89"/>
+</g>
+<!-- module~m_mc_solver -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node4" class="node">
+<title>module~m_mc_solver</title>
+<g id="a_module~~m_ia_vdw~~UsedByGraph_node4"><a xlink:href="../module/m_mc_solver.html" xlink:title="m_mc_solver">
+<polygon fill="#337ab7" stroke="#337ab7" points="397.08,-61.77 321.81,-61.77 321.81,-39 397.08,-39 397.08,-61.77"/>
+<text text-anchor="middle" x="359.44" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_solver</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_interaction -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge3" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M323,-62.19C311.3,-65.54 298.12,-68.72 285.81,-70.39 251.34,-75.04 242.02,-75.02 207.54,-70.39 198.94,-69.23 189.91,-67.34 181.26,-65.17"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="182.18,-61.79 171.62,-62.58 180.37,-68.55 182.18,-61.79"/>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_mc_moves -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge5" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_mc_moves</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M321.56,-50.39C313.86,-50.39 305.62,-50.39 297.54,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="297.81,-46.89 287.81,-50.39 297.81,-53.89 297.81,-46.89"/>
+</g>
+<!-- module~m_setup -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node5" class="node">
+<title>module~m_setup</title>
+<g id="a_module~~m_ia_vdw~~UsedByGraph_node5"><a xlink:href="../module/m_setup.html" xlink:title="m_setup">
+<polygon fill="#337ab7" stroke="#337ab7" points="487.08,-22.77 433.08,-22.77 433.08,0 487.08,0 487.08,-22.77"/>
+<text text-anchor="middle" x="460.08" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_setup</text>
+</a>
+</g>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_interaction -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge4" class="edge">
+<title>module~m_setup&#45;&gt;module~m_interaction</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M432.8,-11.71C386.82,-12.66 288.88,-16.31 207.54,-30.39 199.44,-31.79 190.94,-33.7 182.71,-35.79"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="181.96,-32.36 173.2,-38.32 183.76,-39.13 181.96,-32.36"/>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge6" class="edge">
+<title>module~m_setup&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff00" stroke-dasharray="5,2" d="M432.65,-21.84C422.89,-25.69 411.6,-30.16 400.88,-34.4"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="399.86,-31.04 391.84,-37.97 402.43,-37.55 399.86,-31.04"/>
+</g>
+<!-- program~main -->
+<g id="module~~m_ia_vdw~~UsedByGraph_node6" class="node">
+<title>program~main</title>
+<g id="a_module~~m_ia_vdw~~UsedByGraph_node6"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="577.08,-41.77 523.08,-41.77 523.08,-19 577.08,-19 577.08,-41.77"/>
+<text text-anchor="middle" x="550.08" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge7" class="edge">
+<title>program~main&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff00" stroke-dasharray="5,2" d="M522.85,-33.17C493.44,-36.28 445.11,-41.41 408.8,-45.26"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="408.55,-41.76 398.98,-46.3 409.29,-48.73 408.55,-41.76"/>
+</g>
+<!-- program~main&#45;&gt;module~m_setup -->
+<g id="module~~m_ia_vdw~~UsedByGraph_edge8" class="edge">
+<title>program~main&#45;&gt;module~m_setup</title>
+<path fill="none" stroke="#0000ff" stroke-dasharray="5,2" d="M522.68,-24.68C515.11,-23.05 506.7,-21.24 498.6,-19.49"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="499.46,-16.09 488.94,-17.4 497.98,-22.93 499.46,-16.09"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+
+
+
+
+
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_vdw_setup"></span> <h3>public  subroutine <a href='../proc/ia_vdw_setup.html'>ia_vdw_setup</a>(specs)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sets up parameters for vdw potential.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~7"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ia_get_vdw_energy"></span> <h3>public  subroutine <a href='../proc/ia_get_vdw_energy.html'>ia_get_vdw_energy</a>(ri, rj, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the energy due to a single interacting pair of atoms.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ri~13"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ri</strong></td>
+            <td>
+<p>Coordinate of atom <em>i</em></p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-rj~10"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>rj</strong></td>
+            <td>
+<p>Coordinate of atom <em>j</em></p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~8"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~18"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~22"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_lj_set"></span> <h3>public  subroutine <a href='../proc/vdw_lj_set.html'>vdw_lj_set</a>(specs)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Setter for LJ interaction.
+params(1) = eps, params(2) = sigma, params(3) = rcut
+cache(1) = sigma**2, cache(2) = U(rcut)</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~9"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_lj"></span> <h3>public pure subroutine <a href='../proc/vdw_lj.html'>vdw_lj</a>(r, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates energy for LJ interaction.
+params(1) = eps, params(2) = sigma, params(3) = rcut
+cache(1) = sigma**2, cache(2) = U(rcut)</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-r~6"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>r</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~10"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~19"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~23"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_hs"></span> <h3>public pure subroutine <a href='../proc/vdw_hs.html'>vdw_hs</a>(r, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates energy for hard sphere interaction. Overlap will be indicated
+with <code>ierr = 1</code>.
+params(1) = r1, params(2) = r2, params(3) = tol</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-r~7"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>r</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~11"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~20"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~24"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_sqwell"></span> <h3>public pure subroutine <a href='../proc/vdw_sqwell.html'>vdw_sqwell</a>(r, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates energy for square well interaction. Overlap will be indicated
+with <code>ierr = 1</code>.
+params(1) = eps, params(2) = sigma, params(3) = width</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-r~8"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>r</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~12"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~21"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~25"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_gaussian_set"></span> <h3>public  subroutine <a href='../proc/vdw_gaussian_set.html'>vdw_gaussian_set</a>(specs)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Setter for Gaussian interaction.
+params(1) = A, params(2) = B, params(3) = rcut
+cache(1) = V(rcut)</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~13"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_gaussian"></span> <h3>public pure subroutine <a href='../proc/vdw_gaussian.html'>vdw_gaussian</a>(r, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates energy for Gaussian interaction.
+params(1) = A, params(2) = B, params(3) = rcut
+cache(1) = V(rcut)</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-r~9"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>r</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~14"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~22"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~26"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_tab_set"></span> <h3>public  subroutine <a href='../proc/vdw_tab_set.html'>vdw_tab_set</a>(specs)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Setter for tabulated interaction.
+params(1) = vtltmin, params(2) = vtgtmax, params(3) = intrp_meth,
+params(4) = flag_bc
+cache(1) = tmin, cache(2) = tmax</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~15"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-vdw_tab"></span> <h3>public  subroutine <a href='../proc/vdw_tab.html'>vdw_tab</a>(r, specs, enrg, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates energy for tabulated interaction.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-r~10"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>r</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-specs~16"></span>
+              type(<a href='../type/ia_specs_t.html'>ia_specs_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>specs</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-enrg~23"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>enrg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~27"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

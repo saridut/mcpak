@@ -1,0 +1,646 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>get_iuniform &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>get_iuniform
+      <small>Function</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.1% of total for procedures.">9 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_ran_num.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_ran_num.f90.html'>m_ran_num.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/m_ran_num.html'>m_ran_num</a></li>
+            <li class="breadcrumb-item active" aria-current="page">get_iuniform</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>public  function get_iuniform(lb, ub) result(res)  
+</h2>
+    
+
+
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lb~3"></span>
+              integer(kind=ip),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lb</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ub~3"></span>
+              integer(kind=ip),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ub</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+      <h3>Return Value
+        <small>
+          <span class="anchor" id="variable-res~16"></span>
+          integer(kind=ip)
+        </small>
+      </h3>
+      
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~get_iuniform~~CallsGraph Pages: 1 -->
+<svg id="procget_iuniformCallsGraph" width="186pt" height="31pt"
+ viewBox="0.00 0.00 185.54 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~get_iuniform~~CallsGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>proc~~get_iuniform~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 181.54,-26.77 181.54,4 -4,4"/>
+<!-- proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CallsGraph_node1" class="node">
+<title>proc~get_iuniform</title>
+<polygon fill="none" stroke="black" points="70.77,-22.77 0,-22.77 0,0 70.77,0 70.77,-22.77"/>
+<text text-anchor="middle" x="35.38" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">get_iuniform</text>
+</g>
+<!-- virnguniform -->
+<g id="proc~~get_iuniform~~CallsGraph_node2" class="node">
+<title>virnguniform</title>
+<polygon fill="#777777" stroke="#777777" points="177.54,-22.77 106.77,-22.77 106.77,0 177.54,0 177.54,-22.77"/>
+<text text-anchor="middle" x="142.16" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">virnguniform</text>
+</g>
+<!-- proc~get_iuniform&#45;&gt;virnguniform -->
+<g id="proc~~get_iuniform~~CallsGraph_edge1" class="edge">
+<title>proc~get_iuniform&#45;&gt;virnguniform</title>
+<path fill="none" stroke="#ff0000" d="M70.98,-11.39C78.76,-11.39 87.13,-11.39 95.29,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="95.08,-14.89 105.08,-11.39 95.08,-7.89 95.08,-14.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~get_iuniform~~CalledByGraph Pages: 1 -->
+<svg id="procget_iuniformCalledByGraph" width="379pt" height="277pt"
+ viewBox="0.00 0.00 379.04 276.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~get_iuniform~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 272.77)">
+<title>proc~~get_iuniform~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-272.77 375.04,-272.77 375.04,4 -4,4"/>
+<!-- proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_node1" class="node">
+<title>proc~get_iuniform</title>
+<polygon fill="none" stroke="black" points="371.04,-145.77 300.27,-145.77 300.27,-123 371.04,-123 371.04,-145.77"/>
+<text text-anchor="middle" x="335.65" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50">get_iuniform</text>
+</g>
+<!-- proc~mcm_crnk -->
+<g id="proc~~get_iuniform~~CalledByGraph_node2" class="node">
+<title>proc~mcm_crnk</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node2"><a xlink:href="../proc/mcm_crnk.html" xlink:title="mcm_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="252.64,-268.77 191.62,-268.77 191.62,-246 252.64,-246 252.64,-268.77"/>
+<text text-anchor="middle" x="222.13" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_crnk&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge1" class="edge">
+<title>proc~mcm_crnk&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M250.9,-245.62C255.63,-242.96 260.29,-239.87 264.27,-236.38 290.44,-213.46 311.63,-178.81 323.69,-156.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="326.79,-158.01 328.3,-147.52 320.58,-154.78 326.79,-158.01"/>
+</g>
+<!-- proc~mcm_dbl_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_node3" class="node">
+<title>proc~mcm_dbl_pivot</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node3"><a xlink:href="../proc/mcm_dbl_pivot.html" xlink:title="mcm_dbl_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="263.89,-227.77 180.37,-227.77 180.37,-205 263.89,-205 263.89,-227.77"/>
+<text text-anchor="middle" x="222.13" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_dbl_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_dbl_pivot&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge2" class="edge">
+<title>proc~mcm_dbl_pivot&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M248.49,-204.66C253.84,-201.85 259.35,-198.7 264.27,-195.38 282.53,-183.08 301.28,-166.6 314.83,-153.88"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="317.02,-156.62 321.83,-147.19 312.19,-151.56 317.02,-156.62"/>
+</g>
+<!-- proc~mcm_dspl -->
+<g id="proc~~get_iuniform~~CalledByGraph_node4" class="node">
+<title>proc~mcm_dspl</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node4"><a xlink:href="../proc/mcm_dspl.html" xlink:title="mcm_dspl">
+<polygon fill="#d9534f" stroke="#d9534f" points="252.27,-186.77 192,-186.77 192,-164 252.27,-164 252.27,-186.77"/>
+<text text-anchor="middle" x="222.13" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_dspl</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_dspl&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge3" class="edge">
+<title>proc~mcm_dspl&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M252.73,-164.51C264.73,-160.09 278.81,-154.91 291.89,-150.11"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="292.97,-153.44 301.15,-146.7 290.56,-146.87 292.97,-153.44"/>
+</g>
+<!-- proc~mcm_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_node5" class="node">
+<title>proc~mcm_pivot</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node5"><a xlink:href="../proc/mcm_pivot.html" xlink:title="mcm_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="253.77,-145.77 190.5,-145.77 190.5,-123 253.77,-123 253.77,-145.77"/>
+<text text-anchor="middle" x="222.13" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_pivot&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge4" class="edge">
+<title>proc~mcm_pivot&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M254.2,-134.38C264.83,-134.38 276.97,-134.38 288.53,-134.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="288.32,-137.89 298.32,-134.39 288.32,-130.89 288.32,-137.89"/>
+</g>
+<!-- proc~mcm_res_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_node6" class="node">
+<title>proc~mcm_res_pivot</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node6"><a xlink:href="../proc/mcm_res_pivot.html" xlink:title="mcm_res_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="264.27,-104.77 180,-104.77 180,-82 264.27,-82 264.27,-104.77"/>
+<text text-anchor="middle" x="222.13" y="-89.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_res_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_res_pivot&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge5" class="edge">
+<title>proc~mcm_res_pivot&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M255.39,-105.24C266.72,-109.41 279.63,-114.16 291.7,-118.59"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="290.46,-121.86 301.05,-122.03 292.87,-115.29 290.46,-121.86"/>
+</g>
+<!-- proc~mcm_sc_crnk -->
+<g id="proc~~get_iuniform~~CalledByGraph_node7" class="node">
+<title>proc~mcm_sc_crnk</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node7"><a xlink:href="../proc/mcm_sc_crnk.html" xlink:title="mcm_sc_crnk">
+<polygon fill="#d9534f" stroke="#d9534f" points="260.89,-63.77 183.37,-63.77 183.37,-41 260.89,-41 260.89,-63.77"/>
+<text text-anchor="middle" x="222.13" y="-48.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_sc_crnk</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_sc_crnk&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge6" class="edge">
+<title>proc~mcm_sc_crnk&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M248.49,-64.11C253.84,-66.92 259.35,-70.07 264.27,-73.38 282.53,-85.69 301.28,-102.17 314.83,-114.89"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="312.19,-117.21 321.83,-121.58 317.02,-112.15 312.19,-117.21"/>
+</g>
+<!-- proc~mcm_sc_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_node8" class="node">
+<title>proc~mcm_sc_pivot</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node8"><a xlink:href="../proc/mcm_sc_pivot.html" xlink:title="mcm_sc_pivot">
+<polygon fill="#d9534f" stroke="#d9534f" points="262.02,-22.77 182.25,-22.77 182.25,0 262.02,0 262.02,-22.77"/>
+<text text-anchor="middle" x="222.13" y="-7.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcm_sc_pivot</text>
+</a>
+</g>
+</g>
+<!-- proc~mcm_sc_pivot&#45;&gt;proc~get_iuniform -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge7" class="edge">
+<title>proc~mcm_sc_pivot&#45;&gt;proc~get_iuniform</title>
+<path fill="none" stroke="#ff0000" d="M250.9,-23.15C255.63,-25.81 260.29,-28.9 264.27,-32.38 290.44,-55.31 311.63,-89.96 323.69,-112.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="320.58,-113.99 328.3,-121.25 326.79,-110.76 320.58,-113.99"/>
+</g>
+<!-- proc~mcs_run -->
+<g id="proc~~get_iuniform~~CalledByGraph_node9" class="node">
+<title>proc~mcs_run</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node9"><a xlink:href="../proc/mcs_run.html" xlink:title="mcs_run">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-145.77 90,-145.77 90,-123 144,-123 144,-145.77"/>
+<text text-anchor="middle" x="117" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mcs_run</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_crnk -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge8" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_crnk</title>
+<path fill="none" stroke="#ff0000" d="M122.62,-146.21C131.18,-166.84 151.3,-209.74 180,-236.38 181.06,-237.37 182.17,-238.31 183.32,-239.23"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="181.26,-242.06 191.52,-244.72 185.16,-236.24 181.26,-242.06"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_dbl_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge9" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_dbl_pivot</title>
+<path fill="none" stroke="#ffda00" d="M128.06,-146.27C139.63,-159.43 159.67,-180.73 180,-195.38 181.76,-196.65 183.6,-197.88 185.49,-199.08"/>
+<polygon fill="#ffda00" stroke="#ffda00" points="183.47,-201.95 193.88,-203.91 186.96,-195.88 183.47,-201.95"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_dspl -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge10" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_dspl</title>
+<path fill="none" stroke="#48ff00" d="M144.29,-144.84C155.46,-149.28 168.74,-154.55 181.08,-159.46"/>
+<polygon fill="#48ff00" stroke="#48ff00" points="179.62,-162.65 190.21,-163.09 182.21,-156.14 179.62,-162.65"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge11" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_pivot</title>
+<path fill="none" stroke="#00ff91" d="M144.29,-134.38C154.77,-134.38 167.09,-134.38 178.76,-134.38"/>
+<polygon fill="#00ff91" stroke="#00ff91" points="178.61,-137.89 188.61,-134.39 178.61,-130.89 178.61,-137.89"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_res_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge12" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_res_pivot</title>
+<path fill="none" stroke="#0091ff" d="M144.29,-123.93C155.37,-119.53 168.52,-114.3 180.77,-109.43"/>
+<polygon fill="#0091ff" stroke="#0091ff" points="181.84,-112.77 189.84,-105.83 179.25,-106.27 181.84,-112.77"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_sc_crnk -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge13" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_sc_crnk</title>
+<path fill="none" stroke="#4800ff" d="M128.06,-122.5C139.63,-109.34 159.67,-88.04 180,-73.38 181.76,-72.12 183.6,-70.89 185.49,-69.69"/>
+<polygon fill="#4800ff" stroke="#4800ff" points="186.96,-72.89 193.88,-64.86 183.47,-66.82 186.96,-72.89"/>
+</g>
+<!-- proc~mcs_run&#45;&gt;proc~mcm_sc_pivot -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge14" class="edge">
+<title>proc~mcs_run&#45;&gt;proc~mcm_sc_pivot</title>
+<path fill="none" stroke="#ff00da" d="M122.62,-122.56C131.18,-101.93 151.3,-59.03 180,-32.38 181.06,-31.4 182.17,-30.46 183.32,-29.54"/>
+<polygon fill="#ff00da" stroke="#ff00da" points="185.16,-32.53 191.52,-24.05 181.26,-26.71 185.16,-32.53"/>
+</g>
+<!-- program~main -->
+<g id="proc~~get_iuniform~~CalledByGraph_node10" class="node">
+<title>program~main</title>
+<g id="a_proc~~get_iuniform~~CalledByGraph_node10"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-145.77 0,-145.77 0,-123 54,-123 54,-145.77"/>
+<text text-anchor="middle" x="27" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~mcs_run -->
+<g id="proc~~get_iuniform~~CalledByGraph_edge15" class="edge">
+<title>program~main&#45;&gt;proc~mcs_run</title>
+<path fill="none" stroke="#ff0000" d="M54.4,-134.38C61.89,-134.38 70.18,-134.38 78.2,-134.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.1,-137.89 88.1,-134.39 78.1,-130.89 78.1,-137.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,692 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>m_constants_math.f90 &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>m_constants_math.f90
+      <small>Source File</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.3% of total for source files.">23 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_constants_math.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+            <li class="breadcrumb-item active" aria-current="page">m_constants_math.f90</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#mods-0"
+         aria-expanded="false" aria-controls="mods-0">
+         <h4 class="card-header bg-primary text-white">Modules</h4>
+      </a>
+      <div id="mods-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_constants_math.html">m_constants_math</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    <div class="card card-primary">
+      <div class="card-header text-left"><h3 class="card-title">Source Code</h3></div>
+      <div class="list-group">
+        <a class="list-group-item" href="../sourcefile/m_constants_math.f90.html#src">m_constants_math.f90</a>
+      </div>
+    </div>
+
+
+  </div>
+
+    </div>
+    <div class="col-md-9" id='text'>
+      
+      <br>
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">This file depends on</h3>
+          </div>
+          <div class="card-body">
+            <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: sourcefile~~m_constants_math.f90~~EfferentGraph Pages: 1 -->
+<svg id="sourcefilem_constants_mathf90EfferentGraph" width="252pt" height="31pt"
+ viewBox="0.00 0.00 251.54 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="sourcefile~~m_constants_math.f90~~EfferentGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>sourcefile~~m_constants_math.f90~~EfferentGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 247.54,-26.77 247.54,4 -4,4"/>
+<!-- sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~EfferentGraph_node1" class="node">
+<title>sourcefile~m_constants_math.f90</title>
+<polygon fill="none" stroke="black" points="243.54,-22.77 123.27,-22.77 123.27,0 243.54,0 243.54,-22.77"/>
+<text text-anchor="middle" x="183.4" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_constants_math.f90</text>
+</g>
+<!-- sourcefile~m_precision.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~EfferentGraph_node2" class="node">
+<title>sourcefile~m_precision.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~EfferentGraph_node2"><a xlink:href="../sourcefile/m_precision.f90.html" xlink:title="m_precision.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="87.27,-22.77 0,-22.77 0,0 87.27,0 87.27,-22.77"/>
+<text text-anchor="middle" x="43.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_precision.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_constants_math.f90&#45;&gt;sourcefile~m_precision.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~EfferentGraph_edge1" class="edge">
+<title>sourcefile~m_constants_math.f90&#45;&gt;sourcefile~m_precision.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M122.78,-11.39C114.95,-11.39 106.97,-11.39 99.24,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="99.26,-7.89 89.26,-11.39 99.26,-14.89 99.26,-7.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#EfferentGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="EfferentGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="188pt" height="31pt"
+ viewBox="0.00 0.00 187.89 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 183.89,-26.77 183.89,4 -4,4"/>
+<!-- Source File -->
+<g id="node1" class="node">
+<title>Source File</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="65.52,-22.77 0,-22.77 0,0 65.52,0 65.52,-22.77"/>
+<text text-anchor="middle" x="32.76" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Source File</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node2" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="179.89,-22.77 83.62,-22.77 83.62,0 179.89,0 179.89,-22.77"/>
+<text text-anchor="middle" x="131.76" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a file to a file which it depends on. A file
+is dependent upon another if the latter must be compiled before the former
+can be.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Files dependent on this one</h3>
+          </div>
+          <div class="card-body">
+            <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: sourcefile~~m_constants_math.f90~~AfferentGraph Pages: 1 -->
+<svg id="sourcefilem_constants_mathf90AfferentGraph" width="641pt" height="220pt"
+ viewBox="0.00 0.00 641.00 219.73" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph" class="graph" transform="scale(0.755122 0.755122) rotate(0) translate(4 286.99)">
+<title>sourcefile~~m_constants_math.f90~~AfferentGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-286.99 844.87,-286.99 844.87,4 -4,4"/>
+<!-- sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node1" class="node">
+<title>sourcefile~m_constants_math.f90</title>
+<polygon fill="none" stroke="black" points="120.27,-145.17 0,-145.17 0,-122.4 120.27,-122.4 120.27,-145.17"/>
+<text text-anchor="middle" x="60.13" y="-129.44" font-family="Helvetica,sans-Serif" font-size="10.50">m_constants_math.f90</text>
+</g>
+<!-- sourcefile~m_ia_angle.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node2" class="node">
+<title>sourcefile~m_ia_angle.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node2"><a xlink:href="../sourcefile/m_ia_angle.f90.html" xlink:title="m_ia_angle.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="247.29,-248.17 162.27,-248.17 162.27,-225.4 247.29,-225.4 247.29,-248.17"/>
+<text text-anchor="middle" x="204.78" y="-232.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_angle.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_angle.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge1" class="edge">
+<title>sourcefile~m_ia_angle.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M173.43,-224.98C167.58,-222.26 161.61,-219.16 156.27,-215.79 127.76,-197.76 98.97,-171.58 80.65,-153.68"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="83.18,-151.26 73.61,-146.7 78.24,-156.23 83.18,-151.26"/>
+</g>
+<!-- sourcefile~m_ia_bond.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node3" class="node">
+<title>sourcefile~m_ia_bond.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node3"><a xlink:href="../sourcefile/m_ia_bond.f90.html" xlink:title="m_ia_bond.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="246.16,-207.17 163.39,-207.17 163.39,-184.4 246.16,-184.4 246.16,-207.17"/>
+<text text-anchor="middle" x="204.78" y="-191.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_bond.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_bond.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge2" class="edge">
+<title>sourcefile~m_ia_bond.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M176.61,-183.98C154.5,-174.37 123.06,-160.7 98.57,-150.06"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="100.15,-146.93 89.59,-146.15 97.36,-153.35 100.15,-146.93"/>
+</g>
+<!-- sourcefile~m_ia_dihedral.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node4" class="node">
+<title>sourcefile~m_ia_dihedral.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node4"><a xlink:href="../sourcefile/m_ia_dihedral.f90.html" xlink:title="m_ia_dihedral.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="253.29,-166.17 156.27,-166.17 156.27,-143.4 253.29,-143.4 253.29,-166.17"/>
+<text text-anchor="middle" x="204.78" y="-150.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_dihedral.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_dihedral.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge3" class="edge">
+<title>sourcefile~m_ia_dihedral.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M155.88,-147.74C148.09,-146.59 139.88,-145.38 131.69,-144.17"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="132.46,-140.75 122.06,-142.76 131.44,-147.67 132.46,-140.75"/>
+</g>
+<!-- sourcefile~m_ia_external.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node5" class="node">
+<title>sourcefile~m_ia_external.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node5"><a xlink:href="../sourcefile/m_ia_external.f90.html" xlink:title="m_ia_external.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="253.29,-125.17 156.27,-125.17 156.27,-102.4 253.29,-102.4 253.29,-125.17"/>
+<text text-anchor="middle" x="204.78" y="-109.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_external.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_external.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge4" class="edge">
+<title>sourcefile~m_ia_external.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M155.88,-120.5C148.09,-121.59 139.88,-122.75 131.69,-123.89"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="131.48,-120.39 122.06,-125.24 132.45,-127.32 131.48,-120.39"/>
+</g>
+<!-- sourcefile~m_ia_tether.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node6" class="node">
+<title>sourcefile~m_ia_tether.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node6"><a xlink:href="../sourcefile/m_ia_tether.f90.html" xlink:title="m_ia_tether.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="247.66,-84.17 161.89,-84.17 161.89,-61.4 247.66,-61.4 247.66,-84.17"/>
+<text text-anchor="middle" x="204.78" y="-68.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_tether.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_tether.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge5" class="edge">
+<title>sourcefile~m_ia_tether.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M176.28,-84.55C154.27,-93.96 123.19,-107.25 98.86,-117.65"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="97.76,-114.32 89.95,-121.47 100.52,-120.75 97.76,-114.32"/>
+</g>
+<!-- sourcefile~m_ia_vdw.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node7" class="node">
+<title>sourcefile~m_ia_vdw.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node7"><a xlink:href="../sourcefile/m_ia_vdw.f90.html" xlink:title="m_ia_vdw.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="243.54,-43.17 166.02,-43.17 166.02,-20.4 243.54,-20.4 243.54,-43.17"/>
+<text text-anchor="middle" x="204.78" y="-27.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_ia_vdw.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_ia_vdw.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge6" class="edge">
+<title>sourcefile~m_ia_vdw.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M173.45,-43.62C167.59,-46.34 161.62,-49.43 156.27,-52.79 127.85,-70.63 99.04,-96.49 80.69,-114.15"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.35,-111.55 73.65,-121.04 83.25,-116.55 78.35,-111.55"/>
+</g>
+<!-- sourcefile~m_interaction.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node8" class="node">
+<title>sourcefile~m_interaction.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node8"><a xlink:href="../sourcefile/m_interaction.f90.html" xlink:title="m_interaction.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="383.31,-186.17 289.29,-186.17 289.29,-163.4 383.31,-163.4 383.31,-186.17"/>
+<text text-anchor="middle" x="336.3" y="-170.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_interaction.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge7" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M203.78,-275.79C181.51,-271.16 174.42,-270.49 156.27,-256.79 118.98,-228.65 88.64,-182.36 72.89,-155.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="76.13,-153.92 68.15,-146.95 70.04,-157.38 76.13,-153.92"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M328.74,-186.63C311.64,-215.76 263.01,-287.67 205.78,-275.79"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_angle.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge11" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_angle.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M312.46,-186.57C296.09,-194.92 273.45,-206.3 253.29,-215.79 250.17,-217.26 246.92,-218.76 243.65,-220.24"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="242.34,-217 234.65,-224.28 245.2,-223.38 242.34,-217"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_bond.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge12" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_bond.f90</title>
+<path fill="none" stroke="#ff9900" stroke-dasharray="5,2" d="M288.91,-182.31C278.67,-183.97 267.77,-185.74 257.34,-187.43"/>
+<polygon fill="#ff9900" stroke="#ff9900" points="257.08,-183.92 247.77,-188.98 258.2,-190.83 257.08,-183.92"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_dihedral.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge13" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_dihedral.f90</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M288.91,-167.62C281.11,-166.42 272.93,-165.16 264.86,-163.91"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="265.51,-160.47 255.09,-162.4 264.44,-167.39 265.51,-160.47"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_external.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge14" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_external.f90</title>
+<path fill="none" stroke="#33ff00" stroke-dasharray="5,2" d="M311.73,-163C295.4,-154.9 273.11,-144 253.29,-134.79 250.02,-133.27 246.61,-131.71 243.19,-130.16"/>
+<polygon fill="#33ff00" stroke="#33ff00" points="244.93,-127.11 234.38,-126.22 242.08,-133.5 244.93,-127.11"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_tether.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge15" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_tether.f90</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M325.78,-162.97C311.51,-145.87 283.07,-114.06 253.29,-93.79 251.34,-92.46 249.29,-91.18 247.18,-89.96"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="248.89,-86.9 238.4,-85.37 245.64,-93.1 248.89,-86.9"/>
+</g>
+<!-- sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_vdw.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge16" class="edge">
+<title>sourcefile~m_interaction.f90&#45;&gt;sourcefile~m_ia_vdw.f90</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M330.21,-163.12C319.33,-139.36 291.63,-84.92 253.29,-52.79 251.82,-51.55 250.26,-50.38 248.64,-49.26"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="250.59,-46.35 240.2,-44.27 247.03,-52.37 250.59,-46.35"/>
+</g>
+<!-- sourcefile~m_mc_moves.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node9" class="node">
+<title>sourcefile~m_mc_moves.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node9"><a xlink:href="../sourcefile/m_mc_moves.f90.html" xlink:title="m_mc_moves.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="515.58,-225.17 419.31,-225.17 419.31,-202.4 515.58,-202.4 515.58,-225.17"/>
+<text text-anchor="middle" x="467.44" y="-209.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_moves.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_mc_moves.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge8" class="edge">
+<title>sourcefile~m_mc_moves.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M335.3,-275.79C278.12,-282.45 262.14,-287.49 205.78,-275.79"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M450.81,-225.56C427.55,-242.06 381.77,-270.6 337.3,-275.79"/>
+</g>
+<!-- sourcefile~m_mc_moves.f90&#45;&gt;sourcefile~m_interaction.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge17" class="edge">
+<title>sourcefile~m_mc_moves.f90&#45;&gt;sourcefile~m_interaction.f90</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M427.35,-201.98C414.7,-198.16 400.51,-193.87 387.19,-189.85"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="388.3,-186.53 377.71,-186.99 386.28,-193.23 388.3,-186.53"/>
+</g>
+<!-- sourcefile~m_mc_solver.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node10" class="node">
+<title>sourcefile~m_mc_solver.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node10"><a xlink:href="../sourcefile/m_mc_solver.f90.html" xlink:title="m_mc_solver.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="644.1,-225.17 551.58,-225.17 551.58,-202.4 644.1,-202.4 644.1,-225.17"/>
+<text text-anchor="middle" x="597.84" y="-209.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_solver.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge9" class="edge">
+<title>sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M559.52,-225.66C509.54,-240.87 417.83,-266.4 337.3,-275.79"/>
+</g>
+<!-- sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_interaction.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge18" class="edge">
+<title>sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_interaction.f90</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M570.45,-202.02C544.95,-191.55 504.92,-177.5 468.44,-174.79"/>
+</g>
+<!-- sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_mc_moves.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge20" class="edge">
+<title>sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_mc_moves.f90</title>
+<path fill="none" stroke="#3200ff" stroke-dasharray="5,2" d="M551.21,-213.79C543.37,-213.79 535.13,-213.79 527.01,-213.79"/>
+<polygon fill="#3200ff" stroke="#3200ff" points="527.18,-210.29 517.18,-213.79 527.18,-217.29 527.18,-210.29"/>
+</g>
+<!-- sourcefile~m_stats_io.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node11" class="node">
+<title>sourcefile~m_stats_io.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node11"><a xlink:href="../sourcefile/m_stats_io.f90.html" xlink:title="m_stats_io.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="508.08,-147.17 426.81,-147.17 426.81,-124.4 508.08,-124.4 508.08,-147.17"/>
+<text text-anchor="middle" x="467.44" y="-131.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_stats_io.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_stats_io.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge23" class="edge">
+<title>sourcefile~m_mc_solver.f90&#45;&gt;sourcefile~m_stats_io.f90</title>
+<path fill="none" stroke="#ff0098" stroke-dasharray="5,2" d="M573.87,-202C566.6,-198.04 558.62,-193.43 551.58,-188.79 534.66,-177.63 532.6,-171.8 515.58,-160.79 511.35,-158.05 506.8,-155.35 502.24,-152.79"/>
+<polygon fill="#ff0098" stroke="#ff0098" points="504.19,-149.87 493.73,-148.19 500.86,-156.03 504.19,-149.87"/>
+</g>
+<!-- sourcefile~m_stats_io.f90&#45;&gt;sourcefile~m_constants_math.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge10" class="edge">
+<title>sourcefile~m_stats_io.f90&#45;&gt;sourcefile~m_constants_math.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M452.66,-124.18C420.39,-97.86 336.37,-34.2 253.29,-11.79 211.66,-0.56 195.02,7.13 156.27,-11.79 113.66,-32.6 84.57,-82.73 70.62,-111.85"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="67.49,-110.29 66.5,-120.83 73.85,-113.2 67.49,-110.29"/>
+</g>
+<!-- sourcefile~m_setup.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node12" class="node">
+<title>sourcefile~m_setup.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node12"><a xlink:href="../sourcefile/m_setup.f90.html" xlink:title="m_setup.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="750.87,-186.17 680.1,-186.17 680.1,-163.4 750.87,-163.4 750.87,-186.17"/>
+<text text-anchor="middle" x="715.48" y="-170.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_setup.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~m_setup.f90&#45;&gt;sourcefile~m_interaction.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge19" class="edge">
+<title>sourcefile~m_setup.f90&#45;&gt;sourcefile~m_interaction.f90</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M466.44,-174.79C443.12,-173.05 417.36,-172.73 395.02,-172.96"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="395.15,-169.46 385.2,-173.1 395.25,-176.46 395.15,-169.46"/>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M596.84,-174.79C539.93,-170.56 525.35,-179.02 468.44,-174.79"/>
+</g>
+<!-- sourcefile~m_setup.f90&#45;&gt;sourcefile~m_mc_solver.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge21" class="edge">
+<title>sourcefile~m_setup.f90&#45;&gt;sourcefile~m_mc_solver.f90</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M679.79,-186.49C668.8,-190.19 656.47,-194.35 644.82,-198.28"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="643.7,-194.96 635.35,-201.48 645.94,-201.6 643.7,-194.96"/>
+</g>
+<!-- sourcefile~m_setup.f90&#45;&gt;sourcefile~m_stats_io.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge24" class="edge">
+<title>sourcefile~m_setup.f90&#45;&gt;sourcefile~m_stats_io.f90</title>
+<path fill="none" stroke="#ff0098" stroke-dasharray="5,2" d="M679.77,-176.13C656.78,-176.69 625.97,-176.8 598.84,-174.79"/>
+<path fill="none" stroke="#ff0098" stroke-dasharray="5,2" d="M596.84,-174.79C565.07,-172.42 530.6,-161.46 505.38,-151.75"/>
+<polygon fill="#ff0098" stroke="#ff0098" points="506.83,-148.56 496.24,-148.12 504.24,-155.06 506.83,-148.56"/>
+</g>
+<!-- sourcefile~main.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_node13" class="node">
+<title>sourcefile~main.f90</title>
+<g id="a_sourcefile~~m_constants_math.f90~~AfferentGraph_node13"><a xlink:href="../sourcefile/main.f90.html" xlink:title="main.f90">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="840.87,-205.17 786.87,-205.17 786.87,-182.4 840.87,-182.4 840.87,-205.17"/>
+<text text-anchor="middle" x="813.87" y="-189.44" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main.f90</text>
+</a>
+</g>
+</g>
+<!-- sourcefile~main.f90&#45;&gt;sourcefile~m_mc_solver.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge22" class="edge">
+<title>sourcefile~main.f90&#45;&gt;sourcefile~m_mc_solver.f90</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M786.63,-196.24C754.21,-199.27 698.16,-204.51 655.71,-208.47"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="655.55,-204.97 645.92,-209.39 656.2,-211.94 655.55,-204.97"/>
+</g>
+<!-- sourcefile~main.f90&#45;&gt;sourcefile~m_setup.f90 -->
+<g id="sourcefile~~m_constants_math.f90~~AfferentGraph_edge25" class="edge">
+<title>sourcefile~main.f90&#45;&gt;sourcefile~m_setup.f90</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M786.53,-188.59C779.02,-187.11 770.61,-185.46 762.3,-183.82"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="763.09,-180.41 752.6,-181.91 761.73,-187.27 763.09,-180.41"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var pansourcefilem_constants_mathf90AfferentGraph = svgPanZoom('#sourcefilem_constants_mathf90AfferentGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#AfferentGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="AfferentGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="188pt" height="31pt"
+ viewBox="0.00 0.00 187.89 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 183.89,-26.77 183.89,4 -4,4"/>
+<!-- Source File -->
+<g id="node1" class="node">
+<title>Source File</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="65.52,-22.77 0,-22.77 0,0 65.52,0 65.52,-22.77"/>
+<text text-anchor="middle" x="32.76" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Source File</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node2" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="179.89,-22.77 83.62,-22.77 83.62,0 179.89,0 179.89,-22.77"/>
+<text text-anchor="middle" x="131.76" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a file to a file which it depends on. A file
+is dependent upon another if the latter must be compiled before the former
+can be.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+          </div>
+        </div>
+<br>
+      <section>
+        <h2><span class="anchor" id="src"></span>Source Code</h2>
+        <div class="hl codehilite"><pre><span></span><a id="ln-1" name="ln-1" href="#ln-1"></a><span class="k">module </span><span class="n">m_constants_math</span>
+<a id="ln-2" name="ln-2" href="#ln-2"></a>
+<a id="ln-3" name="ln-3" href="#ln-3"></a><span class="k">use </span><span class="n">m_precision</span>
+<a id="ln-4" name="ln-4" href="#ln-4"></a>
+<a id="ln-5" name="ln-5" href="#ln-5"></a><span class="k">implicit none</span>
+<a id="ln-6" name="ln-6" href="#ln-6"></a>
+<a id="ln-7" name="ln-7" href="#ln-7"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_third</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.333333333333333_rp</span>
+<a id="ln-8" name="ln-8" href="#ln-8"></a>
+<a id="ln-9" name="ln-9" href="#ln-9"></a><span class="c">!&gt;pi</span>
+<a id="ln-10" name="ln-10" href="#ln-10"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_pi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">3.1415926535897931_rp</span>
+<a id="ln-11" name="ln-11" href="#ln-11"></a>
+<a id="ln-12" name="ln-12" href="#ln-12"></a><span class="c">!&gt;pi divided by two</span>
+<a id="ln-13" name="ln-13" href="#ln-13"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_pi_2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.5707963267948966_rp</span>
+<a id="ln-14" name="ln-14" href="#ln-14"></a>
+<a id="ln-15" name="ln-15" href="#ln-15"></a><span class="c">!&gt;pi divided by four</span>
+<a id="ln-16" name="ln-16" href="#ln-16"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_pi_4</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.78539816339744828_rp</span>
+<a id="ln-17" name="ln-17" href="#ln-17"></a>
+<a id="ln-18" name="ln-18" href="#ln-18"></a><span class="c">!&gt;reciprocal of pi</span>
+<a id="ln-19" name="ln-19" href="#ln-19"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_1_pi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.31830988618379069_rp</span>
+<a id="ln-20" name="ln-20" href="#ln-20"></a>
+<a id="ln-21" name="ln-21" href="#ln-21"></a><span class="c">!&gt;two times reciprocal of pi</span>
+<a id="ln-22" name="ln-22" href="#ln-22"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_2_pi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.63661977236758138_rp</span>
+<a id="ln-23" name="ln-23" href="#ln-23"></a>
+<a id="ln-24" name="ln-24" href="#ln-24"></a><span class="c">!&gt;two times the reciprocal of the square root of pi. </span>
+<a id="ln-25" name="ln-25" href="#ln-25"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_2_sqrtpi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.1283791670955126_rp</span>
+<a id="ln-26" name="ln-26" href="#ln-26"></a>
+<a id="ln-27" name="ln-27" href="#ln-27"></a><span class="c">!&gt;square root of two</span>
+<a id="ln-28" name="ln-28" href="#ln-28"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sqrt2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.4142135623730951_rp</span>
+<a id="ln-29" name="ln-29" href="#ln-29"></a>
+<a id="ln-30" name="ln-30" href="#ln-30"></a><span class="c">!&gt;cube root of two</span>
+<a id="ln-31" name="ln-31" href="#ln-31"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_cbrt2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.2599210498948732_rp</span>
+<a id="ln-32" name="ln-32" href="#ln-32"></a>
+<a id="ln-33" name="ln-33" href="#ln-33"></a><span class="c">!&gt;sixth root of two</span>
+<a id="ln-34" name="ln-34" href="#ln-34"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sxrt2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.122462048309373_rp</span>
+<a id="ln-35" name="ln-35" href="#ln-35"></a>
+<a id="ln-36" name="ln-36" href="#ln-36"></a><span class="c">!&gt;reciprocal of the square root of two</span>
+<a id="ln-37" name="ln-37" href="#ln-37"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sqrt1_2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.70710678118654746_rp</span>
+<a id="ln-38" name="ln-38" href="#ln-38"></a>
+<a id="ln-39" name="ln-39" href="#ln-39"></a><span class="c">!&gt;square root of three</span>
+<a id="ln-40" name="ln-40" href="#ln-40"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sqrt3</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.7320508075688772_rp</span>
+<a id="ln-41" name="ln-41" href="#ln-41"></a>
+<a id="ln-42" name="ln-42" href="#ln-42"></a><span class="c">!&gt;square root of M_E</span>
+<a id="ln-43" name="ln-43" href="#ln-43"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sqrt_e</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.6487212707001282_rp</span>
+<a id="ln-44" name="ln-44" href="#ln-44"></a>
+<a id="ln-45" name="ln-45" href="#ln-45"></a><span class="c">!&gt;square root of pi</span>
+<a id="ln-46" name="ln-46" href="#ln-46"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_sqrt_pi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.7724538509055159_rp</span>
+<a id="ln-47" name="ln-47" href="#ln-47"></a>
+<a id="ln-48" name="ln-48" href="#ln-48"></a><span class="c">!&gt;The base of natural logarithms</span>
+<a id="ln-49" name="ln-49" href="#ln-49"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_e</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.7182818284590451_rp</span>
+<a id="ln-50" name="ln-50" href="#ln-50"></a>
+<a id="ln-51" name="ln-51" href="#ln-51"></a><span class="c">!&gt;The logarithm of M_E to base two</span>
+<a id="ln-52" name="ln-52" href="#ln-52"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_log2e</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.4426950408889634_rp</span>
+<a id="ln-53" name="ln-53" href="#ln-53"></a>
+<a id="ln-54" name="ln-54" href="#ln-54"></a><span class="c">!&gt;The logarithm of M_E to base 10</span>
+<a id="ln-55" name="ln-55" href="#ln-55"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_log10e</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.43429448190325182_rp</span>
+<a id="ln-56" name="ln-56" href="#ln-56"></a>
+<a id="ln-57" name="ln-57" href="#ln-57"></a><span class="c">!&gt;The natural logarithm of two</span>
+<a id="ln-58" name="ln-58" href="#ln-58"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_ln2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.69314718055994529_rp</span>
+<a id="ln-59" name="ln-59" href="#ln-59"></a>
+<a id="ln-60" name="ln-60" href="#ln-60"></a><span class="c">!&gt;The natural logarithm of 10</span>
+<a id="ln-61" name="ln-61" href="#ln-61"></a><span class="kt">real</span><span class="w"> </span><span class="p">(</span><span class="n">rp</span><span class="p">),</span><span class="w"> </span><span class="k">parameter</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">math_ln10</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.3025850929940459_rp</span>
+<a id="ln-62" name="ln-62" href="#ln-62"></a>
+<a id="ln-63" name="ln-63" href="#ln-63"></a><span class="k">end module </span><span class="n">m_constants_math</span>
+</pre></div>
+
+      </section>
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2355 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>m_strings &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>m_strings
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-author"><i class="fa fa-pencil"></i> George Benthien (m. Sarit Dutta)</li>
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 7.6% of total for modules and submodules.">599 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_strings.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_strings.f90.html'>m_strings.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">m_strings</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#inters-0"
+         aria-expanded="false" aria-controls="inters-0">
+         <h4 class="card-header bg-primary text-white">Interfaces</h4>
+      </a>
+      <div id="inters-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_strings.html#interface-str_from_num">str_from_num</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#funcs-0"
+         aria-expanded="false" aria-controls="funcs-0">
+         <h4 class="card-header bg-primary text-white">Functions</h4>
+      </a>
+      <div id="funcs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_is_letter">str_is_letter</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_is_digit">str_is_digit</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_is_empty">str_is_empty</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_is_space">str_is_space</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_is_comment">str_is_comment</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_compact">str_compact</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_remove_stcc">str_remove_stcc</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_to_upper">str_to_upper</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_to_lower">str_to_lower</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_trimzero">str_trimzero</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_to_d">str_to_d</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_to_i">str_to_i</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_strip">str_strip</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_startswith">str_startswith</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_endswith">str_endswith</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_shift">str_shift</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_insert">str_insert</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_del">str_del</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_strip_comment">str_strip_comment</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_get_keyval">str_get_keyval</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_match">str_match</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-compact_real_string">compact_real_string</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_split">str_split</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-str_append">str_append</a>
+            <a class="list-group-item" href="../module/m_strings.html#proc-readline">readline</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>String utilities</p>
+<p>To use the routines in this module the user needs to add the statement <code>use
+m_strings</code> to the top of the program. These routines were developed primarily
+to aid in the reading and manipulation of input data from an ASCII text file.
+The routines are described below.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='m_precision.html'>m_precision</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_strings~~UsesGraph Pages: 1 -->
+<svg id="modulem_stringsUsesGraph" width="293pt" height="31pt"
+ viewBox="0.00 0.00 293.06 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_strings~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>module~~m_strings~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 289.06,-26.77 289.06,4 -4,4"/>
+<!-- module~m_strings -->
+<g id="module~~m_strings~~UsesGraph_node1" class="node">
+<title>module~m_strings</title>
+<polygon fill="none" stroke="black" points="285.06,-22.77 227.04,-22.77 227.04,0 285.06,0 285.06,-22.77"/>
+<text text-anchor="middle" x="256.05" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">m_strings</text>
+</g>
+<!-- module~m_precision -->
+<g id="module~~m_strings~~UsesGraph_node2" class="node">
+<title>module~m_precision</title>
+<g id="a_module~~m_strings~~UsesGraph_node2"><a xlink:href="../module/m_precision.html" xlink:title="m_precision">
+<polygon fill="#337ab7" stroke="#337ab7" points="191.04,-22.77 121.77,-22.77 121.77,0 191.04,0 191.04,-22.77"/>
+<text text-anchor="middle" x="156.41" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_precision</text>
+</a>
+</g>
+</g>
+<!-- module~m_strings&#45;&gt;module~m_precision -->
+<g id="module~~m_strings~~UsesGraph_edge1" class="edge">
+<title>module~m_strings&#45;&gt;module~m_precision</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M226.54,-11.39C219.05,-11.39 210.77,-11.39 202.62,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="202.81,-7.89 192.81,-11.39 202.81,-14.89 202.81,-7.89"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~m_strings~~UsesGraph_node3" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~m_strings~~UsesGraph_node3"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-22.77 0,-22.77 0,0 85.77,0 85.77,-22.77"/>
+<text text-anchor="middle" x="42.88" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~m_precision&#45;&gt;iso_fortran_env -->
+<g id="module~~m_strings~~UsesGraph_edge2" class="edge">
+<title>module~m_precision&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M121.34,-11.39C113.76,-11.39 105.56,-11.39 97.41,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="97.52,-7.89 87.52,-11.39 97.52,-14.89 97.52,-7.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~m_strings~~UsedByGraph Pages: 1 -->
+<svg id="modulem_stringsUsedByGraph" width="463pt" height="152pt"
+ viewBox="0.00 0.00 462.56 151.87" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~m_strings~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 147.87)">
+<title>module~~m_strings~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-147.87 458.56,-147.87 458.56,4 -4,4"/>
+<!-- module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_node1" class="node">
+<title>module~m_strings</title>
+<polygon fill="none" stroke="black" points="58.02,-85.87 0,-85.87 0,-63.1 58.02,-63.1 58.02,-85.87"/>
+<text text-anchor="middle" x="29.01" y="-70.14" font-family="Helvetica,sans-Serif" font-size="10.50">m_strings</text>
+</g>
+<!-- module~m_config_io -->
+<g id="module~~m_strings~~UsedByGraph_node2" class="node">
+<title>module~m_config_io</title>
+<g id="a_module~~m_strings~~UsedByGraph_node2"><a xlink:href="../module/m_config_io.html" xlink:title="m_config_io">
+<polygon fill="#337ab7" stroke="#337ab7" points="163.29,-106.87 94.02,-106.87 94.02,-84.1 163.29,-84.1 163.29,-106.87"/>
+<text text-anchor="middle" x="128.66" y="-91.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_config_io</text>
+</a>
+</g>
+</g>
+<!-- module~m_config_io&#45;&gt;module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_edge1" class="edge">
+<title>module~m_config_io&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M93.78,-88.2C85.92,-86.51 77.48,-84.7 69.4,-82.96"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="70.31,-79.58 59.8,-80.9 68.84,-86.42 70.31,-79.58"/>
+</g>
+<!-- module~m_control_io -->
+<g id="module~~m_strings~~UsedByGraph_node3" class="node">
+<title>module~m_control_io</title>
+<g id="a_module~~m_strings~~UsedByGraph_node3"><a xlink:href="../module/m_control_io.html" xlink:title="m_control_io">
+<polygon fill="#337ab7" stroke="#337ab7" points="273.44,-65.87 200.42,-65.87 200.42,-43.1 273.44,-43.1 273.44,-65.87"/>
+<text text-anchor="middle" x="236.93" y="-50.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_control_io</text>
+</a>
+</g>
+</g>
+<!-- module~m_control_io&#45;&gt;module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_edge2" class="edge">
+<title>module~m_control_io&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M219.85,-42.71C199.46,-29.16 162.92,-9.5 129.66,-15.49"/>
+</g>
+<!-- module~m_mc_solver -->
+<g id="module~~m_strings~~UsedByGraph_node4" class="node">
+<title>module~m_mc_solver</title>
+<g id="a_module~~m_strings~~UsedByGraph_node4"><a xlink:href="../module/m_mc_solver.html" xlink:title="m_mc_solver">
+<polygon fill="#337ab7" stroke="#337ab7" points="274.56,-143.87 199.29,-143.87 199.29,-121.1 274.56,-121.1 274.56,-143.87"/>
+<text text-anchor="middle" x="236.93" y="-128.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_mc_solver</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_edge3" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M199.03,-132.56C169.76,-131.56 128.23,-127.76 94.02,-115.49 79.46,-110.27 64.82,-101.23 53.22,-92.97"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="55.59,-90.37 45.48,-87.22 51.42,-95.99 55.59,-90.37"/>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_config_io -->
+<g id="module~~m_strings~~UsedByGraph_edge6" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_config_io</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M202.01,-120.68C193.19,-117.61 183.55,-114.25 174.27,-111.02"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="175.64,-107.79 165.04,-107.81 173.34,-114.4 175.64,-107.79"/>
+</g>
+<!-- module~m_stats_io -->
+<g id="module~~m_strings~~UsedByGraph_node5" class="node">
+<title>module~m_stats_io</title>
+<g id="a_module~~m_strings~~UsedByGraph_node5"><a xlink:href="../module/m_stats_io.html" xlink:title="m_stats_io">
+<polygon fill="#337ab7" stroke="#337ab7" points="160.29,-65.87 97.02,-65.87 97.02,-43.1 160.29,-43.1 160.29,-65.87"/>
+<text text-anchor="middle" x="128.66" y="-50.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_stats_io</text>
+</a>
+</g>
+</g>
+<!-- module~m_mc_solver&#45;&gt;module~m_stats_io -->
+<g id="module~~m_strings~~UsedByGraph_edge11" class="edge">
+<title>module~m_mc_solver&#45;&gt;module~m_stats_io</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M217.71,-120.73C211.73,-116.69 205.12,-112.04 199.29,-107.49 182.41,-94.32 180.43,-88.31 163.29,-75.49 161.95,-74.48 160.55,-73.48 159.13,-72.49"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="161.12,-69.6 150.85,-67 157.26,-75.44 161.12,-69.6"/>
+</g>
+<!-- module~m_stats_io&#45;&gt;module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_edge4" class="edge">
+<title>module~m_stats_io&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M96.76,-60.82C88.12,-62.59 78.6,-64.54 69.53,-66.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="68.96,-62.94 59.87,-68.37 70.37,-69.8 68.96,-62.94"/>
+</g>
+<!-- program~main -->
+<g id="module~~m_strings~~UsedByGraph_node6" class="node">
+<title>program~main</title>
+<g id="a_module~~m_strings~~UsedByGraph_node6"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="454.56,-104.87 400.56,-104.87 400.56,-82.1 454.56,-82.1 454.56,-104.87"/>
+<text text-anchor="middle" x="427.56" y="-89.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~m_strings -->
+<g id="module~~m_strings~~UsedByGraph_edge5" class="edge">
+<title>program~main&#45;&gt;module~m_strings</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M127.66,-15.49C98.44,-20.75 69.96,-40.07 51.38,-55.19"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="49.13,-52.5 43.76,-61.64 53.66,-57.85 49.13,-52.5"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M418.87,-81.69C405.4,-62.43 375.44,-25.35 338.56,-15.49"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M336.56,-15.49C247.72,8.27 220.16,0.81 129.66,-15.49"/>
+</g>
+<!-- program~main&#45;&gt;module~m_control_io -->
+<g id="module~~m_strings~~UsedByGraph_edge8" class="edge">
+<title>program~main&#45;&gt;module~m_control_io</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M336.56,-15.49C323.47,-11.99 292.81,-25.41 269.13,-37.45"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="267.75,-34.22 260.49,-41.95 270.98,-40.43 267.75,-34.22"/>
+</g>
+<!-- program~main&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_strings~~UsedByGraph_edge10" class="edge">
+<title>program~main&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M400.28,-103.02C389.34,-106.7 376.45,-110.7 364.56,-113.49 338.89,-119.51 309.83,-124.03 286.03,-127.15"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="285.78,-123.65 276.3,-128.38 286.66,-130.6 285.78,-123.65"/>
+</g>
+<!-- module~m_setup -->
+<g id="module~~m_strings~~UsedByGraph_node7" class="node">
+<title>module~m_setup</title>
+<g id="a_module~~m_strings~~UsedByGraph_node7"><a xlink:href="../module/m_setup.html" xlink:title="m_setup">
+<polygon fill="#337ab7" stroke="#337ab7" points="364.56,-104.87 310.56,-104.87 310.56,-82.1 364.56,-82.1 364.56,-104.87"/>
+<text text-anchor="middle" x="337.56" y="-89.14" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">m_setup</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~m_setup -->
+<g id="module~~m_strings~~UsedByGraph_edge13" class="edge">
+<title>program~main&#45;&gt;module~m_setup</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M400.16,-93.49C392.67,-93.49 384.38,-93.49 376.36,-93.49"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="376.46,-89.99 366.46,-93.49 376.46,-96.99 376.46,-89.99"/>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_config_io -->
+<g id="module~~m_strings~~UsedByGraph_edge7" class="edge">
+<title>module~m_setup&#45;&gt;module~m_config_io</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M235.93,-93.49C215.98,-91.8 193.85,-91.9 174.98,-92.58"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="175.05,-89.07 165.21,-93 175.35,-96.06 175.05,-89.07"/>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_mc_solver -->
+<g id="module~~m_strings~~UsedByGraph_edge9" class="edge">
+<title>module~m_setup&#45;&gt;module~m_mc_solver</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M310.13,-103.94C300.37,-107.8 289.08,-112.26 278.36,-116.5"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="277.34,-113.14 269.32,-120.07 279.91,-119.65 277.34,-113.14"/>
+</g>
+<!-- module~m_setup&#45;&gt;module~m_stats_io -->
+<g id="module~~m_strings~~UsedByGraph_edge12" class="edge">
+<title>module~m_setup&#45;&gt;module~m_stats_io</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M235.93,-93.49C209.86,-91.28 182.18,-80.83 161.6,-71.3"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="163.14,-68.15 152.61,-66.96 160.1,-74.46 163.14,-68.15"/>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M310.13,-94.7C290.24,-95.32 262.32,-95.56 237.93,-93.49"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+
+
+        <section>
+          <h2>Interfaces</h2>
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-str_from_num"></span>
+      <h3>public        interface <a href='../interface/str_from_num.html'>str_from_num</a> 
+      </h3>
+    </div>
+      <div class="card-body">
+        <p>Generic  interface for writing a number to a string. The calling syntax is 
+<code>str_from_num(num, frmt)</code> where <code>number</code> is a real number or an integer,
+<code>format</code> is the format desired, e.g., <em>e15.6</em>, <em>i5</em>, etc.</p>
+      </div>
+    <ul class="list-group">
+          <li class="list-group-item">
+                <h3>
+    private pure function str_from_inum(num, frmt) result(str)  
+
+    </h3>
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-num"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>num</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frmt"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frmt</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    private pure function str_from_ilnum(num, frmt) result(str)  
+
+    </h3>
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-num~2"></span>
+              integer(kind=ip_long),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>num</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frmt~2"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frmt</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    private pure function str_from_dnum(num, frmt) result(str)  
+
+    </h3>
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-num~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>num</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frmt~3"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frmt</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+          </li>
+    </ul>
+  </div>
+
+        </section>
+        <br>
+
+
+
+        <section>
+          <h2>Functions</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_is_letter"></span> <h3>public pure function <a href='../proc/str_is_letter.html'>str_is_letter</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if <code>str</code> contains only letters (<em>a--z</em> or <em>A--Z</em>) and
+<code>.false.</code> otherwise.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_is_digit"></span> <h3>public pure function <a href='../proc/str_is_digit.html'>str_is_digit</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if <code>str</code> contains only digits (0,1,...,9) and 
+<code>.false.</code> otherwise.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~2"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_is_empty"></span> <h3>public pure function <a href='../proc/str_is_empty.html'>str_is_empty</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if <code>str</code> is empty and <code>.false.</code> otherwise.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~3"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_is_space"></span> <h3>public pure function <a href='../proc/str_is_space.html'>str_is_space</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if <code>str</code> is non-empty and contains only whitespace
+characters (tab or blankspace). Otherwise <code>.false.</code> is returned.</p><a href="../proc/str_is_space.html" class="pull-right"><emph>Read more&hellip;</emph></a>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~4"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_is_comment"></span> <h3>public pure function <a href='../proc/str_is_comment.html'>str_is_comment</a>(line, comment_str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if <code>line</code> is a comment, <code>.false.</code> other wise.</p><a href="../proc/str_is_comment.html" class="pull-right"><emph>Read more&hellip;</emph></a>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-line~4"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>line</strong></td>
+            <td>
+<p>Input string</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-comment_str"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>comment_str</strong></td>
+            <td>
+<p>String indicating beginning of a comment.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_compact"></span> <h3>public pure function <a href='../proc/str_compact.html'>str_compact</a>(str) result(ostr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns a copy of <code>str</code> with multiple spaces and tabs converted to
+single spaces, control characters deleted, and leading and trailing
+spaces removed.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~5"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_remove_stcc"></span> <h3>public pure function <a href='../proc/str_remove_stcc.html'>str_remove_stcc</a>(str) result(ostr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns a copy of the string <code>str</code> with spaces, tabs, and
+control characters removed.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~6"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_to_upper"></span> <h3>public pure function <a href='../proc/str_to_upper.html'>str_to_upper</a>(str) result(ucstr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>This function returns a string that is like the string <code>str</code> with all characters
+that are not between a pair of quotes ("..." or '...') converted to uppercase.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~7"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=len)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_to_lower"></span> <h3>public pure function <a href='../proc/str_to_lower.html'>str_to_lower</a>(str) result(lcstr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>This function returns a string that is like the string <code>str</code> with all characters
+that are not between a pair of quotes ("..." or '...') converted to lowercase.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~8"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=len)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_trimzero"></span> <h3>public pure function <a href='../proc/str_trimzero.html'>str_trimzero</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Deletes nonsignificant trailing zeroes from number string str. If number
+string ends in a decimal point, one trailing zero is added.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~19"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_to_d"></span> <h3>public pure function <a href='../proc/str_to_d.html'>str_to_d</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~20"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>real(kind=rp)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_to_i"></span> <h3>public pure function <a href='../proc/str_to_i.html'>str_to_i</a>(str) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~21"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_strip"></span> <h3>public pure function <a href='../proc/str_strip.html'>str_strip</a>(str, chars, ends) result(ostr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns a copy of string <code>str</code> with the leading and trailing characters
+removed. The <code>chars</code> argument is a string specifying the set of characters to
+be removed.  The <code>chars</code> argument is not a prefix or suffix; rather, all
+combinations of its values are stripped. If <code>ends = 'l'</code>, only leading
+characters are removed, if <code>ends = 'r'</code>, only trailing characters are
+removed, and if <code>ends = 'b'</code> both leading and trailing characters are
+removed.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~22"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-chars"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>chars</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ends"></span>
+              character(len=1),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ends</strong></td>
+            <td>
+<p>{'l', 'r', 'b'} </p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_startswith"></span> <h3>public pure function <a href='../proc/str_startswith.html'>str_startswith</a>(str, prefix, start, finish) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if the string <code>str</code> starts with <code>prefix</code>, otherwise
+returns <code>.false.</code>. With optional <code>start</code>, test beginning at that position.
+With optional <code>finish</code>, stop comparing beyond that position.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~24"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-prefix"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>prefix</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-start"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>start</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-finish~2"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>finish</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_endswith"></span> <h3>public pure function <a href='../proc/str_endswith.html'>str_endswith</a>(str, suffix, start, finish) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <code>.true.</code> if the string <code>str</code> ends with <code>suffix</code>, otherwise
+return <code>.false.</code>. With optional <code>start</code>, test beginning at that position.
+With optional <code>finish</code>, stop comparing beyond that position.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~25"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-suffix"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>suffix</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-start~2"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>start</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-finish~3"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>finish</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_shift"></span> <h3>public  subroutine <a href='../proc/str_shift.html'>str_shift</a>(str, n)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Shifts characters in <code>str</code> by <code>n</code> positions (positive values
+denote a right shift and negative values denote a left shift). Characters
+that are shifted off the end are lost. Positions opened up by the shift 
+are replaced by spaces.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~9"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-n~42"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>n</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_insert"></span> <h3>public  subroutine <a href='../proc/str_insert.html'>str_insert</a>(str, substr, loc)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Inserts the string <code>substr</code> into the string <code>str</code> at position <code>loc</code>. 
+Characters in <code>str</code> starting at position <code>loc</code> are shifted right to
+make room for the inserted string. Trailing spaces of <code>substr</code> are 
+removed prior to insertion.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~10"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-substr"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>substr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-loc"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>loc</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_del"></span> <h3>public  subroutine <a href='../proc/str_del.html'>str_del</a>(str, substr, n)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Deletes first <code>n</code> occurrences of substring <code>substr</code> from string <code>str</code> and
+shifts characters left to fill hole. If <code>n &lt; 0</code>, all occurances are
+deleted.  If <code>n</code> is not explicitly provided, it defaults to removing the
+first occurance. Trailing spaces or blanks are not considered part of
+<code>substr</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~11"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-substr~2"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>substr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-n~43"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>n</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_strip_comment"></span> <h3>public  subroutine <a href='../proc/str_strip_comment.html'>str_strip_comment</a>(str, comment_str)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Strips trailing comment from a string.</p><a href="../proc/str_strip_comment.html" class="pull-right"><emph>Read more&hellip;</emph></a>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~12"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+<p>Input string</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-comment_str~2"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>comment_str</strong></td>
+            <td>
+<p>String indicating beginning of a comment.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_get_keyval"></span> <h3>public  subroutine <a href='../proc/str_get_keyval.html'>str_get_keyval</a>(str, key, val, delimiter)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Split a string <code>str</code> into two strings, <code>key</code> and <code>val</code> based on space
+delimiter.</p><a href="../proc/str_get_keyval.html" class="pull-right"><emph>Read more&hellip;</emph></a>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~13"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-key~2"></span>
+              character(len=:),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>key</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-val~2"></span>
+              character(len=:),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>val</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-delimiter"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>delimiter</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_match"></span> <h3>public  subroutine <a href='../proc/str_match.html'>str_match</a>(str, ipos, imatch)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>This routine finds the delimiter in string <code>str</code> that matches the delimiter
+in position <code>ipos</code> of <code>str</code>. The argument <code>imatch</code> contains the position of
+the matching delimiter. Allowable delimiters are (), [], {}, &lt;&gt;.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~14"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ipos~3"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ipos</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-imatch"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>imatch</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-compact_real_string"></span> <h3>public  subroutine <a href='../proc/compact_real_string.html'>compact_real_string</a>(str)  
+</h3></div>
+    <div class="card-body">
+              <dl class="dl-horizontal">
+        <dt>Author</dt><dd>Izaak Beekman</dd>
+        <dt>Date</dt><dd>02/24/2015</dd>
+        <dt>License</dt><dd><a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></dd>
+    </dl>
+
+  <p>Compact a string representing a real number, so that the same value is
+displayed with fewer characters.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~18"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+<p>string representation of a real number.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_split"></span> <h3>public  subroutine <a href='../proc/str_split.html'>str_split</a>(str, delimiter, before)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Routine finds the first instance of a character from <code>delims</code> in the the
+string <code>str</code>. The characters before the found delimiter are output in
+<code>before</code>. The characters after the found delimiter are output in <code>str</code>.
+Repeated applications of this routine can be used to parse a string into its
+component parts. Multiple whitespaces of <code>str</code> are compacted into a single
+whitespace before splitting begins. If either <code>str</code> or <code>delimiter</code> is
+empty, an empty string is retured in <code>before</code> and <code>str</code> remains
+unchanged.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~23"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-delimiter~2"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>delimiter</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-before"></span>
+              character(len=:),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>before</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-str_append"></span> <h3>public  subroutine <a href='../proc/str_append.html'>str_append</a>(dest, source, sep)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Appends a copy of the <code>source</code> string to the <code>dest</code> string, with 
+optional string <code>sep</code> in between. It is assumed that <code>dest</code> is long
+enough to hold the result, otherwise an error will be generated.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dest"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>dest</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-source"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>source</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-sep"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>sep</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-readline"></span> <h3>public  subroutine <a href='../proc/readline.html'>readline</a>(nunitr, line, comment_str, ios)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Reads a line from unit=nunitr, ignoring blank lines
+and deleting comments</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nunitr"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nunitr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-line~5"></span>
+              character(len=*),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>line</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-comment_str~3"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>comment_str</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ios~4"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ios</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

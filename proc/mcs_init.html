@@ -1,0 +1,869 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for mcpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>mcs_init &ndash; mcpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">mcpak <small>0.2</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>mcs_init
+      <small>Subroutine</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.5% of total for procedures.">32 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/m_mc_solver.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/m_mc_solver.f90.html'>m_mc_solver.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/m_mc_solver.html'>m_mc_solver</a></li>
+            <li class="breadcrumb-item active" aria-current="page">mcs_init</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+    <em>None</em>
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>public  subroutine mcs_init()  
+</h2>
+    
+
+
+
+    <h3>Arguments</h3>
+    <em>None</em>
+    <br>
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~mcs_init~~CallsGraph Pages: 1 -->
+<svg id="procmcs_initCallsGraph" width="522pt" height="602pt"
+ viewBox="0.00 0.00 521.81 602.05" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~mcs_init~~CallsGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 598.05)">
+<title>proc~~mcs_init~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-598.05 517.81,-598.05 517.81,4 -4,4"/>
+<!-- proc~mcs_init -->
+<g id="proc~~mcs_init~~CallsGraph_node1" class="node">
+<title>proc~mcs_init</title>
+<polygon fill="none" stroke="black" points="54,-381.77 0,-381.77 0,-359 54,-359 54,-381.77"/>
+<text text-anchor="middle" x="27" y="-366.03" font-family="Helvetica,sans-Serif" font-size="10.50">mcs_init</text>
+</g>
+<!-- proc~atan_build -->
+<g id="proc~~mcs_init~~CallsGraph_node2" class="node">
+<title>proc~atan_build</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node2"><a xlink:href="../proc/atan_build.html" xlink:title="atan_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="151.02,-340.77 90,-340.77 90,-318 151.02,-318 151.02,-340.77"/>
+<text text-anchor="middle" x="120.51" y="-325.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atan_build</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_init&#45;&gt;proc~atan_build -->
+<g id="proc~~mcs_init~~CallsGraph_edge1" class="edge">
+<title>proc~mcs_init&#45;&gt;proc~atan_build</title>
+<path fill="none" stroke="#ff0000" d="M54.47,-358.53C63.29,-354.57 73.28,-350.1 82.74,-345.86"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="84.02,-349.12 91.72,-341.84 81.16,-342.73 84.02,-349.12"/>
+</g>
+<!-- proc~atbo_build -->
+<g id="proc~~mcs_init~~CallsGraph_node3" class="node">
+<title>proc~atbo_build</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node3"><a xlink:href="../proc/atbo_build.html" xlink:title="atbo_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="151.02,-381.77 90,-381.77 90,-359 151.02,-359 151.02,-381.77"/>
+<text text-anchor="middle" x="120.51" y="-366.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atbo_build</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_init&#45;&gt;proc~atbo_build -->
+<g id="proc~~mcs_init~~CallsGraph_edge2" class="edge">
+<title>proc~mcs_init&#45;&gt;proc~atbo_build</title>
+<path fill="none" stroke="#ff0000" d="M54.47,-370.38C61.85,-370.38 70.04,-370.38 78.06,-370.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.05,-373.89 88.05,-370.39 78.05,-366.89 78.05,-373.89"/>
+</g>
+<!-- proc~atdh_build -->
+<g id="proc~~mcs_init~~CallsGraph_node4" class="node">
+<title>proc~atdh_build</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node4"><a xlink:href="../proc/atdh_build.html" xlink:title="atdh_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="151.02,-422.77 90,-422.77 90,-400 151.02,-400 151.02,-422.77"/>
+<text text-anchor="middle" x="120.51" y="-407.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atdh_build</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_init&#45;&gt;proc~atdh_build -->
+<g id="proc~~mcs_init~~CallsGraph_edge3" class="edge">
+<title>proc~mcs_init&#45;&gt;proc~atdh_build</title>
+<path fill="none" stroke="#ff0000" d="M54.47,-382.24C63.29,-386.2 73.28,-390.67 82.74,-394.91"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="81.16,-398.04 91.72,-398.93 84.02,-391.65 81.16,-398.04"/>
+</g>
+<!-- proc~exat_build -->
+<g id="proc~~mcs_init~~CallsGraph_node5" class="node">
+<title>proc~exat_build</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node5"><a xlink:href="../proc/exat_build.html" xlink:title="exat_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="150.64,-242.77 90.38,-242.77 90.38,-220 150.64,-220 150.64,-242.77"/>
+<text text-anchor="middle" x="120.51" y="-227.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">exat_build</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_init&#45;&gt;proc~exat_build -->
+<g id="proc~~mcs_init~~CallsGraph_edge4" class="edge">
+<title>proc~mcs_init&#45;&gt;proc~exat_build</title>
+<path fill="none" stroke="#ff0000" d="M35.8,-358.53C51.27,-335.04 86,-282.29 105.52,-252.64"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="108.32,-254.75 110.9,-244.47 102.47,-250.9 108.32,-254.75"/>
+</g>
+<!-- proc~verlet_init -->
+<g id="proc~~mcs_init~~CallsGraph_node6" class="node">
+<title>proc~verlet_init</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node6"><a xlink:href="../proc/verlet_init.html" xlink:title="verlet_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="149.14,-500.77 91.88,-500.77 91.88,-478 149.14,-478 149.14,-500.77"/>
+<text text-anchor="middle" x="120.51" y="-485.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">verlet_init</text>
+</a>
+</g>
+</g>
+<!-- proc~mcs_init&#45;&gt;proc~verlet_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge5" class="edge">
+<title>proc~mcs_init&#45;&gt;proc~verlet_init</title>
+<path fill="none" stroke="#ff0000" d="M37.11,-382.23C52.59,-402.37 84.24,-443.52 103.49,-468.56"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="100.64,-470.59 109.52,-476.39 106.19,-466.33 100.64,-470.59"/>
+</g>
+<!-- none~shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_node9" class="node">
+<title>none~shrink_to_fit</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node9"><a xlink:href="../type/itable_t.html#boundprocedure-shrink_to_fit" xlink:title="itable_t%shrink_to_fit">
+<polygon fill="#a7506f" stroke="#a7506f" points="310.67,-299.77 197.9,-299.77 197.9,-277 310.67,-277 310.67,-299.77"/>
+<text text-anchor="middle" x="254.28" y="-284.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%shrink_to_fit</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;none~shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_edge6" class="edge">
+<title>proc~atan_build&#45;&gt;none~shrink_to_fit</title>
+<path fill="none" stroke="#ff0000" d="M151.41,-320.08C167.13,-315.19 186.79,-309.07 204.64,-303.52"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="205.51,-306.91 214.02,-300.6 203.43,-300.23 205.51,-306.91"/>
+</g>
+<!-- proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_node10" class="node">
+<title>proc~itbl_init</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node10"><a xlink:href="../proc/itbl_init.html" xlink:title="itbl_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="281.28,-538.77 227.28,-538.77 227.28,-516 281.28,-516 281.28,-538.77"/>
+<text text-anchor="middle" x="254.28" y="-523.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itbl_init</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge7" class="edge">
+<title>proc~atan_build&#45;&gt;proc~itbl_init</title>
+<path fill="none" stroke="#ff0000" d="M141.2,-341.14C144.77,-343.86 148.23,-346.98 151.02,-350.38 175.95,-380.89 167.75,-397.03 187.02,-431.38 202.29,-458.61 223.19,-487.85 237.41,-506.81"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="234.42,-508.67 243.25,-514.52 240,-504.44 234.42,-508.67"/>
+</g>
+<!-- proc~ivector_append -->
+<g id="proc~~mcs_init~~CallsGraph_node11" class="node">
+<title>proc~ivector_append</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node11"><a xlink:href="../proc/ivector_append.html" xlink:title="ivector_t%ivector_append">
+<polygon fill="#d9534f" stroke="#d9534f" points="321.54,-381.77 187.02,-381.77 187.02,-359 321.54,-359 321.54,-381.77"/>
+<text text-anchor="middle" x="254.28" y="-366.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_append</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_append -->
+<g id="proc~~mcs_init~~CallsGraph_edge8" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_append</title>
+<path fill="none" stroke="#ff0000" d="M151.41,-338.69C167.13,-343.58 186.79,-349.7 204.64,-355.25"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="203.43,-358.54 214.02,-358.17 205.51,-351.86 203.43,-358.54"/>
+</g>
+<!-- proc~ivector_delete -->
+<g id="proc~~mcs_init~~CallsGraph_node13" class="node">
+<title>proc~ivector_delete</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node13"><a xlink:href="../proc/ivector_delete.html" xlink:title="ivector_t%ivector_delete">
+<polygon fill="#d9534f" stroke="#d9534f" points="499.56,-439.77 371.79,-439.77 371.79,-417 499.56,-417 499.56,-439.77"/>
+<text text-anchor="middle" x="435.68" y="-424.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_delete</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_delete -->
+<g id="proc~~mcs_init~~CallsGraph_edge9" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_delete</title>
+<path fill="none" stroke="#ff0000" d="M125.52,-317.68C133.45,-296.64 153.34,-252.97 187.02,-235.38 240.02,-207.72 274.1,-199 321.54,-235.38 370.48,-272.91 323.22,-318.15 357.54,-369.38 368.96,-386.44 386.96,-400.61 402.7,-410.79"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="400.49,-413.54 410.84,-415.81 404.17,-407.58 400.49,-413.54"/>
+</g>
+<!-- proc~ivector_get_val -->
+<g id="proc~~mcs_init~~CallsGraph_node14" class="node">
+<title>proc~ivector_get_val</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node14"><a xlink:href="../proc/ivector_get_val.html" xlink:title="ivector_t%ivector_get_val">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="320.79,-340.77 187.77,-340.77 187.77,-318 320.79,-318 320.79,-340.77"/>
+<text text-anchor="middle" x="254.28" y="-325.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_get_val</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_get_val -->
+<g id="proc~~mcs_init~~CallsGraph_edge10" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_get_val</title>
+<path fill="none" stroke="#ff0000" d="M151.41,-329.38C158.91,-329.38 167.3,-329.38 175.97,-329.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="175.95,-332.89 185.95,-329.39 175.95,-325.89 175.95,-332.89"/>
+</g>
+<!-- proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_node15" class="node">
+<title>proc~ivector_init</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node15"><a xlink:href="../proc/ivector_init.html" xlink:title="ivector_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="466.94,-499.77 404.42,-499.77 404.42,-477 466.94,-477 466.94,-499.77"/>
+<text text-anchor="middle" x="435.68" y="-484.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_init</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge11" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_init</title>
+<path fill="none" stroke="#ff0000" d="M129.62,-317.67C140.64,-302.91 161.86,-278.29 187.02,-268.38 242.65,-246.49 275.3,-230.48 321.54,-268.38 384.63,-320.11 308.5,-383.19 357.54,-448.38 366.56,-460.37 380.2,-469.08 393.52,-475.25"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="392.07,-478.44 402.65,-479.08 394.78,-471.98 392.07,-478.44"/>
+</g>
+<!-- proc~ivector_sort -->
+<g id="proc~~mcs_init~~CallsGraph_node16" class="node">
+<title>proc~ivector_sort</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node16"><a xlink:href="../proc/ivector_sort.html" xlink:title="ivector_t%ivector_sort">
+<polygon fill="#d9534f" stroke="#d9534f" points="312.54,-422.77 196.02,-422.77 196.02,-400 312.54,-400 312.54,-422.77"/>
+<text text-anchor="middle" x="254.28" y="-407.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_sort</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~mcs_init~~CallsGraph_edge12" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#ff0000" d="M139.47,-341.21C143.4,-344.06 147.45,-347.2 151.02,-350.38 168.87,-366.3 166.92,-377.43 187.02,-390.38 189.55,-392.01 192.21,-393.53 194.96,-394.93"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="193.26,-398 203.82,-398.91 196.13,-391.61 193.26,-398"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;none~shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_edge13" class="edge">
+<title>proc~atbo_build&#45;&gt;none~shrink_to_fit</title>
+<path fill="none" stroke="#cbff00" d="M139.47,-358.56C143.4,-355.71 147.45,-352.57 151.02,-349.38 168.87,-333.47 166.92,-322.34 187.02,-309.38 189.55,-307.76 192.21,-306.24 194.96,-304.84"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="196.13,-308.16 203.82,-300.86 193.26,-301.77 196.13,-308.16"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge14" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~itbl_init</title>
+<path fill="none" stroke="#cbff00" d="M141.79,-382.15C145.22,-384.84 148.49,-387.94 151.02,-391.38 181.7,-433.2 151.22,-464.86 187.02,-502.38 194.83,-510.57 205.59,-516.1 216.17,-519.83"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="214.96,-523.12 225.54,-522.66 216.98,-516.42 214.96,-523.12"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_append -->
+<g id="proc~~mcs_init~~CallsGraph_edge15" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_append</title>
+<path fill="none" stroke="#cbff00" d="M151.41,-370.38C158.75,-370.38 166.95,-370.38 175.42,-370.38"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="175.15,-373.89 185.15,-370.39 175.15,-366.89 175.15,-373.89"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_delete -->
+<g id="proc~~mcs_init~~CallsGraph_edge16" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_delete</title>
+<path fill="none" stroke="#cbff00" d="M139.47,-382.21C143.4,-385.06 147.45,-388.2 151.02,-391.38 168.87,-407.3 165.17,-421.65 187.02,-431.38 247.4,-458.28 324.56,-451.79 376.58,-442.32"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="376.97,-445.81 386.12,-440.48 375.64,-438.93 376.97,-445.81"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_get_val -->
+<g id="proc~~mcs_init~~CallsGraph_edge17" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_get_val</title>
+<path fill="none" stroke="#cbff00" d="M151.41,-361.08C167.13,-356.19 186.79,-350.07 204.64,-344.52"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="205.51,-347.91 214.02,-341.6 203.43,-341.23 205.51,-347.91"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge18" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_init</title>
+<path fill="none" stroke="#cbff00" d="M140.64,-382.12C144.33,-384.88 147.99,-388.02 151.02,-391.38 172.84,-415.65 160,-437.08 187.02,-455.38 249.12,-497.45 340.32,-497.75 392.98,-493.51"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="393.08,-497.01 402.73,-492.62 392.45,-490.04 393.08,-497.01"/>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~mcs_init~~CallsGraph_edge19" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#cbff00" d="M151.41,-379.69C167.13,-384.58 186.79,-390.7 204.64,-396.25"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="203.43,-399.54 214.02,-399.17 205.51,-392.86 203.43,-399.54"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;none~shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_edge20" class="edge">
+<title>proc~atdh_build&#45;&gt;none~shrink_to_fit</title>
+<path fill="none" stroke="#00ff66" d="M141.2,-399.63C144.77,-396.91 148.23,-393.79 151.02,-390.38 175.95,-359.88 157.66,-335.65 187.02,-309.38 188.44,-308.11 189.94,-306.92 191.5,-305.8"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="192.92,-309.02 199.72,-300.9 189.34,-303.01 192.92,-309.02"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge21" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~itbl_init</title>
+<path fill="none" stroke="#00ff66" d="M127.08,-423.14C136.72,-442.3 158.28,-480.36 187.02,-502.38 195.62,-508.98 206.15,-513.99 216.26,-517.73"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="214.93,-520.98 225.53,-520.83 217.15,-514.34 214.93,-520.98"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_append -->
+<g id="proc~~mcs_init~~CallsGraph_edge22" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_append</title>
+<path fill="none" stroke="#00ff66" d="M151.41,-402.08C167.13,-397.19 186.79,-391.07 204.64,-385.52"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="205.51,-388.91 214.02,-382.6 203.43,-382.23 205.51,-388.91"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_delete -->
+<g id="proc~~mcs_init~~CallsGraph_edge23" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_delete</title>
+<path fill="none" stroke="#00ff66" d="M127.52,-422.87C133.58,-434.53 143.13,-453.12 151.02,-469.38 167.68,-503.74 154.86,-526.81 187.02,-547.38 237.38,-579.61 271.26,-579.73 321.54,-547.38 353.99,-526.51 330.96,-496.35 357.54,-468.38 366.7,-458.74 378.7,-451 390.5,-444.99"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="391.83,-448.23 399.37,-440.79 388.84,-441.9 391.83,-448.23"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_get_val -->
+<g id="proc~~mcs_init~~CallsGraph_edge24" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_get_val</title>
+<path fill="none" stroke="#00ff66" d="M139.47,-399.56C143.4,-396.71 147.45,-393.57 151.02,-390.38 168.87,-374.47 166.92,-363.34 187.02,-350.38 189.55,-348.76 192.21,-347.24 194.96,-345.84"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="196.13,-349.16 203.82,-341.86 193.26,-342.77 196.13,-349.16"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge25" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_init</title>
+<path fill="none" stroke="#00ff66" d="M128.1,-423.15C134.43,-434.71 144.04,-452.96 151.02,-469.38 170.16,-514.4 147.18,-545.01 187.02,-573.38 235.72,-608.06 264.83,-592.32 321.54,-573.38 359.87,-560.59 395.66,-529.14 416.34,-508.29"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="418.77,-510.81 423.19,-501.19 413.73,-505.96 418.77,-510.81"/>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~mcs_init~~CallsGraph_edge26" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#00ff66" d="M151.41,-411.38C161.37,-411.38 172.9,-411.38 184.56,-411.38"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="184.21,-414.89 194.21,-411.39 184.21,-407.89 184.21,-414.89"/>
+</g>
+<!-- none~delete -->
+<g id="proc~~mcs_init~~CallsGraph_node7" class="node">
+<title>none~delete</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node7"><a xlink:href="../type/itable_t.html#boundprocedure-delete" xlink:title="itable_t%delete">
+<polygon fill="#a7506f" stroke="#a7506f" points="296.42,-145.77 212.15,-145.77 212.15,-123 296.42,-123 296.42,-145.77"/>
+<text text-anchor="middle" x="254.28" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%delete</text>
+</a>
+</g>
+</g>
+<!-- proc~exat_build&#45;&gt;none~delete -->
+<g id="proc~~mcs_init~~CallsGraph_edge27" class="edge">
+<title>proc~exat_build&#45;&gt;none~delete</title>
+<path fill="none" stroke="#0066ff" d="M129.5,-219.58C140.68,-203.86 162.42,-176.1 187.02,-159.38 191.79,-156.14 197.04,-153.25 202.43,-150.69"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="203.71,-153.95 211.5,-146.76 200.93,-147.52 203.71,-153.95"/>
+</g>
+<!-- none~get_row -->
+<g id="proc~~mcs_init~~CallsGraph_node8" class="node">
+<title>none~get_row</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node8"><a xlink:href="../type/itable_t.html#boundprocedure-get_row" xlink:title="itable_t%get_row">
+<polygon fill="#a7506f" stroke="#a7506f" points="300.92,-22.77 207.65,-22.77 207.65,0 300.92,0 300.92,-22.77"/>
+<text text-anchor="middle" x="254.28" y="-7.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">itable_t%get_row</text>
+</a>
+</g>
+</g>
+<!-- proc~exat_build&#45;&gt;none~get_row -->
+<g id="proc~~mcs_init~~CallsGraph_edge28" class="edge">
+<title>proc~exat_build&#45;&gt;none~get_row</title>
+<path fill="none" stroke="#0066ff" d="M121.83,-219.62C123.42,-185.6 132.71,-86.09 187.02,-32.38 190.03,-29.41 193.46,-26.86 197.13,-24.66"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="198.53,-27.88 205.96,-20.33 195.44,-21.59 198.53,-27.88"/>
+</g>
+<!-- proc~exat_build&#45;&gt;none~shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_edge29" class="edge">
+<title>proc~exat_build&#45;&gt;none~shrink_to_fit</title>
+<path fill="none" stroke="#0066ff" d="M148.81,-243.2C168.16,-251.56 194.36,-262.9 215.68,-272.12"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="214.06,-275.23 224.62,-275.99 216.83,-268.81 214.06,-275.23"/>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge30" class="edge">
+<title>proc~exat_build&#45;&gt;proc~itbl_init</title>
+<path fill="none" stroke="#0066ff" d="M126.29,-243.18C132.37,-258.37 143.04,-285.64 151.02,-309.38 169.03,-362.97 162.66,-380.37 187.02,-431.38 200.4,-459.4 221.51,-488.28 236.3,-506.95"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="233.43,-508.96 242.43,-514.55 238.87,-504.57 233.43,-508.96"/>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_append -->
+<g id="proc~~mcs_init~~CallsGraph_edge31" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_append</title>
+<path fill="none" stroke="#0066ff" d="M124.76,-243C131.95,-266.59 151.47,-320.31 187.02,-349.38 188.7,-350.76 190.47,-352.05 192.32,-353.25"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="190.24,-356.1 200.69,-357.86 193.62,-349.97 190.24,-356.1"/>
+</g>
+<!-- proc~ivector_clear -->
+<g id="proc~~mcs_init~~CallsGraph_node12" class="node">
+<title>proc~ivector_clear</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node12"><a xlink:href="../proc/ivector_clear.html" xlink:title="ivector_t%ivector_clear">
+<polygon fill="#d9534f" stroke="#d9534f" points="315.17,-104.77 193.4,-104.77 193.4,-82 315.17,-82 315.17,-104.77"/>
+<text text-anchor="middle" x="254.28" y="-89.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_clear</text>
+</a>
+</g>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_clear -->
+<g id="proc~~mcs_init~~CallsGraph_edge32" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_clear</title>
+<path fill="none" stroke="#0066ff" d="M124.9,-219.51C132.24,-195.93 151.83,-143.06 187.02,-114.38 188.7,-113.01 190.48,-111.73 192.32,-110.53"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="193.62,-113.81 200.7,-105.93 190.25,-107.68 193.62,-113.81"/>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_get_val -->
+<g id="proc~~mcs_init~~CallsGraph_edge33" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_get_val</title>
+<path fill="none" stroke="#0066ff" d="M128.45,-243.09C139.01,-259.94 160.7,-290.9 187.02,-308.38 189.39,-309.96 191.9,-311.43 194.48,-312.79"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="192.84,-315.89 203.38,-316.9 195.77,-309.53 192.84,-315.89"/>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge34" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_init</title>
+<path fill="none" stroke="#0066ff" d="M150.82,-222.72C193.93,-211.95 274.4,-199.68 321.54,-241.38 391.48,-303.26 302.35,-373.06 357.54,-448.38 366.47,-460.58 380.23,-469.36 393.67,-475.52"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="392.3,-478.74 402.88,-479.34 394.99,-472.28 392.3,-478.74"/>
+</g>
+<!-- proc~ivector_unique -->
+<g id="proc~~mcs_init~~CallsGraph_node17" class="node">
+<title>proc~ivector_unique</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node17"><a xlink:href="../proc/ivector_unique.html" xlink:title="ivector_t%ivector_unique">
+<polygon fill="#d9534f" stroke="#d9534f" points="319.67,-63.77 188.9,-63.77 188.9,-41 319.67,-41 319.67,-63.77"/>
+<text text-anchor="middle" x="254.28" y="-48.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_unique</text>
+</a>
+</g>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_unique -->
+<g id="proc~~mcs_init~~CallsGraph_edge35" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_unique</title>
+<path fill="none" stroke="#0066ff" d="M123,-219.55C127.29,-190.35 142.38,-114.34 187.02,-73.38 188.27,-72.24 189.58,-71.15 190.95,-70.13"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="192.63,-73.2 199.31,-64.98 188.96,-67.24 192.63,-73.2"/>
+</g>
+<!-- proc~verlet_init&#45;&gt;proc~itbl_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge36" class="edge">
+<title>proc~verlet_init&#45;&gt;proc~itbl_init</title>
+<path fill="none" stroke="#cc00ff" d="M149.46,-497.44C168.92,-503.06 195.09,-510.61 216.29,-516.72"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="215.14,-520.03 225.71,-519.44 217.07,-513.3 215.14,-520.03"/>
+</g>
+<!-- none~delete&#45;&gt;proc~ivector_delete -->
+<g id="proc~~mcs_init~~CallsGraph_edge37" class="edge">
+<title>none~delete&#45;&gt;proc~ivector_delete</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M296.61,-142.56C306.02,-146.25 315.12,-151.61 321.54,-159.38 381.81,-232.42 308.55,-288.35 357.54,-369.38 368.01,-386.71 385.63,-400.76 401.39,-410.8"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="399.21,-413.58 409.58,-415.74 402.83,-407.58 399.21,-413.58"/>
+</g>
+<!-- proc~ivector_get_data -->
+<g id="proc~~mcs_init~~CallsGraph_node19" class="node">
+<title>proc~ivector_get_data</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node19"><a xlink:href="../proc/ivector_get_data.html" xlink:title="ivector_t%ivector_get_data">
+<polygon fill="#d9534f" stroke="#d9534f" points="505.94,-22.77 365.42,-22.77 365.42,0 505.94,0 505.94,-22.77"/>
+<text text-anchor="middle" x="435.68" y="-7.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_get_data</text>
+</a>
+</g>
+</g>
+<!-- none~get_row&#45;&gt;proc~ivector_get_data -->
+<g id="proc~~mcs_init~~CallsGraph_edge38" class="edge">
+<title>none~get_row&#45;&gt;proc~ivector_get_data</title>
+<path fill="none" stroke="#ff8b00" stroke-dasharray="5,2" d="M301.01,-11.38C317.01,-11.38 335.49,-11.38 353.51,-11.38"/>
+<polygon fill="#ff8b00" stroke="#ff8b00" points="353.43,-14.89 363.43,-11.39 353.43,-7.89 353.43,-14.89"/>
+</g>
+<!-- proc~ivector_shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_node20" class="node">
+<title>proc~ivector_shrink_to_fit</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node20"><a xlink:href="../proc/ivector_shrink_to_fit.html" xlink:title="ivector_t%ivector_shrink_to_fit">
+<polygon fill="#d9534f" stroke="#d9534f" points="513.81,-299.77 357.54,-299.77 357.54,-277 513.81,-277 513.81,-299.77"/>
+<text text-anchor="middle" x="435.68" y="-284.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_shrink_to_fit</text>
+</a>
+</g>
+</g>
+<!-- none~shrink_to_fit&#45;&gt;proc~ivector_shrink_to_fit -->
+<g id="proc~~mcs_init~~CallsGraph_edge39" class="edge">
+<title>none~shrink_to_fit&#45;&gt;proc~ivector_shrink_to_fit</title>
+<path fill="none" stroke="#e7ff00" stroke-dasharray="5,2" d="M311.06,-288.38C322.13,-288.38 334,-288.38 345.86,-288.38"/>
+<polygon fill="#e7ff00" stroke="#e7ff00" points="345.68,-291.89 355.68,-288.39 345.68,-284.89 345.68,-291.89"/>
+</g>
+<!-- proc~itbl_init&#45;&gt;proc~ivector_init -->
+<g id="proc~~mcs_init~~CallsGraph_edge40" class="edge">
+<title>proc~itbl_init&#45;&gt;proc~ivector_init</title>
+<path fill="none" stroke="#5cff00" d="M281.75,-521.63C311.08,-515.25 358.78,-504.89 393.11,-497.42"/>
+<polygon fill="#5cff00" stroke="#5cff00" points="393.68,-500.88 402.71,-495.33 392.19,-494.04 393.68,-500.88"/>
+</g>
+<!-- proc~iqsort -->
+<g id="proc~~mcs_init~~CallsGraph_node18" class="node">
+<title>proc~iqsort</title>
+<g id="a_proc~~mcs_init~~CallsGraph_node18"><a xlink:href="../proc/iqsort.html" xlink:title="iqsort">
+<polygon fill="#d9534f" stroke="#d9534f" points="462.68,-360.77 408.68,-360.77 408.68,-338 462.68,-338 462.68,-360.77"/>
+<text text-anchor="middle" x="435.68" y="-345.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iqsort</text>
+</a>
+</g>
+</g>
+<!-- proc~ivector_sort&#45;&gt;proc~iqsort -->
+<g id="proc~~mcs_init~~CallsGraph_edge41" class="edge">
+<title>proc~ivector_sort&#45;&gt;proc~iqsort</title>
+<path fill="none" stroke="#e700ff" d="M293.56,-399.55C302.75,-396.62 312.51,-393.45 321.54,-390.38 347.09,-381.71 375.67,-371.35 397.7,-363.21"/>
+<polygon fill="#e700ff" stroke="#e700ff" points="398.69,-366.58 406.85,-359.83 396.25,-360.02 398.69,-366.58"/>
+</g>
+<!-- proc~ivector_unique&#45;&gt;proc~iqsort -->
+<g id="proc~~mcs_init~~CallsGraph_edge42" class="edge">
+<title>proc~ivector_unique&#45;&gt;proc~iqsort</title>
+<path fill="none" stroke="#ff008b" d="M310.49,-64.18C314.63,-66.68 318.4,-69.72 321.54,-73.38 390.25,-153.66 296.39,-222.21 357.54,-308.38 367.29,-322.12 383.09,-331.65 397.86,-338.05"/>
+<polygon fill="#ff008b" stroke="#ff008b" points="396.34,-341.21 406.93,-341.61 398.9,-334.69 396.34,-341.21"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~mcs_init~~CalledByGraph Pages: 1 -->
+<svg id="procmcs_initCalledByGraph" width="242pt" height="31pt"
+ viewBox="0.00 0.00 242.00 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~mcs_init~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>proc~~mcs_init~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 238,-26.77 238,4 -4,4"/>
+<!-- proc~mcs_init -->
+<g id="proc~~mcs_init~~CalledByGraph_node1" class="node">
+<title>proc~mcs_init</title>
+<polygon fill="none" stroke="black" points="234,-22.77 180,-22.77 180,0 234,0 234,-22.77"/>
+<text text-anchor="middle" x="207" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">mcs_init</text>
+</g>
+<!-- proc~setup -->
+<g id="proc~~mcs_init~~CalledByGraph_node2" class="node">
+<title>proc~setup</title>
+<g id="a_proc~~mcs_init~~CalledByGraph_node2"><a xlink:href="../proc/setup.html" xlink:title="setup">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-22.77 90,-22.77 90,0 144,0 144,-22.77"/>
+<text text-anchor="middle" x="117" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup</text>
+</a>
+</g>
+</g>
+<!-- proc~setup&#45;&gt;proc~mcs_init -->
+<g id="proc~~mcs_init~~CalledByGraph_edge1" class="edge">
+<title>proc~setup&#45;&gt;proc~mcs_init</title>
+<path fill="none" stroke="#ff0000" d="M144.4,-11.39C151.89,-11.39 160.18,-11.39 168.2,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="168.1,-14.89 178.1,-11.39 168.1,-7.89 168.1,-14.89"/>
+</g>
+<!-- program~main -->
+<g id="proc~~mcs_init~~CalledByGraph_node3" class="node">
+<title>program~main</title>
+<g id="a_proc~~mcs_init~~CalledByGraph_node3"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~setup -->
+<g id="proc~~mcs_init~~CalledByGraph_edge2" class="edge">
+<title>program~main&#45;&gt;proc~setup</title>
+<path fill="none" stroke="#ff0000" d="M54.4,-11.39C61.89,-11.39 70.18,-11.39 78.2,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.1,-14.89 88.1,-11.39 78.1,-7.89 78.1,-14.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              mcpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>
