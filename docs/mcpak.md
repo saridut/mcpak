@@ -1,6 +1,6 @@
 ---
-project: MCPAK
-project_github: https://github.com/saridut/MCPAK
+project: mcpak
+project_github: https://github.com/saridut/mcpak
 version: 0.2
 author: Sarit Dutta
 email: saridut@gmail.com
@@ -10,14 +10,12 @@ output_dir: html
 page_dir: pages
 display: public
 display: protected
-display: private
+css: css/bootstrap.cosmo.css
 source: true
 graph: true
 coloured_edges: true
 license: mit
 search: true
 docmark_alt:
-fpp_extensions: fpp
-preprocessor: fypp
 
 ---

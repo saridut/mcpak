@@ -1,11 +1,11 @@
 module m_ia_bond
 !! **Bond potentials**
 !!
-!! *Style _none_: None
-!! *Style _harm_: Harmonic
-!! *Style _fene_: Shifted-FENE
-!! *Style _kg_ : Kremer-Grest
-!! *Style _tab_ : Tabulated
+!! * Style _none_: None
+!! * Style _harm_: Harmonic
+!! * Style _fene_: Shifted-FENE
+!! * Style _kg_ : Kremer-Grest
+!! * Style _tab_ : Tabulated
 !! 
 
 use m_precision

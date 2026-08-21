@@ -1,9 +1,9 @@
 module m_ia_external
 !! **External potentials**
 !!
-!! *Style _none_: None
-!! *Style _xfrc_: Pulling force along x-axis
-!! *Style _hwall_: Hard wall
+!! * Style _none_: None
+!! * Style _xfrc_: Pulling force along x-axis
+!! * Style _hwall_: Hard wall
 
 use m_precision
 use m_constants_math

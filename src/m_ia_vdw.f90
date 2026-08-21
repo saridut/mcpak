@@ -1,12 +1,12 @@
 module m_ia_vdw
 !! **Vdw potentials**
 !!
-!! *Style _none_: None
-!! *Style _lj_: Lennard-Jones (with cut-off)
-!! *Style _hs_: Hard sphere
-!! *Style _sqw_: Square-well potential
-!! *Style _gauss_: Gaussian potential
-!! *Style _tab_: Tabulated potential
+!! * Style _none_: None
+!! * Style _lj_: Lennard-Jones (with cut-off)
+!! * Style _hs_: Hard sphere
+!! * Style _sqw_: Square-well potential
+!! * Style _gauss_: Gaussian potential
+!! * Style _tab_: Tabulated potential
 
 use m_precision
 use m_constants_math

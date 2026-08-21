@@ -1,9 +1,9 @@
 module m_ia_tether
 !! **Tether potentials**
 !!
-!! *Style _none_: None
-!! *Style _harm_: Harmonic tether
-!! *Style _fene_: Fene spring tether
+!! * Style _none_: None
+!! * Style _harm_: Harmonic tether
+!! * Style _fene_: Fene spring tether
 
 use m_precision
 use m_constants_math

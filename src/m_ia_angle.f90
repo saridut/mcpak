@@ -1,12 +1,12 @@
 module m_ia_angle
 !! **Angle potentials**
 !!
-!! *Style _none_: None
-!! *Style _cos_: Cosine. \[U(\theta) = k(1 - \cos \theta) \], \[\theta\] is
+!! * Style _none_: None
+!! * Style _cos_: Cosine. \(U(\theta) = k(1 - \cos \theta) \), where \(\theta\) is
 !!      the complementary bond angle.
-!! *Style _harm_: Harmonic. \[U(\theta) = k \theta^2 \], \[\theta\] is
+!! * Style _harm_: Harmonic. \(U(\theta) = k \theta^2 \), where \(\theta\) is
 !!      the complementary bond angle.
-!! *Style _tab_ : Tabulated potential
+!! * Style _tab_ : Tabulated potential
 
 use m_precision
 use m_constants_math
