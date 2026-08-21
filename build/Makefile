@@ -1,4 +1,4 @@
-#Makefile for Taylor with GCC-9.2.0 compilers
+#Makefile for gfortran compiler
 
 SHELL = /bin/bash
 

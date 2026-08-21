@@ -30,3 +30,7 @@
 *.exe
 *.out
 *.app
+
+#Docs
+docs/html
+gh-pages
