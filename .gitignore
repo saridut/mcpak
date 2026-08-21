@@ -31,6 +31,9 @@
 *.out
 *.app
 
+#Temporaries
+*.swp
+
 #Docs
 docs/html
 gh-pages
